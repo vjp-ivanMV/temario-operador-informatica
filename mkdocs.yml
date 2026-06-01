@@ -1,0 +1,41 @@
+site_name: Temario Operador de Informática C1
+
+theme: readthedocs
+
+nav:
+  - Inicio: index.md
+  - Bloque Específico - Arquitectura, Sistemas y BBDD:
+      - Tema 1 - Arquitectura de Ordenadores: Tema1.md
+      - Tema 2 - Periféricos y Almacenamiento: Tema2.md
+      - Tema 3 - Representación de la Información: Tema3.md
+      - Tema 4 - Sistemas Operativos Generales: Tema4.md
+      - Tema 5 - Administración de Windows: Tema5.md
+      - Tema 6 - Administración de Linux: Tema6.md
+      - Tema 7 - Conceptos de Bases de Datos: Tema7.md
+      - Tema 8 - Sistemas Gestores de Bases de Datos: Tema8.md
+      - Tema 9 - Ingeniería del Software: Tema9.md
+      - Tema 10 - Lenguajes de Programación: Tema10.md
+      - Tema 11 - Accesibilidad y Usabilidad Web: Tema11.md
+  - Bloque Específico - Ofimática, Redes y Seguridad:
+      - Tema 12 - Herramientas Colaborativas M365: Tema12.md
+      - Tema 13 - Ofimática y Configuración Outlook: Tema13.md
+      - Tema 14 - Lenguaje SQL y SGBDR: Tema14.md
+      - Tema 15 - Normativas Hardware y Compra Verde: Tema15.md
+      - Tema 16 - Seguridad Endpoint y Malware: Tema16.md
+      - Tema 17 - Seguridad Perimetral y VPN: Tema17.md
+      - Tema 18 - Arquitectura Web y Protocolos HTTP: Tema18.md
+      - Tema 19 - Direccionamiento IPv4 e IPv6: Tema19.md
+      - Tema 20 - Redes LAN y Estándares IEEE 802: Tema20.md
+      - Tema 21 - Redes WLAN y Seguridad 802.11: Tema21.md
+      - Tema 22 - Criptografía y Certificados Digitales: Tema22.md
+      - Tema 23 - Interoperabilidad y Red SARA: Tema23.md
+      - Tema 24 - Esquema Nacional de Seguridad (ENS): Tema24.md
+  - Bloque Común - Legislación:
+      - Tema 25 - Estatuto Autonomía y Junta de Extremadura: Tema25.md
+      - Tema 26 - Ley de Función Pública: Tema26.md
+      - Tema 27 - Ley 39/2015 (Procedimiento Administrativo): Tema27.md
+      - Tema 28 - Ley 40/2015 (Régimen del Sector Público): Tema28.md
+      - Tema 29 - Protección de Datos (RGPD y LOPDGDD): Tema29.md
+      - Tema 30 - Políticas de Igualdad y PRL: Tema30.md
+
+docs_dir: ./docs
