@@ -1,114 +1,136 @@
-# TEMA 25: EL GOBIERNO Y LA ADMINISTRACIÓN DE LA COMUNIDAD AUTÓNOMA DE EXTREMADURA: ESTRUCTURA. TÍTULO PRELIMINAR. EL PRESIDENTE DE LA COMUNIDAD AUTÓNOMA DE EXTREMADURA. LA JUNTA DE EXTREMADURA
+# Tema 25. El Gobierno y la Administración de la Comunidad Autónoma de Extremadura (Ley 1/2002)
 
 ---
 
-## 1. INTRODUCCIÓN Y MARCO NORMATIVO
+## 1. Marco Normativo y Estructura de la Ley 1/2002
 
-El estudio del Gobierno y la Administración de la Comunidad Autónoma de Extremadura se asienta sobre dos pilares normativos fundamentales que debes conocer perfectamente para el examen:
+La norma de referencia es la **Ley 1/2002, de 28 de febrero, del Gobierno y de la Administración de la Comunidad Autónoma de Extremadura**, que desarrolla las previsiones del Estatuto de Autonomía sobre el poder ejecutivo y la organización administrativa autonómica.
 
-1. **La Ley Orgánica 1/1983, de 25 de febrero, de Estatuto de Autonomía de Extremadura** (profundamente reformada por la Ley Orgánica 1/2011, de 28 de enero).
-2. **La Ley 1/2002, de 28 de febrero, del Gobierno y de la Administración de la Comunidad Autónoma de Extremadura** (modificada en varias ocasiones).
+### Estructura general de la Ley 1/2002
+Consta de una Exposición de Motivos, **un Título Preliminar y siete Títulos** (además de sus disposiciones adicionales, transitorias, derogatoria y finales):
 
----
-
-## 2. TÍTULO PRELIMINAR DEL ESTATUTO DE AUTONOMÍA
-
-El Título Preliminar (Artículos 1 al 6) sienta las bases de la identidad, el territorio y los valores de la Comunidad Autónoma. Es una fuente constante de preguntas tipo test.
-
-* **Artículo 1. Naturaleza y Valores:** Extremadura, como expresión de su identidad histórica, se constituye en Comunidad Autónoma dentro de la unidad de la Nación española. Los valores básicos son la libertad, la justicia, la igualdad y el pluralismo político.
-* **Artículo 2. Territorio:** El territorio de Extremadura es el de los municipios comprendidos dentro de los límites actuales de las provincias de **Badajoz y Cáceres**.
-* **Artículo 3. Condición de extremeño/a:** * Tienen la condición política de extremeños los ciudadanos españoles que, de acuerdo con las leyes generales del Estado, tengan **vecindad administrativa** en cualquiera de los municipios de Extremadura.
-  * También gozan de los derechos políticos los españoles residentes en el extranjero que hayan tenido su última vecindad administrativa en Extremadura y acrediten esta condición en el correspondiente Consulado (y sus descendientes si lo solicitan).
-* **Artículo 4. Símbolos y festividad:**
-  * *Bandera:* Formada por tres franjas horizontales, iguales y paralelas. Colores (de arriba a abajo): **Verde, Blanca y Negra**.
-  * *Día de Extremadura:* Es el **8 de septiembre** (Día de la Virgen de Guadalupe).
-  * *Escudo e Himno:* Se determinan por Ley de la Asamblea (aprobados por mayoría de dos tercios).
-* **Artículo 5. Capitalidad y sedes:**
-  * La capital de Extremadura es la ciudad de **Mérida**, donde tiene su sede la Asamblea, la Presidencia y la Junta de Extremadura.
-  * El Tribunal Superior de Justicia de Extremadura (TSJEx) tiene su sede en **Cáceres**.
-* **Artículo 6. El extremeñismo:** Los poderes públicos extremeños asumen como tarea irrenunciable la defensa de la identidad y de los intereses de Extremadura (desarrollo, pleno empleo, corrección de desequilibrios, etc.).
+| Título | Denominación |
+| :--- | :--- |
+| **Título Preliminar** | Disposiciones generales (arts. 1 a 4) |
+| **Título I** | Del Presidente de la Comunidad Autónoma de Extremadura |
+| **Título II** | De la Junta de Extremadura |
+| **Título III** | De las relaciones de la Junta de Extremadura con la Asamblea de Extremadura |
+| **Título IV** | De la Administración de la Comunidad Autónoma de Extremadura |
+| **Título V** | De la actividad de la Administración de la Comunidad Autónoma de Extremadura |
+| **Título VI** | De los Organismos Públicos |
+| **Título VII** | De las relaciones con otras Administraciones Públicas |
 
 ---
 
-## 3. EL PRESIDENTE DE LA COMUNIDAD AUTÓNOMA DE EXTREMADURA
+## 2. Título Preliminar: Disposiciones Generales (Arts. 1 a 4)
 
-El Presidente ostenta una **doble representación** (artículo 44 del Estatuto):
-
-1. Ostenta la suprema representación de la Comunidad Autónoma.
-2. Ostenta la representación ordinaria del Estado en Extremadura.
-
-### 3.1. Elección y Nombramiento
-
-* **Elección:** Es elegido por la Asamblea de Extremadura **de entre sus miembros** (es requisito indispensable ser diputado/a autonómico/a).
-* **Investidura:** El Presidente de la Asamblea, previa consulta con los portavoces de los grupos parlamentarios, propone un candidato. El candidato expone su programa.
-  * *Primera votación:* Requiere **mayoría absoluta**.
-  * *Segunda votación:* Si no obtiene la absoluta, se vota de nuevo a las 48 horas y basta con **mayoría simple** (más votos a favor que en contra).
-  * *Bloqueo:* Si transcurren **dos meses** desde la primera votación sin que ningún candidato sea elegido, la Asamblea se disuelve automáticamente y se convocan nuevas elecciones.
-* **Nombramiento:** Una vez elegido, es nombrado por el **Rey** (mediante Real Decreto publicado en el BOE y en el DOE).
-
-### 3.2. Funciones del Presidente
-
-1. **Como representante supremo de la CA:** Firma convenios de cooperación con otras CC.AA., convoca elecciones a la Asamblea y promulga en nombre del Rey las Leyes de Extremadura.
-2. **Como Presidente de la Junta (Gobierno):** Dirige y coordina la acción de la Junta de Extremadura. Nombra y separa libremente al Vicepresidente/s (si los hay) y a los Consejeros. Resuelve los conflictos de atribuciones entre las distintas Consejerías.
-
-### 3.3. Responsabilidad Política (Cese)
-
-El Presidente responde políticamente ante la Asamblea de Extremadura. Cesa tras la celebración de elecciones, por dimisión, por fallecimiento, por incapacidad permanente o por la pérdida de confianza parlamentaria a través de dos mecanismos:
-
-1. **Moción de Censura (Destructiva/Constructiva):**
-    * La iniciativa parte de la Asamblea. Debe ser propuesta al menos por el **15% de los diputados**.
-    * Es *constructiva*: debe incluir obligatoriamente el nombre de un candidato alternativo a la Presidencia.
-    * Para triunfar requiere **mayoría absoluta**. Si triunfa, el candidato alternativo se considera investido automáticamente. Si fracasa, los signatarios no pueden presentar otra durante el mismo periodo de sesiones.
-2. **Cuestión de Confianza:**
-    * La iniciativa parte del propio Presidente, previa deliberación de la Junta de Extremadura.
-    * Se plantea sobre su programa o sobre una declaración de política general.
-    * Para triunfar requiere **mayoría simple**. Si fracasa, el Presidente debe presentar su dimisión inmediatamente.
+* **Objeto (Art. 1):** Regular la organización, funcionamiento y régimen jurídico del Presidente, de la Junta de Extremadura y de la Administración de la Comunidad Autónoma, así como sus relaciones con la Asamblea y con otras Administraciones.
+* **Personalidad jurídica (Art. 2):** La Administración de la Comunidad Autónoma de Extremadura, constituida por órganos jerárquicamente ordenados, actúa para el cumplimiento de sus fines con **personalidad jurídica única** (bajo la dirección de la Junta de Extremadura).
+* **Principios de organización y funcionamiento (Art. 3):**
+  * *Organización:* Jerarquía, descentralización funcional, desconcentración funcional y territorial, economía, suficiencia y adecuación estricta de los medios a los fines institucionales, simplicidad, claridad y proximidad a los ciudadanos, y coordinación.
+  * *Funcionamiento:* Eficacia en el cumplimiento de los objetivos fijados, eficiencia en la asignación y utilización de los recursos públicos, programación y desarrollo de objetivos y control de gestión, responsabilidad por la gestión pública, racionalización y agilidad de los procedimientos, servicio efectivo a los ciudadanos, objetividad y transparencia.
+* **Relaciones con los ciudadanos y otras Administraciones (Art. 4):** Principios de buena fe, confianza legítima, cooperación, colaboración y lealtad institucional.
 
 ---
 
-## 4. LA JUNTA DE EXTREMADURA (EL GOBIERNO)
+## 3. El Presidente de la Comunidad Autónoma de Extremadura (Título I)
 
-La Junta de Extremadura es el órgano colegiado que ejerce las funciones ejecutivas y de administración de la Comunidad Autónoma.
+### 3.1. Naturaleza y triple condición
+El Presidente ostenta una triple función institucional:
+1. **Más alta representación** de la Comunidad Autónoma de Extremadura.
+2. **Representación ordinaria del Estado** en Extremadura.
+3. **Presidencia de la Junta de Extremadura**, dirigiendo su acción de gobierno y coordinando las funciones de sus miembros.
 
-### 4.1. Composición
+### 3.2. Elección, nombramiento y toma de posesión
+* **Elección:** Elegido por la **Asamblea de Extremadura** de entre sus miembros.
+* **Nombramiento:** Nombrado por **el Rey** mediante Real Decreto publicado en el BOE y en el DOE.
+* **Toma de posesión:** En el plazo de **5 días** a partir de la publicación de su nombramiento en el BOE.
 
-* La Junta está compuesta por el **Presidente, el Vicepresidente o Vicepresidentes (si los hubiere) y los Consejeros**.
-* *Nota clave:* A diferencia del Presidente, que debe ser obligatoriamente diputado, **los Vicepresidentes y los Consejeros NO tienen por qué ser miembros de la Asamblea de Extremadura**.
+### 3.3. Estatuto personal e incompatibilidades
+* **Tratamiento:** Excelencia (*Excelentísimo/a Señor/a*).
+* **Incompatibilidades:** Régimen de dedicación exclusiva; su cargo es incompatible con cualquier otra función o actividad pública o privada, **excepto** la condición de Diputado de la Asamblea de Extremadura.
+* **Responsabilidad penal (fuero):** En el ámbito territorial de Extremadura corresponde al **Tribunal Superior de Justicia de Extremadura (TSJEx)**; fuera de la Comunidad, a la Sala de lo Penal del **Tribunal Supremo**.
 
-### 4.2. Funciones de la Junta
+### 3.4. Atribuciones principales
+* **Como representante supremo de la Comunidad Autónoma:** Representar a Extremadura en sus relaciones con el Estado y otras CCAA, firmar convenios y acuerdos de cooperación, y convocar elecciones a la Asamblea de Extremadura.
+* **Como representante ordinario del Estado:** **Promulgar las leyes** de Extremadura en nombre del Rey y ordenar su publicación en el DOE y en el BOE.
+* **Como Presidente de la Junta de Extremadura:**
+  * Establecer las directrices generales de la acción de gobierno y asegurar su continuidad.
+  * **Crear, modificar o suprimir Consejerías** (y determinar la estructura básica de la Presidencia).
+  * **Nombrar y separar libremente** a los Vicepresidentes y Consejeros.
+  * Convocar, presidir y fijar el orden del día de las sesiones del Consejo de Gobierno.
+  * **Plantear la cuestión de confianza** ante la Asamblea, previa deliberación de la Junta.
+  * **Disolver anticipadamente la Asamblea** de Extremadura, previa deliberación de la Junta y bajo su exclusiva responsabilidad.
+  * Resolver los conflictos de atribuciones entre Consejerías.
 
-Como órgano colegiado, la Junta aprueba los proyectos de Ley para remitirlos a la Asamblea, aprueba el Proyecto de Presupuestos Generales de la Comunidad Autónoma, dicta Decretos Legislativos (por delegación de la Asamblea), aprueba los Reglamentos de desarrollo de las leyes y nombra a los altos cargos de la Administración.
+### 3.5. Suplencia (ausencia, enfermedad o impedimento temporal)
+El orden de sustitución del Presidente es:
+1. El **Vicepresidente** (o Vicepresidentes por su orden, si hubiera más de uno).
+2. En su defecto, el **Consejero que designe** expresamente el Presidente.
+3. Si no hubiera designación, el **Consejero con mayor antigüedad** en el cargo (y en caso de igualdad, el de **mayor edad**).
 
-### 4.3. Cese y Gobierno en Funciones
+*(Quien sustituya al Presidente no podrá ejercer las facultades de plantear la cuestión de confianza, disolver la Asamblea ni nombrar/separar Consejeros).*
 
-* Si el Presidente cesa (por elecciones, dimisión o censura), **cesa automáticamente toda la Junta de Extremadura**.
-* El Gobierno saliente permanecerá en funciones hasta la toma de posesión del nuevo Gobierno, limitándose al despacho ordinario de los asuntos públicos (no pueden aprobar proyectos de Ley ni Presupuestos).
+### 3.6. Cese y Presidente en funciones
+El Presidente cesa por:
+* Celebración de elecciones a la Asamblea de Extremadura.
+* Aprobación de una **moción de censura** o pérdida de una **cuestión de confianza**.
+* Dimisión comunicada formalmente al Presidente de la Asamblea.
+* Incapacidad física o mental permanente (apreciada por la Asamblea).
+* Fallecimiento o condena penal firme que conlleve inhabilitación para cargo público.
+
+En los supuestos de elecciones, dimisión o pérdida de confianza, el Presidente cesante **continuará en funciones** hasta la toma de posesión del nuevo Presidente.
 
 ---
 
-## 5. LA ADMINISTRACIÓN DE LA COMUNIDAD AUTÓNOMA DE EXTREMADURA
+## 4. La Junta de Extremadura (Título II)
 
-La Administración es el aparato burocrático, jerarquizado y objetivo, que ejecuta las políticas del Gobierno autonómico. Está regulada en el Título III de la Ley 1/2002.
+### 4.1. Naturaleza y composición
+* **Naturaleza:** Es el **órgano colegiado** que ejerce las funciones propias del Gobierno de la Comunidad Autónoma. Dirige la política general y la Administración autonómica, y ejerce la **función ejecutiva** y la **potestad reglamentaria**.
+* **Composición:**
+  * El **Presidente** (que la preside).
+  * El **Vicepresidente o Vicepresidentes** (órgano potestativo; puede no existir).
+  * Los **Consejeros** (titulares de los departamentos en que se organiza la Administración).
 
-### 5.1. Estructura Jerárquica y Organización
+### 4.2. Atribuciones de la Junta (Consejo de Gobierno)
+* Aprobar los **Proyectos de Ley** para su remisión a la Asamblea (y acordar su retirada).
+* Dictar **Decretos Legislativos** (previa delegación expresa de la Asamblea) y **Decretos-Leyes** (en caso de extraordinaria y urgente necesidad).
+* Elaborar y aprobar el **Proyecto de Ley de Presupuestos Generales** de la Comunidad Autónoma.
+* Ejercer la **potestad reglamentaria** mediante **Decretos** en materias no reservadas a ley.
+* Deliberar previamente sobre el planteamiento de la **cuestión de confianza** y sobre la **disolución anticipada** de la Asamblea.
+* Acordar la interposición de **recursos de inconstitucionalidad** y el planteamiento de **conflictos de competencia** ante el Tribunal Constitucional.
+* Aprobar la estructura orgánica de las Consejerías y nombrar y separar a los altos cargos de la Administración autonómica (Secretarios Generales, Directores Generales, etc.).
+* Autorizar gastos, contratos y convenios cuando su cuantía o naturaleza así lo exija.
 
-La Administración se organiza en Presidencia y Consejerías. El número, denominación y competencias de las Consejerías se determinan mediante Decreto del Presidente de la Junta.
+### 4.3. Funcionamiento del Consejo de Gobierno
+* **Convocatoria:** Corresponde al Presidente, acompañada del orden del día.
+* **Quórum de constitución:** Para la válida constitución y adopción de acuerdos se requiere la presencia del **Presidente** (o quien legalmente le sustituya) y de, al menos, la **mitad de los Consejeros**.
+* **Adopción de acuerdos:** Por **mayoría simple** de los asistentes; en caso de empate, decide el **voto de calidad del Presidente**.
+* **Carácter de las sesiones:** Las deliberaciones del Consejo de Gobierno son **secretas** y sus miembros están obligados a guardar reserva.
+* **Actas:** El Consejero que ejerza la Secretaría de la Junta levanta acta de cada sesión (haciendo constar asistentes, acuerdos adoptados e informes presentados, pero no las deliberaciones).
+* **Comisiones Delegadas:** La Junta puede acordar la creación de Comisiones Delegadas para coordinar y preparar asuntos que afecten a varias Consejerías.
 
-La estructura interna de cada Consejería es jerárquica:
+### 4.4. Vicepresidentes y Consejeros
+* **Nombramiento y cese:** Nombrados y separados libremente por el Presidente mediante Decreto publicado en el DOE.
+* **Funciones de los Consejeros:** Jefatura superior de su Consejería, ejercicio de la potestad reglamentaria en materias propias de su departamento mediante **Órdenes**, propuesta de nombramiento de altos cargos de su Consejería y resolución de recursos administrativos en su ámbito.
 
-1. **El Consejero/a:** Es el órgano superior y jefe de la Consejería.
-2. **La Secretaría General:** Es el órgano directivo de coordinación horizontal de la Consejería. Se encarga del personal, presupuesto, contratación y régimen interior de la Consejería.
-3. **Las Direcciones Generales:** Son los órganos directivos encargados de la gestión de un área funcional específica (Ej. Dirección General de Función Pública o Dirección General de Tecnologías de la Información).
+### 4.5. Cese y Junta en funciones
+La Junta de Extremadura cesa en los mismos supuestos que su Presidente, continuando **en funciones** hasta la toma de posesión de la nueva Junta.
 
-*Bajo los órganos directivos se encuentran las estructuras administrativas ordinarias:*
+**Limitaciones de la Junta en funciones:**
+* Debe limitar su gestión al **despacho ordinario de los asuntos públicos**, absteniéndose de adoptar otras medidas salvo casos de urgencia debidamente acreditados o por razones de interés general.
+* **En ningún caso** podrá aprobar el **Proyecto de Ley de Presupuestos** ni presentar **proyectos de ley** a la Asamblea.
 
-* Servicios.
-* Secciones.
-* Negociados (es la unidad organizativa básica).
+---
 
-### 5.2. Órganos Colegiados Interdepartamentales
+## 5. Puntos Trampa de Examen
 
-Para asegurar la coordinación entre diferentes Consejerías existen:
-
-* **Comisión de Secretarios Generales:** Prepara las reuniones del Consejo de Gobierno (la Junta). Está formada por todos los Secretarios Generales y presidida por el Consejero que ostente las competencias de Presidencia.
-* **Comisiones Delegadas de la Junta:** Se crean por Decreto para tratar asuntos que afectan a varias Consejerías concretas (ej. Comisión Delegada de Asuntos Económicos).
+* **Personalidad jurídica:** La Administración de la CAEx tiene **personalidad jurídica única** (no una por cada Consejería).
+* **Forma de las normas:**
+  * Consejo de Gobierno (Junta) → **Decretos** (y Decretos Legislativos / Decretos-Leyes).
+  * Presidente → **Decretos del Presidente**.
+  * Consejeros → **Órdenes**.
+* **Quórum del Consejo de Gobierno:** Presidente + **al menos la mitad de los Consejeros** (no dos tercios ni mayoría absoluta del total incluyendo al Presidente).
+* **Toma de posesión del Presidente:** **5 días** desde la publicación del nombramiento en el **BOE**.
+* **Suplencia del Presidente:** 1º Vicepresidente → 2º Consejero designado → 3º Consejero con **mayor antigüedad** (y a igual antigüedad, mayor edad).
+* **Junta en funciones:** **NO** puede presentar proyectos de ley ni aprobar el proyecto de Presupuestos.
