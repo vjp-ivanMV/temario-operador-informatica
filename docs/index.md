@@ -1,10 +1,10 @@
-# TEMARIO PARA ACCESO POR TURNO LIBRE
-
-## CUERPO ADMINISTRATIVO — ESPECIALIDAD OPERADOR/A INFORMÁTICA
+# TEMARIO OPERADOR/A INFORMÁTICA EXTREMADURA
 
 > **Referencia oficial:** Orden de 17 de diciembre de 2025 (2025050188) — DOE n.º 244, de 19 de diciembre de 2025 (Anexo II).
 
-### PARTE ESPECÍFICA (Sistemas, Hardware y Ofimática)
+## PARTE ESPECÍFICA
+
+### Sistemas, Hardware y Ofimática
 
 [**Tema 1.**](Tema1.md) Elementos constitutivos de un sistema de información. Características y funciones. Arquitectura de ordenadores. Componentes internos de los equipos microinformáticos.
 
@@ -36,7 +36,7 @@
 
 [**Tema 15.**](Tema15.md) Nuevas normativas y especificaciones de dispositivos informáticos: Chip de seguridad TPM. Certificación de robustez MIL-STD-810H. Normativas de protección y evaluación ambiental de dispositivos: Certificación EPEAT y Certificado Energy Star.
 
-### PARTE ESPECÍFICA (Redes, Comunicaciones y Seguridad)
+### Redes, Comunicaciones y Seguridad
 
 [**Tema 16.**](Tema16.md) Seguridad informática en el puesto de usuario: Mecanismos de infección y protección en los sistemas operativos de ordenadores personales: Antivirus. Malware: Virus, gusanos, troyanos, adware, spyware y ransomware.
 
@@ -56,7 +56,7 @@
 
 [**Tema 24.**](Tema24.md) Esquema Nacional de Seguridad: Capítulo I: Disposiciones generales. Capítulo II: Principios Básicos. Anexo I: Categoría de los sistemas. Anexo II: Medidas de seguridad. Anexo III: Auditoría de la seguridad. Anexo IV: Glosario.
 
-### PARTE COMÚN (Legislación y Normativa Administrativa)
+## PARTE COMÚN (Legislación y Normativa Administrativa)
 
 [**Tema 25.**](Tema25.md) El Gobierno y la Administración de la Comunidad Autónoma de Extremadura: Estructura. Título Preliminar. El Presidente de la Comunidad Autónoma de Extremadura. La Junta de Extremadura.
 
