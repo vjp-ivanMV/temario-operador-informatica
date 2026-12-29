@@ -1,83 +1,124 @@
-# TEMA 29: PROTECCIÓN DE DATOS DE CARÁCTER PERSONAL. EL REGLAMENTO (UE) 2016/679 (RGPD) Y LA LEY ORGÁNICA 3/2018 (LOPDGDD). PRINCIPIOS. DERECHOS DE LAS PERSONAS. GARANTÍA DE LOS DERECHOS DIGITALES
+# Tema 29. Ley de Igualdad entre Mujeres y Hombres y contra la Violencia de Género en Extremadura (Ley 8/2011)
 
 ---
 
-## 1. INTRODUCCIÓN Y MARCO NORMATIVO
+## 1. Disposiciones Generales (Título Preliminar, Arts. 1 a 5)
 
-El derecho fundamental a la protección de datos personales en España emana del artículo 18.4 de la Constitución Española. En la actualidad, este derecho se rige por un marco normativo dual y complementario:
+La norma de referencia es la **Ley 8/2011, de 23 de marzo, de Igualdad entre Mujeres y Hombres y contra la Violencia de Género en Extremadura**.
 
-1. **Reglamento (UE) 2016/679 (RGPD):** Es la norma suprema a nivel europeo. Al ser un Reglamento (y no una Directiva), es de **aplicación directa** en todos los Estados miembros sin necesidad de transposición, unificando las reglas del juego en toda la Unión Europea.
-2. **Ley Orgánica 3/2018, de 5 de diciembre, de Protección de Datos Personales y garantía de los derechos digitales (LOPDGDD):** Adapta el ordenamiento jurídico español al RGPD europeo y desarrolla aspectos específicos (como la edad de consentimiento o los derechos digitales en el ámbito laboral).
+### 1.1. Objeto (Art. 1)
+La ley tiene por objeto:
+1. Hacer efectivo el **derecho de igualdad de trato y de oportunidades** entre mujeres y hombres en la Comunidad Autónoma de Extremadura.
+2. Prevenir, combatir y erradicar la **violencia de género**, así como garantizar la **atención integral y efectiva** a las mujeres que la sufren (y a sus hijas e hijos o personas dependientes).
 
----
+### 1.2. Ámbito de aplicación (Art. 2)
+Se aplica en todo el **territorio de la Comunidad Autónoma de Extremadura** a:
+* La **Administración de la Comunidad Autónoma de Extremadura**, sus organismos autónomos, empresas públicas y demás entidades del sector público autonómico.
+* Las **Entidades Locales** de Extremadura (Diputaciones y Ayuntamientos) y sus organismos dependientes.
+* La **Universidad de Extremadura**.
+* Las **personas físicas y jurídicas**, públicas o privadas, en los términos previstos en la ley (empresas, entidades subvencionadas, contratistas de la Administración, etc.).
 
-## 2. CONCEPTOS BÁSICOS Y SUJETOS IMPLICADOS
+### 1.3. Principios generales de actuación de los poderes públicos (Art. 3)
+Entre los principios rectores destacan:
+* **Igualdad de trato y de oportunidades** entre mujeres y hombres.
+* **Transversalidad de la perspectiva de género** en todas las políticas públicas.
+* **Representación equilibrada** en órganos de decisión y participación.
+* **Acción positiva** para corregir situaciones patentes de desigualdad.
+* **Eliminación de roles y estereotipos** en función del sexo.
+* **Corresponsabilidad** entre mujeres y hombres en el ámbito doméstico, familiar y laboral.
+* **Prevención y erradicación de la violencia de género** como vulneración de los derechos humanos.
+* **Lenguaje no sexista** e imagen igualitaria en la comunicación institucional.
+* **Colaboración y coordinación** entre Administraciones Públicas.
 
-Para dominar este tema y superar cualquier test, es imprescindible no confundir a los distintos actores y conceptos que define el RGPD:
+### 1.4. Definiciones clave (Art. 4)
 
-* **Dato personal:** Toda información sobre una persona física identificada o identificable (el *interesado*). Puede ser el nombre, el DNI, una IP de conexión, la huella dactilar o una fotografía. (Atención: la ley NO protege a las personas jurídicas/empresas, solo a las físicas).
-* **Tratamiento:** Cualquier operación o conjunto de operaciones realizadas sobre datos personales (recogida, registro, estructuración, conservación, modificación, consulta, difusión o destrucción). Da igual si se hace a mano en papel o mediante un servidor informático.
-* **Interesado:** La persona física titular de los datos personales.
-* **Responsable del Tratamiento:** La persona física o jurídica, autoridad pública o servicio que decide los *fines y los medios* del tratamiento. (Ej. La Consejería de Educación es la Responsable de los datos de los alumnos).
-* **Encargado del Tratamiento:** La persona o entidad que trata datos personales *por cuenta del Responsable*. (Ej. Una empresa informática privada contratada por la Junta para alojar los servidores en la nube. La empresa trata los datos, pero no son suyos ni decide para qué se usan).
-
----
-
-## 3. PRINCIPIOS DEL TRATAMIENTO DE DATOS (Art. 5 RGPD)
-
-Todos los sistemas informáticos de la Administración deben diseñarse respetando escrupulosamente estos principios:
-
-1. **Licitud, lealtad y transparencia:** Los datos deben tratarse de forma lícita, respetando la ley, y el ciudadano debe ser informado de forma clara y sencilla sobre qué se hace con sus datos.
-2. **Limitación de la finalidad:** Los datos solo se pueden recoger con fines determinados, explícitos y legítimos. (No se pueden usar los datos de Sanidad para cruzar multas de Tráfico, salvo que una ley lo autorice expresamente).
-3. **Minimización de datos:** Los datos recogidos deben ser los *adecuados, pertinentes y estrictamente limitados* a lo necesario para los fines del tratamiento. (Ej. Para darte de alta en una biblioteca, no necesitan saber tu grupo sanguíneo).
-4. **Exactitud:** Los datos deben ser exactos y estar actualizados.
-5. **Limitación del plazo de conservación:** Los datos se mantendrán de forma que se permita identificar a los interesados durante no más tiempo del necesario. Una vez cumplida su finalidad, deben bloquearse o destruirse.
-6. **Integridad y confidencialidad:** Se deben aplicar medidas técnicas (encriptación, firewalls, ENS) para garantizar que los datos no se pierdan, no se destruyan y no sean accedidos por terceros sin autorización.
-7. **Responsabilidad Proactiva (Accountability):** Es el cambio de paradigma más importante del RGPD. Ya no basta con "cumplir" la ley; el Responsable del Tratamiento debe **ser capaz de demostrar** en todo momento que la cumple (mediante registros, evaluaciones de impacto y medidas de seguridad previas).
-
-### 3.1. Bases de Licitud (¿Cuándo es legal tratar datos?)
-
-El consentimiento del interesado es la base más conocida, pero **NO es la única**. En la Administración Pública, el tratamiento suele ser lícito sin necesidad de pedir consentimiento porque se basa en:
-
-* El cumplimiento de una **obligación legal** (ej. Hacienda pidiendo datos de ingresos).
-* El cumplimiento de una misión realizada en **interés público** o en el ejercicio de poderes públicos.
-
----
-
-## 4. DERECHOS DE LOS CIUDADANOS (DERECHOS ARSULIPO)
-
-Los tradicionales derechos "ARCO" se han ampliado con el RGPD. Ahora los ciudadanos disfrutan de los siguientes derechos (que deben ser atendidos gratuitamente en el plazo de **1 mes**, prorrogable a 2 más si es complejo):
-
-* **A**cceso: Derecho a saber si la Administración está tratando tus datos, qué datos tiene, para qué los usa y a quién se los cede.
-* **R**ectificación: Derecho a corregir datos inexactos, erróneos o incompletos.
-* **S**upresión (Derecho al Olvido): Derecho a que se borren tus datos si ya no son necesarios, si retiras el consentimiento o si se obtuvieron ilícitamente. *(Excepción: En la Administración, este derecho está muy limitado si los datos son necesarios para fines de archivo en interés público o cumplimiento legal).*
-* **L**imitación del tratamiento: Permite al ciudadano "congelar" sus datos. La Administración los conserva, pero no los usa, mientras se resuelve una reclamación sobre su exactitud o licitud.
-* **P**ortabilidad: Derecho a recibir tus datos en un formato estructurado, de uso común y lectura mecánica (ej. XML o CSV) y transmitirlos a otro Responsable. *(Excepción: No aplica cuando el tratamiento es necesario para el cumplimiento de una misión de interés público, por lo que su uso en la Administración es escaso).*
-* **O**posición: Derecho a oponerte a que tus datos se traten para fines concretos (como el marketing directo o decisiones basadas en intereses legítimos).
-* **Decisiones individuales automatizadas:** Derecho a no ser objeto de una decisión basada *únicamente* en el tratamiento automatizado de datos (incluida la elaboración de perfiles) que produzca efectos jurídicos sobre el ciudadano, exigiendo que una persona humana revise el expediente.
+| Concepto | Definición legal (Ley 8/2011) |
+| :--- | :--- |
+| **Discriminación directa por razón de sexo** | Situación en que se encuentra una persona que sea, haya sido o pudiera ser tratada, en atención a su sexo, de manera menos favorable que otra en situación comparable. *(Incluye todo trato desfavorable relacionado con el **embarazo o la maternidad**)*. |
+| **Discriminación indirecta por razón de sexo** | Situación en que una disposición, criterio o práctica **aparentemente neutros** pone a personas de un sexo en desventaja particular con respecto a personas del otro, salvo que pueda justificarse objetivamente con una finalidad legítima y medios adecuados y necesarios. |
+| **Acoso sexual** | Cualquier comportamiento, verbal o físico, de **naturaleza sexual** que tenga el propósito o produzca el efecto de atentar contra la dignidad de una persona, en particular cuando se crea un entorno intimidatorio, degradante u ofensivo. |
+| **Acoso por razón de sexo** | Cualquier comportamiento realizado en **función del sexo de una persona**, con el propósito o el efecto de atentar contra su dignidad y de crear un entorno intimidatorio, degradante u ofensivo. |
+| **Representación equilibrada** | Presencia de mujeres y hombres de forma que, en el conjunto a que se refiera, las personas de cada sexo **no superen el 60% ni sean menos del 40%**. |
+| **Acciones positivas** | Medidas específicas y temporales en favor de las mujeres para corregir situaciones patentes de desigualdad de hecho respecto de los hombres (deben ser razonables y proporcionadas). |
+| **Discriminación múltiple** | Situación en la que concurren en una misma mujer varias causas de discriminación (sexo junto con discapacidad, edad, origen étnico, medio rural, etc.). |
 
 ---
 
-## 5. EL DELEGADO DE PROTECCIÓN DE DATOS (DPD / DPO)
+## 2. Transversalidad de Género (Título II, Capítulo I)
 
-Es una figura estelar introducida por el RGPD. Es el "guardián" de la privacidad dentro de la organización.
+La **transversalidad de género** (*gender mainstreaming*) consiste en **integrar la perspectiva de género** en el diseño, planificación, ejecución, seguimiento y evaluación de **todas las políticas públicas**, normas, programas y presupuestos de los poderes públicos extremeños.
 
-* **Obligatoriedad:** Es **obligatorio** nombrar a un DPD en todas las Administraciones y organismos públicos (con la única excepción de los tribunales en el ejercicio de su función judicial).
-* **Funciones:**
-  * Informar y asesorar a la Administración y a los empleados públicos sobre sus obligaciones legales.
-  * Supervisar el cumplimiento de la normativa y de las políticas internas de privacidad.
-  * Cooperar y actuar como punto de contacto con la Agencia Española de Protección de Datos (AEPD).
-* **Posición:** El DPD debe ser independiente, no puede recibir instrucciones en lo que respecta al ejercicio de sus funciones, ni ser sancionado por desempeñarlas. Puede ser un empleado de la propia Administración o un profesional externo.
+### 2.1. Instrumentos principales de la transversalidad
+1. **Plan Estratégico para la Igualdad entre Mujeres y Hombres:** Instrumento de planificación general aprobado por la Junta de Extremadura que fija los objetivos, medidas y plazos de las políticas de igualdad.
+2. **Informe de Evaluación de Impacto de Género:**
+   * Todos los **proyectos de ley**, disposiciones de carácter general (reglamentos) y planes de especial relevancia económica, social, cultural y artística que se sometan a la aprobación del Consejo de Gobierno deben incorporar preceptivamente un **informe sobre su impacto por razón de género**.
+   * Evalúa los resultados previstos de la norma sobre mujeres y hombres para evitar efectos discriminatorios.
+3. **Presupuestos con perspectiva de género:** El Proyecto de Ley de Presupuestos Generales de la Comunidad Autónoma de Extremadura debe ir acompañado de un **Informe de Impacto de Género** que analice cómo el gasto público contribuye a la igualdad real.
+4. **Estadísticas y estudios con perspectiva de género:**
+   * Obligación de incluir sistemáticamente la **variable sexo** en todas las estadísticas, encuestas y recogidas de datos realizadas por los poderes públicos de Extremadura.
+   * Uso de indicadores que permitan detectar desigualdades y situaciones de discriminación múltiple.
+5. **Lenguaje e imagen no sexistas:**
+   * Las Administraciones Públicas de Extremadura deben hacer un **uso no sexista del lenguaje** en todos sus documentos administrativos, formularios, comunicaciones, convocatorias y contenidos digitales, evitando imágenes estereotipadas o vejatorias.
+6. **Cláusulas de igualdad en contratación pública y subvenciones:**
+   * Los órganos de contratación pueden incluir criterios de desempate o condiciones especiales de ejecución vinculados a la igualdad de oportunidades.
+   * Se valoran los planes de igualdad y las medidas de conciliación en la concesión de ayudas y subvenciones públicas.
+
+### 2.2. Órganos y estructuras de igualdad en Extremadura
+* **Instituto de la Mujer de Extremadura (IMEX):** Organismo autónomo encargado de impulsar, coordinar y ejecutar las políticas de igualdad y de prevención y atención frente a la violencia de género.
+* **Unidades de Igualdad:** Creadas en cada una de las **Consejerías** de la Junta de Extremadura para asesorar, impulsar y hacer seguimiento de la transversalidad de género dentro de su departamento.
+* **Comisión Interdepartamental para la Igualdad:** Órgano colegiado de coordinación entre las distintas Consejerías.
+* **Observatorio de la Igualdad en Extremadura:** Órgano de estudio, análisis y difusión de datos sobre la situación de mujeres y hombres.
 
 ---
 
-## 6. GARANTÍA DE LOS DERECHOS DIGITALES (TÍTULO X LOPDGDD)
+## 3. Violencia de Género: Derechos de las Mujeres a la Atención Integral y Efectiva (Título IV)
 
-La LOPDGDD española es pionera al incluir un título entero dedicado a los derechos de los ciudadanos (y especialmente de los empleados públicos) en el entorno digital. Destacan:
+### 3.1. Concepto y formas de violencia de género en la Ley 8/2011
+A diferencia de la ley estatal (LO 1/2004, centrada en pareja o expareja), la **Ley 8/2011 de Extremadura** adopta un **concepto amplio** de violencia de género: comprende todo acto de violencia física o psicológica ejercido sobre las mujeres por el hecho de serlo, **exista o no relación afectiva o de pareja** con el agresor.
 
-* **Derecho a la neutralidad de Internet:** Proveedores de servicios deben proporcionar acceso transparente sin discriminación por motivos comerciales.
-* **Derecho a la seguridad digital:** Derecho a que las comunicaciones transmitidas y recibidas por internet sean seguras.
-* **Derecho a la desconexión digital en el ámbito laboral:** Los empleados públicos tienen derecho a no responder a correos, mensajes o llamadas de trabajo fuera de su tiempo de jornada legal, para garantizar el respeto a su tiempo de descanso, permisos y vacaciones.
-* **Derecho a la intimidad frente al uso de dispositivos de videovigilancia y geolocalización en el trabajo:** La Administración puede instalar cámaras o GPS en los vehículos oficiales para controlar el trabajo, pero debe informar expresamente a los empleados antes. (Están prohibidas las cámaras en aseos, vestuarios o comedores).
-* **Derecho a la intimidad en el uso de dispositivos digitales corporativos:** El empleado público tiene derecho a la protección de su intimidad al usar el PC o el móvil que le facilita la Junta. La Administración debe establecer protocolos claros sobre qué usos privados están permitidos y cómo se realizarán los controles si hay sospechas de incumplimiento.
-* **Testamento digital:** Derecho de los familiares a acceder, modificar o eliminar los perfiles en redes sociales y servicios digitales de personas fallecidas, salvo que el fallecido lo hubiera prohibido expresamente en vida.
+Incluye, entre otras formas:
+* Violencia física, psicológica, sexual y económica en el ámbito de la pareja o expareja.
+* **Agresiones y abusos sexuales** fuera del ámbito de la pareja.
+* **Acoso sexual y acoso por razón de sexo** en el ámbito laboral.
+* **Trata de mujeres y niñas** con fines de explotación sexual.
+* **Mutilación genital femenina**, matrimonios forzados y violencia ejercida a través de las TIC (ciberviolencia).
+
+### 3.2. Red Extremeña de Atención a Víctimas de Violencia de Género
+La Junta de Extremadura articula la atención a través de una red pública coordinada que integra:
+* **Oficinas de Igualdad y Violencia de Género** (despliegue comarcal y local).
+* **Puntos de Atención Psicológica (PAP)**.
+* **Dispositivos de acogida y emergencia:** Casas de la Mujer, pisos tutelados y centros de emergencia 24 horas.
+* **Teléfono de atención e información** y coordinación con el **112**.
+
+### 3.3. Catálogo de Derechos a la Atención Integral y Efectiva
+Las mujeres que sufran violencia de género en Extremadura (con independencia de su origen, religión o situación administrativa) tienen garantizados los siguientes derechos:
+
+| Área de derecho | Contenido principal garantizado |
+| :--- | :--- |
+| **1. Derecho a la información** | Información clara, accesible y comprensible sobre sus derechos, recursos disponibles y medidas de protección (adaptada a discapacidad e idioma). |
+| **2. Asistencia social integral** | Atención personalizada y multidisciplinar orientada a la recuperación integral y autonomía personal (acompañamiento social, emergencia, acogida y seguimiento). |
+| **3. Atención psicológica** | Asistencia psicológica gratuita y especializada para las mujeres víctimas y también para sus **hijas e hijos menores** o personas dependientes a su cargo. |
+| **4. Asesoramiento jurídico y defensa gratuita** | Orientación jurídica especializada previa a la denuncia y derecho a la **asistencia jurídica gratuita** en los términos previstos en la legislación vigente, con defensa y representación especializadas. |
+| **5. Atención sanitaria** | Detección precoz en el Servicio Extremeño de Salud (SES), atención médica especializada, protocolos de actuación sanitaria y emisión de partes de lesiones e informes médicos. |
+| **6. Derechos laborales y de empleo público** | Reducción o reordenación del tiempo de trabajo, **movilidad geográfica**, cambio de centro de trabajo, suspensión con reserva de puesto, nulidad del despido por esta causa y **excedencia por razón de violencia de género** (en el empleo público autonómico, con reserva de puesto y cómputo de antigüedad). |
+| **7. Ayudas económicas y sociales** | Ayudas económicas de pago único o periódicas para mujeres con insuficiencia de recursos y especiales dificultades para obtener empleo, compatibles con otras prestaciones según normativa. |
+| **8. Acceso prioritario a vivienda** | Prioridad y cupos de reserva en el acceso a **viviendas protegidas** y residencias públicas, así como ayudas al alquiler. |
+| **9. Escolarización inmediata** | Derecho a la **escolarización inmediata** y prioritaria de las hijas e hijos menores que se vean afectados por un cambio de residencia derivado de la situación de violencia de género. |
+
+### 3.4. Acreditación de la situación de violencia de género
+Para acceder a los derechos y prestaciones, la situación de violencia de género puede acreditarse mediante:
+* **Sentencia condenatoria** por un delito de violencia de género.
+* **Orden de protección** o cualquier otra resolución judicial que acuerde una medida cautelar a favor de la víctima.
+* **Informe del Ministerio Fiscal** que indique la existencia de indicios de que la demandante es víctima de violencia de género.
+* **Informes de los servicios sociales, servicios especializados o servicios de acogida** de la Administración Pública (permitiendo el acceso a derechos asistenciales y administrativos incluso sin denuncia previa, conforme a la normativa vigente).
+
+---
+
+## 4. Puntos Trampa de Examen
+
+* **Fecha y número de la ley:** **Ley 8/2011, de 23 de marzo** *(no confundir con la estatal Ley Orgánica 3/2007 de Igualdad ni con la LO 1/2004 contra la Violencia de Género)*.
+* **Representación equilibrada:** Horquilla exacta **40% – 60%** (ningún sexo puede superar el 60% ni ser inferior al 40%).
+* **Embarazo y maternidad:** Todo trato desfavorable relacionado con el embarazo o la maternidad es **discriminación DIRECTA** por razón de sexo (nunca indirecta).
+* **Concepto de violencia de género en Extremadura:** Es **más amplio** que el de la ley estatal; incluye violencia sexual, trata, acoso sexual laboral o mutilación genital, **sin exigir que exista relación de pareja o expareja**.
+* **Informe de Impacto de Género:** Es **preceptivo** (obligatorio) en todos los proyectos de ley, reglamentos y presupuestos que apruebe la Junta de Extremadura.
+* **Variable sexo en estadísticas:** Obligatoria en todas las estadísticas y estudios de los poderes públicos extremeños.
