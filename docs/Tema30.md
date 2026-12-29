@@ -1,78 +1,87 @@
-# TEMA 30: POLÍTICAS DE IGUALDAD. LA LEY ORGÁNICA 3/2007 PARA LA IGUALDAD EFECTIVA DE MUJERES Y HOMBRES. LA LEY 8/2011 DE IGUALDAD ENTRE MUJERES Y HOMBRES Y CONTRA LA VIOLENCIA DE GÉNERO EN EXTREMADURA. PREVENCIÓN DE RIESGOS LABORALES EN EL PUESTO DE TRABAJO
+# Tema 30. Protección de Datos de Carácter Personal: Principios y Derechos
 
 ---
 
-## 1. INTRODUCCIÓN A LAS POLÍTICAS DE IGUALDAD
+## 1. Marco Normativo y Conceptos Básicos
 
-El principio de igualdad y no discriminación es un pilar fundamental recogido en el artículo 14 de la Constitución Española. Sin embargo, la igualdad jurídica (formal) no siempre se traduce en una igualdad real en la sociedad. Por ello, el artículo 9.2 de la CE obliga a los poderes públicos a promover las condiciones para que la igualdad sea **real y efectiva**, eliminando los obstáculos que la impidan.
+La protección de datos personales es un derecho fundamental derivado del **artículo 18.4 de la Constitución Española** y regulado por dos normas principales:
 
-Este mandato constitucional se desarrolla mediante la normativa estatal (LO 3/2007) y su equivalente a nivel autonómico (Ley 8/2011).
+* **RGPD:** **Reglamento (UE) 2016/679**, de 27 de abril de 2016 (Reglamento General de Protección de Datos). De aplicación directa en toda la Unión Europea desde el **25 de mayo de 2018**.
+* **LOPDGDD:** **Ley Orgánica 3/2018, de 5 de diciembre**, de Protección de Datos Personales y garantía de los derechos digitales. Adapta el ordenamiento jurídico español al RGPD y regula derechos digitales específicos.
 
----
-
-## 2. LA LEY ORGÁNICA 3/2007 PARA LA IGUALDAD EFECTIVA DE MUJERES Y HOMBRES
-
-Esta ley supuso un hito en el ordenamiento jurídico español, abordando la desigualdad desde una perspectiva integral, afectando al ámbito laboral, civil, político y administrativo.
-
-### 2.1. Conceptos Fundamentales (Clave para exámenes)
-
-Para dominar los test de este bloque, es imprescindible distinguir jurídicamente estos conceptos:
-
-* **Discriminación Directa:** La situación en que se encuentra una persona que sea, haya sido o pudiera ser tratada, en atención a su sexo, de manera menos favorable que otra en situación comparable. *(Ej. Pagar un salario menor a una mujer que a un hombre por realizar exactamente el mismo trabajo).*
-* **Discriminación Indirecta:** La situación en que una disposición, criterio o práctica aparentemente neutros pone a personas de un sexo en desventaja particular con respecto a personas del otro, salvo que dicha práctica pueda justificarse objetivamente. *(Ej. Exigir una altura mínima de 1,75m para un puesto administrativo donde la altura no aporta ningún valor, lo que perjudica indirectamente a la inmensa mayoría de mujeres).*
-* **Acoso Sexual:** Cualquier comportamiento, verbal o físico, de naturaleza sexual que tenga el propósito o produzca el efecto de atentar contra la dignidad de una persona, en particular cuando se crea un entorno intimidatorio, degradante u ofensivo.
-* **Acoso por Razón de Sexo:** Cualquier comportamiento realizado en función del sexo de una persona, con el propósito o el efecto de atentar contra su dignidad. *(Ej. Burlarse constantemente de un hombre por trabajar en una escuela infantil o de una mujer por trabajar como mecánica, creando un entorno hostil).*
-* **Acciones Positivas:** Medidas específicas y temporales a favor de las mujeres para corregir situaciones patentes de desigualdad de hecho. No se consideran discriminatorias hacia los hombres, ya que su objetivo es nivelar el punto de partida.
-
-### 2.2. Transversalidad de Género (Mainstreaming)
-
-Es uno de los principios rectores de la ley. Significa que el principio de igualdad de trato y oportunidades debe integrarse de forma transversal en la elaboración, ejecución y aplicación de **todas** las políticas públicas, normativas y presupuestos de la Administración, no solo en las políticas específicas de "asuntos de la mujer".
+### 1.1. Definiciones esenciales (Art. 4 RGPD)
+* **Datos personales:** Toda información sobre una **persona física identificada o identificable** (*el interesado*), como nombre, DNI, datos de localización, identificador en línea (IP, cookies) o elementos propios de su identidad física, genética, económica o social. *(No protege a personas jurídicas/empresas ni a personas fallecidas, salvo las excepciones de acceso de herederos del art. 3 LOPDGDD).*
+* **Tratamiento:** Cualquier operación realizada sobre datos personales (recogida, registro, estructuración, conservación, consulta, difusión, supresión, etc.), sea o no por procedimientos automatizados.
+* **Responsable del tratamiento:** Persona física o jurídica, **autoridad pública**, servicio u otro organismo que, solo o junto con otros, **determina los fines y medios** del tratamiento.
+* **Encargado del tratamiento:** Quien trata datos personales **por cuenta del responsable** del tratamiento (ej. una empresa externa de hosting o soporte contratada por la Administración).
+* **Delegado de Protección de Datos (DPD / DPO):** Figura encargada de supervisar el cumplimiento normativo y asesorar al responsable. Su designación es **obligatoria en todas las Administraciones y organismos públicos** (Art. 37 RGPD y Art. 34 LOPDGDD).
+* **Violación de la seguridad de los datos personales (Brecha de seguridad):** Toda violación de la seguridad que ocasione la destrucción, pérdida o alteración accidental o ilícita de datos personales, o la comunicación o acceso no autorizados. Debe notificarse a la autoridad de control (**AEPD**) en un plazo máximo de **72 horas** desde que se tenga constancia.
 
 ---
 
-## 3. LEY 8/2011 DE IGUALDAD ENTRE MUJERES Y HOMBRES Y CONTRA LA VIOLENCIA DE GÉNERO EN EXTREMADURA
+## 2. Principios Relativos al Tratamiento (Art. 5 RGPD y Arts. 4–10 LOPDGDD)
 
-Esta ley autonómica adapta y amplía la normativa estatal a la realidad de la Comunidad Autónoma de Extremadura.
+El artículo 5 del RGPD establece **7 principios fundamentales** que debe cumplir todo tratamiento de datos personales:
 
-### 3.1. Disposiciones Generales
+| Principio | Contenido esencial |
+| :--- | :--- |
+| **1. Licitud, lealtad y transparencia** | Los datos deben tratarse de manera lícita (con base jurídica válida), leal y transparente para el interesado. |
+| **2. Limitación de la finalidad** | Recogidos con fines **determinados, explícitos y legítimos**, sin poder tratarse ulteriormente de manera incompatible con dichos fines. |
+| **3. Minimización de datos** | Los datos deben ser **adecuados, pertinentes y limitados a lo necesario** en relación con los fines para los que son tratados. |
+| **4. Exactitud** | Exactos y, si fuera necesario, actualizados. Deben adoptarse medidas razonables para suprimir o rectificar sin dilación los datos inexactos *(Art. 4 LOPDGDD)*. |
+| **5. Limitación del plazo de conservación** | Mantenidos de forma que se permita la identificación de los interesados **no más tiempo del necesario** para los fines del tratamiento. |
+| **6. Integridad y confidencialidad** | Tratados de tal manera que se garantice una **seguridad adecuada**, incluida la protección contra el tratamiento no autorizado o ilícito y contra su pérdida, destrucción o daño accidental. |
+| **7. Responsabilidad proactiva (*Accountability*)** | El responsable del tratamiento es responsable de cumplir todos los principios anteriores y debe ser capaz de **demostrarlo** documentalmente. |
 
-* **Objeto:** Promover las condiciones para que la igualdad entre mujeres y hombres sea real y efectiva en Extremadura, y la prevención y erradicación de la violencia de género.
-* **El Instituto de la Mujer de Extremadura (IMEX):** Es el organismo autónomo encargado de impulsar y coordinar las políticas de igualdad en la región.
+### 2.1. Bases de licitud del tratamiento (Art. 6 RGPD)
+Para que un tratamiento sea lícito debe cumplirse al menos **una** de estas 6 condiciones:
+1. **Consentimiento** del interesado para uno o varios fines específicos.
+2. Ejecución de un **contrato** en el que el interesado es parte.
+3. Cumplimiento de una **obligación legal** aplicable al responsable.
+4. Protección de **intereses vitales** del interesado o de otra persona física.
+5. Cumplimiento de una **misión realizada en interés público** o en el ejercicio de **poderes públicos** conferidos al responsable *(base habitual de las Administraciones Públicas)*.
+6. Satisfacción de **intereses legítimos** del responsable o de un tercero *(**no aplicable** al tratamiento realizado por las autoridades públicas en el ejercicio de sus funciones)*.
 
-### 3.2. Medidas en la Administración de la Junta de Extremadura
-
-* **Lenguaje no sexista:** Obligación de utilizar un lenguaje no sexista ni discriminatorio en todos los documentos, formularios y comunicaciones de la Administración Autonómica.
-* **Impacto de Género:** Todos los proyectos de ley y reglamentos que apruebe la Junta deben ir acompañados obligatoriamente de un "Informe de evaluación de impacto de género" para analizar si la nueva norma perpetúa o reduce las desigualdades.
-* **Composición equilibrada (Paridad):** En los tribunales de oposiciones, órganos colegiados y comités de expertos de la Junta, las personas de cada sexo no podrán superar el 60% ni ser menos del 40%.
-* **Planes de Igualdad:** Obligación de aprobar un Plan de Igualdad para las empleadas y empleados públicos de la Administración autonómica.
-
-### 3.3. Violencia de Género
-
-La ley dedica un título específico a la violencia machista, garantizando una atención integral a las víctimas.
-
-* **Derechos de las empleadas públicas víctimas de violencia de género:** Tienen derecho (contemplado también en la Ley de Función Pública) a la reducción o reordenación de su tiempo de trabajo, a la movilidad geográfica (traslado de puesto de trabajo a otra localidad para proteger su vida sin perder sus derechos), y a que sus faltas de asistencia motivadas por la situación física o psicológica derivada de la violencia se consideren siempre justificadas.
+### 2.2. Reglas específicas de la LOPDGDD sobre principios
+* **Deber de confidencialidad (Art. 5 LOPDGDD):** Los responsables, encargados y **todas las personas que intervengan en cualquier fase** del tratamiento están sujetos al deber de confidencialidad, que **se mantiene incluso después de finalizar la relación** con el responsable.
+* **Consentimiento (Art. 6 LOPDGDD):** Debe ser una manifestación de voluntad **libre, específica, informada e inequívoca** (mediante declaración o clara acción afirmativa; **no vale el consentimiento tácito** ni las casillas premarcadas).
+* **Consentimiento de menores de edad (Art. 7 LOPDGDD):** En España, el tratamiento basado en el consentimiento de un menor es lícito únicamente cuando sea **mayor de 14 años**. Para menores de 14 años se requiere el consentimiento del titular de la patria potestad o tutela.
+* **Categorías especiales de datos (Art. 9 RGPD y Art. 9 LOPDGDD):** Queda prohibido, salvo excepciones tasadas, tratar datos que revelen origen étnico o racial, opiniones políticas, convicciones religiosas o filosóficas, afiliación sindical, datos genéticos, datos biométricos dirigidos a identificar unívocamente a una persona, datos relativos a la **salud**, vida sexual u orientación sexual. *(En España, el solo consentimiento del afectado **no basta** para levantar la prohibición si la finalidad principal es identificar ideología, afiliación sindical, religión, orientación sexual, creencias u origen racial o étnico).*
 
 ---
 
-## 4. PREVENCIÓN DE RIESGOS LABORALES (LEY 31/1995)
+## 3. Derechos de las Personas Interesadas (Arts. 12–22 RGPD y Arts. 11–18 LOPDGDD)
 
-La Ley de Prevención de Riesgos Laborales (LPRL) se aplica tanto a los trabajadores de la empresa privada como al personal al servicio de las Administraciones Públicas.
+### 3.1. Disposiciones generales sobre el ejercicio de derechos
+* **Información por capas (Art. 11 LOPDGDD):** Cuando se recaben datos del afectado, el responsable puede cumplir el deber de información facilitando una **información básica** (identidad del responsable, finalidad y posibilidad de ejercer derechos) y remitiendo a una dirección electrónica con el resto de la información detallada.
+* **Plazo de respuesta (Art. 12.3 RGPD):** El responsable debe responder **sin dilación indebida** y, en todo caso, en el plazo de **1 mes** desde la recepción de la solicitud. Dicho plazo puede **prorrogarse otros 2 meses** en caso necesario (teniendo en cuenta la complejidad y el número de solicitudes), informando al interesado de la prórroga dentro del primer mes.
+* **Gratuidad:** El ejercicio de los derechos es **gratuito**. Solo si las solicitudes son manifiestamente infundadas o excesivas (especialmente por su carácter repetitivo), el responsable puede cobrar un canon razonable o negarse a actuar.
+* **Menores:** Los titulares de la patria potestad pueden ejercitar en nombre de los menores de **14 años** los derechos de acceso, rectificación, cancelación/supresión, oposición o cualesquiera otros.
 
-### 4.1. Conceptos Básicos
+### 3.2. Catálogo de Derechos (ARSULIPO / ARCO-POL)
 
-* **Riesgo Laboral:** La posibilidad de que un trabajador sufra un determinado daño derivado del trabajo. Se califica valorando conjuntamente la probabilidad de que se produzca el daño y su severidad.
-* **Daños derivados del trabajo:** Las enfermedades, patologías o lesiones sufridas con motivo u ocasión del trabajo (accidentes de trabajo y enfermedades profesionales).
-* **Condición de trabajo:** Cualquier característica del trabajo que pueda tener una influencia significativa en la generación de riesgos para la seguridad y la salud.
+| Derecho | Artículos | Contenido y alcance exacto |
+| :--- | :--- | :--- |
+| **1. Acceso** | Art. 15 RGPD<br>Art. 13 LOPDGDD | Derecho a obtener confirmación de si se están tratando o no sus datos personales y, en tal caso, acceder a ellos y a información sobre fines, categorías, destinatarios, plazo de conservación y origen. Se considera repetitivo ejercerlo más de **una vez cada 6 meses**, salvo causa legítima. |
+| **2. Rectificación** | Art. 16 RGPD<br>Art. 14 LOPDGDD | Derecho a obtener sin dilación indebida la **rectificación de datos inexactos** o a que se **completen** los datos personales que sean incompletos. El afectado debe indicar qué datos son inexactos y aportar, si procede, documentación justificativa. |
+| **3. Supresión ("Derecho al olvido")** | Art. 17 RGPD<br>Art. 15 LOPDGDD | Derecho a obtener la eliminación de sus datos cuando ya no sean necesarios para la finalidad, retire el consentimiento, se oponga al tratamiento o hayan sido tratados ilícitamente. Si se hicieron públicos, el responsable adoptará medidas razonables para informar a otros responsables (enlaces/copias). |
+| **4. Limitación del tratamiento** | Art. 18 RGPD<br>Art. 16 LOPDGDD | Consiste en **marcar los datos conservados** para limitar su tratamiento futuro (solo podrán conservarse, no usarse). Procede mientras se verifica la exactitud impugnada, si el tratamiento es ilícito pero el interesado prefiere limitación a supresión, si el responsable ya no los necesita pero el interesado sí para reclamaciones, o mientras se resuelve una oposición. |
+| **5. Portabilidad** | Art. 20 RGPD<br>Art. 17 LOPDGDD | Derecho a recibir los datos personales que haya facilitado a un responsable en un **formato estructurado, de uso común y lectura mecánica**, y a transmitirlos a otro responsable. **Solo aplica** cuando el tratamiento sea **automatizado** y esté basado en el **consentimiento** o en un **contrato** *(no aplica a tratamientos por interés público o poderes públicos)*. |
+| **6. Oposición** | Art. 21 RGPD<br>Art. 18 LOPDGDD | Derecho a oponerse en cualquier momento, por motivos relacionados con su situación particular, a tratamientos basados en **interés público/poderes públicos** o **interés legítimo** (incluida la elaboración de perfiles). Frente a fines de **mercadotecnia directa**, el derecho de oposición es absoluto y el tratamiento debe cesar de inmediato. |
+| **7. No ser objeto de decisiones individuales automatizadas** | Art. 22 RGPD | Derecho a **no ser objeto de una decisión basada únicamente en el tratamiento automatizado** (incluida la elaboración de perfiles) que produzca efectos jurídicos o afecte significativamente al interesado, salvo que sea necesaria para un contrato, esté autorizada por ley o cuente con consentimiento explícito. |
 
-### 4.2. Derechos y Obligaciones de los Empleados Públicos
+### 3.3. Bloqueo de los datos (Art. 32 LOPDGDD)
+Al rectificar o suprimir datos, el responsable está obligado a **bloquearlos** previamente (identificación y reserva técnica para impedir su tratamiento, incluida su visualización), manteniéndolos únicamente a disposición de **jueces y tribunales, Ministerio Fiscal o Administraciones Públicas competentes** para exigir posibles responsabilidades derivadas del tratamiento y solo por el **plazo de prescripción** de estas. Transcurrido dicho plazo, se procederá a su **destrucción**.
 
-* **Derechos:** Los empleados tienen derecho a una protección eficaz en materia de seguridad y salud, a recibir información y formación teórica y práctica (ej. simulacros de evacuación), a la vigilancia periódica de su estado de salud (reconocimientos médicos voluntarios, salvo excepciones), y el derecho a paralizar la actividad laboral en caso de riesgo grave e inminente.
-* **Obligaciones:** Usar adecuadamente las máquinas, equipos y EPIs (Equipos de Protección Individual), no poner fuera de funcionamiento los dispositivos de seguridad, e informar de inmediato a su superior jerárquico acerca de cualquier situación que entrañe un riesgo para la salud.
+---
 
-### 4.3. Riesgos Específicos en Informática y Trabajo de Oficina
+## 4. Puntos Trampa de Examen
 
-Para un Operador de Informática, los riesgos no suelen ser accidentes traumáticos graves, sino riesgos ergonómicos y psicosociales regulados por el **RD 488/1997 sobre Pantallas de Visualización de Datos (PVD)**:
-
-* **Fatiga Visual:** Producida por reflejos en la pantalla, mala iluminación o parpadeos. *Prevención:* Colocar la pantalla perpendicular a las fuentes de luz (ventanas), usar caracteres bien definidos y realizar pausas cortas frecuentes.
-* **Trastornos Musculoesqueléticos:** Dolores de espalda, cuello o síndrome del túnel carpiano debido a posturas estáticas prolongadas o mobiliario inadecuado. *Prevención:* Silla ajustable en altura con 5 ruedas, borde del asiento redondeado, mantener la pantalla a la altura de los ojos y usar reposapiés si no se alcanza el suelo.
-* **Fatiga Mental (Riesgo Psicosocial):** Estrés y carga mental derivados del diseño del software (aplicaciones lentas, errores del sistema) o de la presión temporal en la resolución de incidencias informáticas.
+* **Edad del consentimiento en España (Art. 7 LOPDGDD):** **14 años** *(el RGPD fija 16 por defecto, pero permite a los Estados bajarlo hasta 13; España lo fijó en 14)*.
+* **Plazo para responder a un ejercicio de derechos:** **1 mes** (prorrogable **2 meses más** en casos complejos = máximo 3 meses en total).
+* **Plazo para notificar una brecha de seguridad a la AEPD:** **72 horas** desde que se tiene constancia.
+* **Portabilidad en la Administración Pública:** **NO** se aplica a tratamientos basados en el ejercicio de poderes públicos o misión de interés público; solo aplica a tratamientos **automatizados** basados en **consentimiento** o **contrato**.
+* **Interés legítimo (Art. 6.1.f RGPD):** Las autoridades públicas **NO** pueden usar el "interés legítimo" como base jurídica en el ejercicio de sus funciones.
+* **Derecho de acceso repetitivo (Art. 13.3 LOPDGDD):** Se considera repetitivo ejercerlo más de **una vez cada 6 meses**, salvo causa legítima.
+* **DPD en las Administraciones Públicas:** Su designación es siempre **obligatoria**.
+* **Personas jurídicas y fallecidas:** El RGPD y la LOPDGDD protegen únicamente a **personas físicas vivas**.
