@@ -1,106 +1,128 @@
-# TEMA 23: INTEROPERABILIDAD ENTRE ADMINISTRACIONES PÚBLICAS EN MATERIA DE ADMINISTRACIÓN ELECTRÓNICA: INFRAESTRUCTURA Y SERVICIOS COMUNES. RED SARA (SISTEMAS DE APLICACIONES Y REDES PARA LAS ADMINISTRACIONES). ESQUEMA NACIONAL DE INTEROPERABILIDAD. PLATAFORMAS DE INTEROPERABILIDAD EXISTENTES. LA RED SARA
+# Tema 23. Interoperabilidad entre Administraciones Públicas: Infraestructura y servicios comunes. ENI. Plataformas de Interoperabilidad. Red SARA
 
 ---
 
-## 1. INTRODUCCIÓN A LA INTEROPERABILIDAD EN LA ADMINISTRACIÓN ELECTRÓNICA
+## 1. Concepto y Marco Normativo de la Interoperabilidad
 
-La interoperabilidad es la capacidad de los sistemas de información, y por ende de los procedimientos a los que estos dan soporte, de compartir datos y posibilitar el intercambio de información y conocimiento entre ellos. En el marco del sector público español, este principio es una obligación legal sustentada en la **Ley 39/2015** (Procedimiento Administrativo Común) y la **Ley 40/2015** (Régimen Jurídico del Sector Público).
+La **interoperabilidad** es la capacidad de los sistemas de información —y de los procedimientos a los que estos dan soporte— de compartir datos y posibilitar el intercambio de información y conocimiento entre ellos.
 
-Técnicamente, la interoperabilidad evita la existencia de "silos de información" (bases de datos estancas e incomunicadas) y garantiza el derecho fundamental del ciudadano recogido en el artículo 28 de la Ley 39/2015: **el derecho a no aportar documentos que ya se encuentren en poder de la Administración actuante o hayan sido elaborados por cualquier otra Administración.**
+### 1.1. Marco legal principal
+* **Ley 40/2015 (LRJSP):** En su artículo 156 regula el **Esquema Nacional de Interoperabilidad (ENI)** y el **Esquema Nacional de Seguridad (ENS)**, y en los artículos 157 y 158 impulsa la reutilización de sistemas y aplicaciones de propiedad de la Administración.
+* **Real Decreto 4/2010, de 8 de enero:** Aprueba el **Esquema Nacional de Interoperabilidad (ENI)** en el ámbito de la Administración Electrónica.
+* **Real Decreto 203/2021, de 30 de marzo:** Aprueba el Reglamento de actuación y funcionamiento del sector público por medios electrónicos (desarrolla las Leyes 39/2015 y 40/2015).
 
-### 1.1. Dimensiones de la Interoperabilidad
+### 1.2. Dimensiones de la interoperabilidad (ENI)
+El ENI contempla la interoperabilidad como una cualidad integral desde **cuatro dimensiones**:
 
-Para que el intercambio de datos sea efectivo, la interoperabilidad debe abordarse desde cuatro dimensiones:
-
-1. **Legal:** Asegurar que las leyes y normativas no supongan una barrera para el intercambio (ej. cumplimiento estricto del RGPD).
-2. **Organizativa:** Coordinar los procesos de negocio, responsabilidades y expectativas de las diferentes administraciones implicadas.
-3. **Semántica:** Garantizar que el significado de la información intercambiada se entienda exactamente de la misma manera por todas las partes (ej. estandarizar si "Fecha_Alta" tiene formato DD/MM/AAAA o AAAA-MM-DD, o si usa codificación UTF-8).
-4. **Técnica:** Relacionada con las especificaciones de la infraestructura, protocolos de red (TCP/IP, HTTPS), formatos de archivo (XML, JSON, PDF/A) e interfaces (APIs, Servicios Web SOAP/REST).
-
----
-
-## 2. EL ESQUEMA NACIONAL DE INTEROPERABILIDAD (ENI)
-
-El **Esquema Nacional de Interoperabilidad (ENI)**, regulado por el **Real Decreto 4/2010**, comprende el conjunto de criterios y recomendaciones en materia de seguridad, conservación y normalización de la información, de los formatos y de las aplicaciones que deberán ser tenidos en cuenta por las Administraciones Públicas para asegurar un nivel adecuado de interoperabilidad.
-
-### 2.1. Normas Técnicas de Interoperabilidad (NTI)
-
-El ENI no desciende al detalle técnico absoluto en su articulado general, sino que se desarrolla a través de una serie de **Normas Técnicas de Interoperabilidad (NTI)**, que son de obligado cumplimiento y establecen los estándares precisos. Las más relevantes para el operador son:
-
-* **Catálogo de estándares:** Define qué formatos de archivo son aceptables (ej. para documentos de texto: ODF, OOXML, PDF; para imágenes: JPEG, PNG, TIFF).
-* **Documento Electrónico:** Establece la estructura mínima: Contenido + Firma Electrónica + Metadatos mínimos obligatorios (Órgano, Fecha captura, Estado, etc.).
-* **Expediente Electrónico:** Define cómo agrupar documentos electrónicos, incluyendo un índice electrónico firmado que garantiza la integridad del expediente completo.
-* **Digitalización de Documentos:** Establece los requisitos (resolución, formato) para que una copia digitalizada de un documento en papel tenga la misma validez legal que el original (Copia Auténtica).
-* **Política de Firma Electrónica y de Certificados de la AGE:** Establece los formatos de firma admitidos (XAdES, CAdES, PAdES) y algoritmos criptográficos recomendados.
+| Dimensión | Qué abarca |
+| :--- | :--- |
+| **Organizativa** | Capacidad de las entidades y sus procesos para colaborar y alinear sus objetivos administrativos (ej. inventarios de procedimientos, acuerdos de intercambio). |
+| **Semántica** | Garantiza que la información intercambiada pueda ser interpretada de forma automática y con el mismo significado por cualquier aplicación (ej. modelos de datos comunes, metadatos, vocabularios). |
+| **Técnica** | Relación entre sistemas y servicios de tecnologías de la información: interfaces, protocolos de comunicación, formatos de datos y redes (ej. Red SARA, estándares abiertos). |
+| **En el tiempo** | Preservación y acceso a los documentos y expedientes electrónicos a lo largo de su ciclo de vida (independientemente de la obsolescencia tecnológica). |
 
 ---
 
-## 3. LA RED SARA (SISTEMAS DE APLICACIONES Y REDES PARA LAS ADMINISTRACIONES)
+## 2. Esquema Nacional de Interoperabilidad (RD 4/2010)
 
-La **Red SARA** es el núcleo de las comunicaciones de la Administración Electrónica española. Es una red de telecomunicaciones privada, gestionada por el Ministerio para la Transformación Digital y de la Función Pública, que interconecta a todas las Administraciones Públicas Españolas y a las instituciones europeas.
+### 2.1. Principios específicos de la interoperabilidad (Art. 4)
+1. **La interoperabilidad como cualidad integral:** Debe estar presente desde la concepción de los servicios y sistemas (*interoperabilidad por diseño*).
+2. **Carácter multidimensional de la interoperabilidad:** Abarca las dimensiones organizativa, semántica y técnica (además de su perspectiva temporal).
+3. **Enfoque de soluciones multilaterales:** Priorizar soluciones compartidas y reutilizables frente a acuerdos bilaterales aislados, favoreciendo la economía de escala.
 
-### 3.1. Arquitectura y Características Técnicas
+### 2.2. Estándares abiertos y reutilización
+* **Estándares abiertos:** Las AAPP deben utilizar estándares abiertos (y, de forma complementaria, estándares de uso generalizado por la ciudadanía) para garantizar la independencia tecnológica y el acceso sin restricciones.
+* **Licencias y reutilización (Art. 16 y 17):** Las aplicaciones declaradas de **fuentes abiertas** deben licenciarse preferentemente bajo la **EUPL** (*European Union Public Licence*) u otras licencias libres equivalentes, publicándose en el **CTT** (*Centro de Transferencia de Tecnología*).
 
-* **Topología:** SARA no es una red que parta de cero, sino una "Intranet de Intranets". Conecta la red de la Administración General del Estado (AGE) con las redes corporativas de las Comunidades Autónomas (como la RCJ en Extremadura) y con las Diputaciones/Entidades Locales (EELL).
-* **Conexión Europea:** SARA es el nodo nacional español que enlaza con la red **TESTA** (Trans European Services for Telematics between Administrations), la red privada de la Unión Europea.
-* **Tecnología Subyacente:** SARA se basa en tecnología IP/MPLS (Multiprotocol Label Switching), que garantiza alta velocidad, baja latencia y, sobre todo, Calidad de Servicio (QoS) priorizando tráfico crítico.
-* **Direccionamiento:** Utiliza un plan de direccionamiento privado y está plenamente adaptada al protocolo IPv6, trabajando bajo un esquema de conectividad de Doble Pila (Dual Stack).
-* **Seguridad Perimetral y VPN:** Al ser una red cerrada, el tráfico de los ciudadanos no circula por SARA, solo el tráfico entre servidores de la administración (B2B). Las comunicaciones que deben transitar por tramos menos seguros se cifran mediante túneles IPsec.
+### 2.3. Normas Técnicas de Interoperabilidad (NTI)
+El ENI se desarrolla mediante **Normas Técnicas de Interoperabilidad (NTI)** de obligado cumplimiento para todas las Administraciones Públicas. Las más preguntadas en examen son:
 
-### 3.2. Ventajas de la Red SARA
-
-* **Seguridad:** Aislamiento total de Internet. Menor exposición a ataques DDoS o filtraciones.
-* **Fiabilidad y Disponibilidad:** Topología en malla redundante. Si cae un nodo troncal de SARA, el protocolo de enrutamiento (BGP) redirige automáticamente el tráfico por una ruta alternativa sin interrupción de servicio.
-* **Ancho de Banda Garantizado:** Soporta el inmenso volumen de intercambio de datos (millones de transacciones diarias).
-
----
-
-## 4. INFRAESTRUCTURA Y SERVICIOS COMUNES
-
-Para evitar que cada organismo público (ministerio, consejería, ayuntamiento) tenga que desarrollar desde cero las mismas funcionalidades tecnológicas (la rueda), el Estado, apoyándose en la Red SARA, provee una serie de "Servicios Comunes" bajo el modelo de servicios en la nube (SaaS/PaaS).
-
-### 4.1. Servicios de Identidad y Firma
-
-* **Cl@ve:** Plataforma común de identificación, autenticación y firma electrónica. Integra DNIe, Certificados Digitales, Cl@ve PIN (un solo uso) y Cl@ve Permanente (contraseña + SMS/App).
-* **@firma (Plataforma de Validación):** Servicio que permite a las aplicaciones de las AAPP comprobar si una firma electrónica recibida es válida, y si el certificado utilizado no está revocado.
-* **VALIDe:** Aplicación web pública (y servicio web) para que ciudadanos y AAPP validen firmas y certificados directamente.
-* **AutoFirma:** (Mencionado en el tema 22), es la aplicación de cliente de escritorio para realizar firmas locales.
-
-### 4.2. Servicios de Notificación
-
-* **Notific@:** Gestor centralizado de notificaciones. La Administración emisora deposita la notificación, y Notific@ se encarga de enviarla por la vía que elija el ciudadano (correo postal certificado mediante el CIE de Correos, o vía telemática).
-* **DEHú (Dirección Electrónica Habilitada única):** Portal único donde los ciudadanos y empresas pueden consultar todas las notificaciones y comunicaciones electrónicas que les envían las distintas Administraciones.
-
-### 4.3. Servicios de Registro e Intercambio de Expedientes
-
-* **SIR (Sistema de Interconexión de Registros):** Infraestructura básica que permite el intercambio de asientos registrales en formato electrónico (estándar SICRES) entre las oficinas de registro físicas y telemáticas de cualquier Administración. Si un ciudadano extremeño registra un papel en Mérida dirigido al Ministerio de Cultura en Madrid, SIR digitaliza, sella y envía el asiento electrónicamente en segundos, y el papel se devuelve al ciudadano.
-* **ORVE (Oficina de Registro Virtual):** Aplicación en la nube para oficinas de asistencia en materia de registros que no disponen de sistema propio, conectada directamente a SIR.
-* **GEISER:** Solución integral de gestión de registro, destinada a ser el registro principal para todas las entidades de la AGE y organismos vinculados.
-* **INSIDE:** Sistema para la gestión y archivo de expedientes electrónicos y su remisión entre organismos, cumpliendo con la NTI.
-* **Archive:** Solución de archivo definitivo para la conservación a largo plazo de expedientes electrónicos cerrados.
+* **Catálogo de estándares:** Define los formatos permitidos (ej. PDF/A, ODF, OOXML, XML, PNG, etc.).
+* **Documento electrónico** y **Expediente electrónico:** Estructura, componentes (contenido, firma electrónica y metadatos mínimos obligatorios) e índice electrónico.
+* **Digitalización de documentos:** Requisitos para crear copias electrónicas auténticas a partir de papel (resolución mínima de **200 ppp**, formatos admitidos, metadatos).
+* **Política de firma y sello electrónicos y de certificados de la Administración:** Formatos de firma admitidos (**XAdES**, **CAdES**, **PAdES**).
+* **Modelo de Datos para el Intercambio de Asientos entre Entidades Registrales (SICRES 3.0):** Base técnica del sistema SIR.
+* **Protocolos de intermediación de datos.**
+* **Relación de modelos de datos** y **Política de gestión de documentos electrónicos**.
+* **Reutilización de recursos de información** (datos abiertos).
 
 ---
 
-## 5. PLATAFORMAS DE INTEROPERABILIDAD EXISTENTES (PID)
+## 3. Infraestructuras y Servicios Comunes de Administración Electrónica
 
-El pilar técnico fundamental que materializa el derecho del ciudadano a no aportar documentos es la **Plataforma de Intermediación de Datos (PID)**, accesible a través de la red SARA.
+Para evitar que cada Administración desarrolle sus propias herramientas desde cero, la Administración General del Estado (a través de la Secretaría General de Administración Digital / Agencia Estatal de Administración Digital) ofrece un catálogo de **servicios comunes** reutilizables:
 
-### 5.1. ¿Qué es la PID?
+| Servicio / Plataforma | Función principal |
+| :--- | :--- |
+| **Cl@ve** | Plataforma común de **identificación, autenticación y firma electrónica** para ciudadanos (Cl@ve PIN / Móvil, Cl@ve Permanente, DNIe y certificados electrónicos). |
+| **@firma** | Plataforma de **validación de certificados y firmas electrónicas** de cualquier prestador de servicios de confianza reconocido. |
+| **VALIDe** | Servicio web de validación de firmas y certificados, y generación de firmas electrónicas. |
+| **Port@firmas** | Herramienta para el flujo de trabajo de firma electrónica de documentos por parte de los empleados públicos y cargos de la Administración. |
+| **SIR** (*Sistema de Interconexión de Registros*) | Permite el intercambio electrónico de asientos registrales y documentación adjunta entre todas las oficinas de registro de las AAPP, evitando el envío en papel. Usa la NTI **SICRES 3.0**. |
+| **ORVE** (*Oficina de Registro Virtual*) | Aplicación en la nube que permite a las entidades (especialmente ayuntamientos) digitalizar y enviar registros a través de SIR sin desplegar infraestructura propia. |
+| **DIR3** (*Directorio Común*) | Inventario unificado y codificado de **Unidades Orgánicas y Oficinas** de todas las AAPP (imprescindible para SIR, FACe y notificaciones). |
+| **SIA** (*Sistema de Información Administrativa*) | Inventario de procedimientos administrativos y servicios prestados por las AAPP. |
+| **DEHú** (*Dirección Electrónica Habilitada única*) | Punto centralizado donde ciudadanos y empresas pueden consultar y comparecer a sus **notificaciones y comunicaciones electrónicas** de las distintas AAPP. |
+| **Notific@** | Servicio común que gestiona el envío masivo de notificaciones y comunicaciones hacia DEHú, Carpeta Ciudadana y correo postal. |
+| **FACe** | Punto General de Entrada de **Facturas Electrónicas** de la Administración General del Estado (y entidades adheridas). |
+| **Carpeta Ciudadana** | Punto de acceso personalizado para que el ciudadano consulte sus expedientes, citas, notificaciones, registros y datos en poder de las AAPP. |
+| **GEISER** | Solución integral de registro electrónico de entrada/salida en la nube. |
+| **INSIDE** | Sistema para la gestión de documentos y expedientes electrónicos en formato ENI. |
+| **ARCHIVE** | Servicio de archivo electrónico definitivo a largo plazo. |
 
-Es una arquitectura orientada a servicios (SOA). La PID actúa como un nodo de conmutación central de Servicios Web. En lugar de que la Junta de Extremadura tenga que establecer conexiones dedicadas punto a punto con la Policía Nacional (para comprobar el DNI), con el SEPE (para comprobar el desempleo) y con la AEAT (para comprobar estar al corriente de pago), la Junta realiza una única petición estandarizada a la PID, y la PID se encarga de rutear la consulta al emisor original de los datos, devolviendo el resultado de forma segura y auditada.
+---
 
-### 5.2. Sustitución de Certificados en Soporte Papel (SCSP)
+## 4. Plataformas de Interoperabilidad Existentes
 
-Es el estándar técnico (basado en XML/SOAP) utilizado dentro de la PID.
+El objetivo de las plataformas de interoperabilidad es hacer efectivo el derecho del ciudadano a **no aportar datos y documentos que ya obren en poder de las Administraciones Públicas** (Art. 28 de la Ley 39/2015).
 
-* **Sincronicidad:** Las consultas SCSP son síncronas. El sistema informático de la administración (ej. la aplicación de becas de la Junta) hace una petición web ("¿Está empadronado el usuario 12345678Z en Mérida?") y la PID responde en tiempo real (milisegundos) "Sí" o "No", sin que un funcionario humano intervenga.
-* **Seguridad y Auditoría:** Toda transacción SCSP debe ir firmada electrónicamente por el sistema que la pide (con un certificado de sello de órgano). Además, requiere especificar un "Código de Procedimiento" exacto y una justificación legal. La PID audita absolutamente todas las consultas para evitar accesos indebidos de funcionarios (control estricto de la LOPDGDD).
+### 4.1. Plataforma de Intermediación de Datos (PID) — Red Estatal
+* Gestionada por la Administración General del Estado y desplegada sobre la **Red SARA**.
+* Actúa como **nodo central de intermediación** entre:
+  * **Organismos Cesionarios (requirentes):** AAPP que necesitan consultar un dato para tramitar un procedimiento.
+  * **Organismos Cedentes (emisores):** Organismos titulares del dato (Dirección General de la Policía para DNI, INE para empadronamiento, AEAT para datos tributarios, TGSS para Seguridad Social, Ministerio de Educación para títulos, etc.).
+* **Servicios destacados en la PID:**
+  * **SVDI:** Servicio de Verificación de Datos de Identidad.
+  * **SVDR:** Servicio de Verificación de Datos de Residencia.
+* Utiliza el protocolo estándar **SCSP** (*Sustitución de Certificados en Soporte Papel*).
 
-### 5.3. Servicios más demandados a través de la PID
+### 4.2. Nodos Autonómicos de Interoperabilidad
+Las Comunidades Autónomas disponen de sus propios nodos conectados a la PID estatal a través de Red SARA para dar servicio a sus consejerías y entidades locales.
+* En **Extremadura**, el sistema autonómico de interoperabilidad es la **Plataforma de Intermediación de Datos de la Junta de Extremadura (PIDEx / Nodo de Interoperabilidad de Extremadura)**, integrada con la PID estatal.
 
-* Verificación de Identidad (DNI/NIE) - Dirección General de la Policía.
-* Verificación de Datos de Residencia (Empadronamiento) - INE.
-* Estar al corriente de obligaciones tributarias - AEAT.
-* Estar al corriente de pagos con la Seguridad Social - TGSS.
-* Titulación Universitaria o No Universitaria - Ministerio de Educación.
-* Consulta de Antecedentes Penales - Ministerio de Justicia.
+### 4.3. Interoperabilidad Europea
+* **TESTA** (*Trans European Services for Telematics between Administrations*): Red privada transeuropea que interconecta las redes nacionales (como Red SARA en España) con las instituciones de la Unión Europea.
+* **eIDAS** (Reglamento UE 910/2014 y su reforma eIDAS 2): Marco europeo para el reconocimiento transfronterizo de identidades electrónicas y servicios de confianza (firma, sello, sellado de tiempo).
+* **Marco Europeo de Interoperabilidad (EIF):** Referente estratégico europeo en el que se inspira el ENI español.
+
+---
+
+## 5. La Red SARA (Sistemas de Aplicaciones y Redes para las Administraciones)
+
+La **Red SARA** es el conjunto de infraestructuras de comunicaciones y servicios básicos que conecta las redes de las distintas **Administraciones Públicas españolas** (Administración General del Estado, Comunidades Autónomas y Entidades Locales) y las enlaza con la **red europea TESTA**.
+
+### 5.1. Características principales
+* **Red privada y segura:** Independiente de Internet pública, cifrada y con alta disponibilidad y calidad de servicio (QoS).
+* **Interconexión jerárquica y controlada:** Las redes de cada Administración no se conectan directamente entre sí, sino a través de puntos de presencia seguros.
+* **Áreas de Conexión (AC):** Son los puntos de entrada a la Red SARA donde se conectan los distintos organismos (ministerios, comunidades autónomas, diputaciones, ayuntamientos) mediante dispositivos de interconexión y seguridad gestionados (**PDI** — *Punto de Interconexión* / cortafuegos perimetrales).
+* **Interconexión con la UE:** A través de la pasarela hacia la red **TESTA**.
+
+### 5.2. Servicios que presta la Red SARA
+1. **Conectividad y transporte de red:** Interconexión IP segura entre organismos, acceso a Internet corporativo y acceso a la red europea TESTA.
+2. **Servicios horizontales básicos:** DNS interno de las AAPP, sincronización horaria segura (**NTP**), correo electrónico seguro entre administraciones y directorio.
+3. **Alojamiento y acceso a servicios comunes:** Es la autopista sobre la que corren **SIR**, **PID**, **@firma**, **Cl@ve**, **DIR3**, **DEHú**, **FACe**, etc.
+
+---
+
+## 6. Puntos Trampa de Examen
+
+* **Norma que aprueba el ENI:** **Real Decreto 4/2010**, de 8 de enero (no confundir con el ENS, que es el **Real Decreto 311/2022**).
+* **Dimensiones del ENI:** Organizativa, semántica y técnica (y su perspectiva en el tiempo). *No confundir con las dimensiones de seguridad del ENS* (disponibilidad, autenticidad, integridad, confidencialidad y trazabilidad).
+* **SIR vs. DIR3 vs. SIA:**
+  * **SIR** intercambia asientos registrales (usa **SICRES 3.0**).
+  * **DIR3** codifica **unidades orgánicas y oficinas**.
+  * **SIA** cataloga **procedimientos administrativos**.
+* **SVDI y SVDR:** Son servicios de la **PID** para verificar **Identidad** (DNI) y **Residencia** (empadronamiento), evitando pedir fotocopias al ciudadano.
+* **Red SARA vs. Red TESTA:** **SARA** es la red estatal española que une AGE, CCAA y Entidades Locales; **TESTA** es la red europea a la que se conecta SARA.
+* **Resolución mínima en la NTI de Digitalización:** **200 ppp** (píxeles por pulgada).
+* **Licencia preferente para software de fuentes abiertas en el ENI:** **EUPL** (*European Union Public Licence*).
