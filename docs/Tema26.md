@@ -1,151 +1,153 @@
-# TEMA 26: EL PERSONAL AL SERVICIO DE LA COMUNIDAD AUTÓNOMA DE EXTREMADURA. LA LEY DE FUNCIÓN PÚBLICA DE EXTREMADURA. CLASES DE PERSONAL. DERECHOS Y DEBERES. SITUACIONES ADMINISTRATIVAS. RÉGIMEN DISCIPLINARIO
+# Tema 26. Estatuto Básico del Empleado Público (TREBEP)
 
 ---
 
-## 1. INTRODUCCIÓN Y MARCO NORMATIVO
+## 1. Objeto y Ámbito de Aplicación (Título I, Arts. 1 a 7)
 
-El régimen jurídico del personal al servicio de la Administración autonómica extremeña se rige por la **Ley 13/2015, de 8 de abril, de Función Pública de Extremadura**. Esta ley adapta y desarrolla a nivel autonómico los preceptos básicos establecidos a nivel estatal por el Texto Refundido de la Ley del Estatuto Básico del Empleado Público (TREBEP, Real Decreto Legislativo 5/2015).
+La norma vigente es el **Real Decreto Legislativo 5/2015, de 30 de octubre**, por el que se aprueba el texto refundido de la Ley del Estatuto Básico del Empleado Público (**TREBEP**).
 
-El objetivo de esta ley es configurar una Administración pública profesional, objetiva y eficaz, garantizando que el acceso al empleo público se realice bajo los principios constitucionales de **igualdad, mérito y capacidad**.
+### 1.1. Objeto y fundamentos de actuación (Art. 1)
+* **Objeto:** Establecer las bases del régimen estatutario de los funcionarios públicos incluidos en su ámbito de aplicación y determinar las normas aplicables al personal laboral al servicio de las Administraciones Públicas.
+* **Fundamentos de actuación principales:** Servicio a los ciudadanos y a los intereses generales; igualdad, mérito y capacidad en el acceso y en la promoción profesional; sometimiento pleno a la ley y al Derecho; igualdad de trato entre mujeres y hombres; objetividad, profesionalidad e imparcialidad; eficacia, transparencia y evaluación de la gestión.
 
----
+### 1.2. Ámbito de aplicación (Arts. 2 a 7)
+El TREBEP se aplica al personal funcionario y, en lo que proceda, al personal laboral al servicio de:
+1. La **Administración General del Estado (AGE)**.
+2. Las **Administraciones de las Comunidades Autónomas** y de las ciudades de Ceuta y Melilla.
+3. Las **Administraciones de las Entidades Locales**.
+4. Los **organismos públicos, agencias y demás entidades de derecho público** con personalidad jurídica propia, vinculadas o dependientes de cualquiera de las AAPP.
+5. Las **Universidades Públicas**.
 
-## 2. CLASES DE PERSONAL
-
-La Ley de Función Pública clasifica al personal al servicio de la Administración de la Comunidad Autónoma de Extremadura en cuatro categorías fundamentales:
-
-### 2.1. Funcionarios de Carrera
-
-Son quienes, en virtud de nombramiento legal, están vinculados a una Administración Pública por una relación estatutaria regulada por el Derecho Administrativo para el desempeño de servicios profesionales retribuidos de carácter **permanente**.
-
-* Tienen reservado en exclusiva el ejercicio de las funciones que impliquen la **participación directa o indirecta en el ejercicio de las potestades públicas** o en la salvaguardia de los intereses generales del Estado y de las Administraciones Públicas.
-
-### 2.2. Funcionarios Interinos
-
-Son los que, por razones expresamente justificadas de **necesidad y urgencia**, son nombrados como tales para el desempeño de funciones propias de funcionarios de carrera, cuando se dé alguna de las siguientes circunstancias:
-
-* La existencia de plazas vacantes cuando no sea posible su cobertura por funcionarios de carrera (duración máxima de 3 años, tras los cuales la plaza debe ser ofertada o amortizada).
-* La sustitución transitoria de los titulares (ej. una baja por maternidad o enfermedad larga).
-* La ejecución de programas de carácter temporal (duración máxima de 3 años, ampliable a 12 meses más).
-* El exceso o acumulación de tareas (plazo máximo de 9 meses dentro de un periodo de 18 meses).
-* *Cese:* Cesan cuando desaparecen las causas de urgencia que motivaron su nombramiento, cuando la plaza se cubre por un funcionario de carrera, o por finalizar el plazo legal máximo.
-
-### 2.3. Personal Laboral
-
-Es el personal que en virtud de contrato de trabajo formalizado por escrito, en cualquiera de las modalidades de contratación de personal previstas en la legislación laboral, presta servicios retribuidos por las Administraciones Públicas. Su relación se rige por el **Derecho Laboral** (Estatuto de los Trabajadores) y el Convenio Colectivo, no por el Derecho Administrativo.
-
-* En función de la duración del contrato, puede ser: **fijo**, por **tiempo indefinido** o **temporal**.
-
-### 2.4. Personal Eventual
-
-Son aquellos que, en virtud de nombramiento y con carácter **no permanente**, solo realizan funciones expresamente calificadas como de **confianza o asesoramiento especial** (ej. los asesores políticos de un Consejero).
-
-* Su nombramiento y cese son **libres**.
-* Cesan automáticamente cuando cesa la autoridad que los nombró.
-* El tiempo de servicio como eventual nunca puede computar como mérito para el acceso a la Función Pública ni para la promoción interna.
+* **Personal docente y personal estatutario de los Servicios de Salud (Art. 2.3):** Se rigen por la legislación específica dictada por el Estado y las CCAA y por el TREBEP, **excepto** en lo relativo a carrera profesional, retribuciones complementarias y movilidad voluntaria entre AAPP (que se regulan por su normativa propia).
+* **Personal con legislación específica propia (Art. 4):** El TREBEP solo se aplica directamente cuando así lo disponga su legislación específica a: personal de las Cortes Generales y Asambleas Legislativas, órganos constitucionales, Jueces/Magistrados/Fiscales, personal militar de las Fuerzas Armadas, Fuerzas y Cuerpos de Seguridad, personal del CNI, Banco de España y Sociedad Estatal Correos y Telégrafos.
+* **Personal laboral (Art. 7):** Se rige, además de por la legislación laboral y normas convencionales, por los preceptos del TREBEP que así lo dispongan.
 
 ---
 
-## 3. DERECHOS Y DEBERES DEL EMPLEADO PÚBLICO
+## 2. Clases de Personal al Servicio de las AAPP (Título II, Arts. 8 a 13)
 
-### 3.1. Derechos Individuales
+### 2.1. Concepto y clasificación (Art. 8)
+Son **empleados públicos** quienes desempeñan funciones retribuidas en las Administraciones Públicas al servicio de los intereses generales. Se clasifican en **cuatro clases**:
 
-* A la inamovilidad en la condición de funcionario de carrera.
+| Clase de personal | Naturaleza de la relación | Notas clave de examen |
+| :--- | :--- | :--- |
+| **1. Funcionarios de carrera** (Art. 9) | Estatutaria (Derecho Administrativo), permanente. | Nombramiento legal. El ejercicio de funciones que impliquen participación directa o indirecta en el ejercicio de **potestades públicas** corresponde **exclusivamente** a los funcionarios públicos. |
+| **2. Funcionarios interinos** (Art. 10) | Estatutaria (Derecho Administrativo), temporal. | Nombrados por razones expresamente justificadas de **necesidad y urgencia**. Se les aplica el régimen general de los funcionarios de carrera en cuanto sea adecuado a su naturaleza temporal. |
+| **3. Personal laboral** (Art. 11) | Contrato de trabajo (Derecho Laboral). | Puede ser **fijo**, por **tiempo indefinido** o **temporal**. |
+| **4. Personal eventual** (Art. 12) | Nombramiento no permanente. | Funciones expresamente calificadas como de **confianza o asesoramiento especial**. Nombramiento y cese libres; cesa automáticamente al cesar la autoridad. **No constituye mérito** para el acceso a la Función Pública ni para la promoción interna. |
+
+### 2.2. Supuestos tasados de nombramiento de Funcionarios Interinos (Art. 10)
+*(Redacción vigente tras la Ley 20/2021 de reducción de la temporalidad)*
+
+1. **Plazas vacantes** cuando no sea posible su cobertura por funcionarios de carrera: duración máxima de **3 años**.
+2. **Sustitución transitoria** de los titulares: durante el tiempo estrictamente necesario.
+3. **Ejecución de programas de carácter temporal:** duración máxima de **3 años**, ampliable hasta **12 meses más** por las leyes de Función Pública.
+4. **Exceso o acumulación de tareas:** plazo máximo de **9 meses**, dentro de un periodo de **18 meses**.
+
+### 2.3. Personal Directivo Profesional (Art. 13)
+* No es una quinta clase del art. 8, sino una figura específica que desarrolla funciones directivas profesionales.
+* Su designación atiende a principios de **mérito, capacidad e idoneidad**, mediante procedimientos que garanticen la publicidad y concurrencia.
+* Está sujeto a **evaluación** con arreglo a criterios de eficacia, eficiencia, responsabilidad por su gestión y control de resultados.
+* La determinación de sus condiciones de empleo **no tiene la consideración de materia objeto de negociación colectiva**.
+
+---
+
+## 3. Derechos de los Empleados Públicos (Título III, Cap. I, Arts. 14 y 15)
+
+### 3.1. Derechos individuales (Art. 14)
+* A la **inamovilidad** en la condición de funcionario de carrera.
 * Al desempeño efectivo de las funciones o tareas propias de su condición profesional.
-* A la progresión en la carrera profesional y promoción interna (según principios de igualdad, mérito y capacidad).
-* A percibir las retribuciones y las indemnizaciones por razón del servicio.
-* A la formación continua y a la actualización permanente.
-* Al respeto de su intimidad, orientación sexual, propia imagen y dignidad en el trabajo (frente al acoso sexual, moral o laboral).
+* A la **progresión en la carrera profesional y promoción interna** según principios de igualdad, mérito y capacidad.
+* A percibir las **retribuciones** y las indemnizaciones por razón del servicio.
+* A participar en la consecución de los objetivos atribuidos a la unidad y a ser informado por sus superiores.
+* A la **defensa jurídica y protección** de la Administración en procedimientos derivados del ejercicio legítimo de sus funciones.
+* A la **formación continua** y a la actualización permanente de sus conocimientos (preferentemente en horario laboral).
+* Al respeto de su **intimidad**, orientación e identidad sexual, propia imagen y dignidad en el trabajo, frente al acoso sexual, por razón de sexo, moral y laboral.
+* A la no discriminación por cualquier condición o circunstancia personal o social.
+* A la adopción de medidas que favorezcan la **conciliación** de la vida personal, familiar y laboral.
+* A la **intimidad en el uso de dispositivos digitales** y a la **desconexión digital** (incorporado por la LOPDGDD).
+* A la libertad de expresión dentro de los límites del ordenamiento jurídico.
+* A recibir protección eficaz en materia de **seguridad y salud en el trabajo**.
 * A las vacaciones, descansos, permisos y licencias.
-* A la jubilación.
+* A la jubilación y a las prestaciones de Seguridad Social correspondientes.
+* A la libre asociación profesional.
 
-### 3.2. Derechos Colectivos
-
-* A la libertad sindical.
-* A la negociación colectiva y a la participación en la determinación de las condiciones de trabajo.
-* Al ejercicio del derecho de huelga (con garantía del mantenimiento de los servicios esenciales).
-* Al planteamiento de conflictos colectivos de trabajo.
-* Al derecho de reunión.
-
-### 3.3. Deberes y Código de Conducta
-
-Los empleados públicos deben ajustar su actuación a los principios de objetividad, integridad, neutralidad, responsabilidad, imparcialidad, confidencialidad, dedicación al servicio público, transparencia, ejemplaridad, austeridad, accesibilidad, eficacia, honradez y respeto a la igualdad entre mujeres y hombres.
-
-Obligaciones concretas:
-
-* Obedecer las instrucciones y órdenes profesionales de los superiores, *salvo que constituyan una infracción manifiesta del ordenamiento jurídico* (en cuyo caso deberán comunicarlo por escrito).
-* Guardar secreto de las materias clasificadas y de los datos personales (confidencialidad).
-* Abstenerse en aquellos asuntos en los que tengan un interés personal, familiar o societario.
+### 3.2. Derechos individuales ejercidos colectivamente (Art. 15)
+Son exactamente **cinco**:
+1. A la **libertad sindical**.
+2. A la **negociación colectiva** y a la participación en la determinación de las condiciones de trabajo.
+3. Al ejercicio de la **huelga**, con la garantía del mantenimiento de los **servicios esenciales** de la comunidad.
+4. Al planteamiento de **conflictos colectivos** de trabajo.
+5. Al derecho de **reunión**.
 
 ---
 
-## 4. SITUACIONES ADMINISTRATIVAS
+## 4. Carrera Profesional, Promoción Interna y Evaluación del Desempeño (Título III, Cap. II, Arts. 16 a 20)
 
-Los funcionarios de carrera pueden hallarse en alguna de las siguientes situaciones administrativas (un tema clásico de examen):
+### 4.1. Modalidades de carrera de los funcionarios de carrera (Art. 16)
+La carrera profesional es el conjunto ordenado de oportunidades de ascenso y expectativas de progreso profesional conforme a los principios de igualdad, mérito y capacidad. Comprende **cuatro modalidades** (que pueden aplicarse de forma aislada o simultánea):
 
-### 4.1. Servicio Activo
+| Modalidad | Definición exacta |
+| :--- | :--- |
+| **Carrera horizontal** | Progresión de grado, categoría, escalón u otros conceptos análogos, **sin necesidad de cambiar de puesto de trabajo**. |
+| **Carrera vertical** | Ascenso en la estructura de puestos de trabajo por los procedimientos de provisión (concurso o libre designación). |
+| **Promoción interna vertical** | Ascenso desde un cuerpo o escala de un **Subgrupo** (o Grupo) a otro **superior**. |
+| **Promoción interna horizontal** | Acceso a cuerpos o escalas del **mismo Subgrupo profesional**. |
 
-Es la situación ordinaria. Quienes presten servicios en su plaza o puesto, los que estén en comisión de servicios (prestando servicio temporalmente en otro puesto) y quienes disfruten de licencias o permisos. Conservan todos sus derechos y retribuciones.
+### 4.2. Reglas de la Carrera Horizontal y la Promoción Interna (Arts. 17 y 18)
+* **Carrera horizontal (Art. 17):** Se valora la trayectoria y actuación profesional, la calidad de los trabajos realizados, los conocimientos adquiridos y el resultado de la **evaluación del desempeño**. Los ascensos serán consecutivos con carácter general.
+* **Promoción interna (Art. 18):**
+  * Se realiza mediante procesos selectivos que garanticen igualdad, mérito y capacidad.
+  * Requisitos: poseer los requisitos exigidos para el ingreso, tener una **antigüedad de al menos 2 años de servicio activo** en el inferior Subgrupo (o Grupo), y superar las pruebas selectivas.
+* **Personal laboral (Art. 19):** Su carrera y promoción se hace efectiva a través de los procedimientos previstos en el Estatuto de los Trabajadores o en los convenios colectivos.
 
-### 4.2. Servicios Especiales
-
-Se pasa a esta situación cuando el funcionario es nombrado para un alto cargo político (ej. es elegido Alcalde, Diputado de la Asamblea, Consejero de la Junta, Defensor del Pueblo, o destinado a organismos internacionales).
-
-* **Efectos:** No cobran el sueldo de funcionario (cobran del cargo político). Sin embargo, se les **reserva la plaza** y el tiempo que permanezcan en servicios especiales **les computa a efectos de trienios, ascensos y derechos pasivos** (jubilación) como si estuvieran en servicio activo.
-
-### 4.3. Servicio en otras Administraciones Públicas
-
-Aplicable a los funcionarios que, mediante sistemas de provisión de puestos, obtienen destino en una Administración distinta a la de origen (ej. un funcionario de la Junta de Extremadura que gana un concurso de traslados a un Ministerio del Estado). Conservan la condición de funcionario de su Administración de origen.
-
-### 4.4. Excedencia
-
-Supone la separación temporal del servicio activo. Existen diversas modalidades:
-
-* **Voluntaria por interés particular:** Requiere haber prestado servicios efectivos durante al menos **5 años** inmediatamente anteriores. No se cobra sueldo, no computa para trienios ni ascensos, y no hay reserva de plaza.
-* **Voluntaria por agrupación familiar:** Cuando el cónyuge reside en otra localidad por haber obtenido allí un puesto de trabajo definitivo como funcionario. Sin tiempo mínimo previo. Mismos efectos que la anterior.
-* **Por cuidado de familiares:** Para el cuidado de hijos (hasta 3 años) o cuidado de familiar a cargo (hasta 2º grado que no pueda valerse por sí mismo, máximo 3 años). **Efectos muy favorables:** El tiempo computa a efectos de trienios, carrera y jubilación. Reserva del mismo puesto de trabajo durante al menos los dos primeros años.
-* **Por razón de violencia de género:** Para hacer efectiva su protección o el derecho a la asistencia social integral. Sin requisito de tiempo mínimo de servicios. Conservan todos sus derechos, cobrando los primeros 2 meses sus retribuciones íntegras.
-
-### 4.5. Suspensión de Funciones
-
-Priva temporalmente al funcionario del ejercicio de sus funciones y de sus derechos (no trabaja y no cobra). Puede ser:
-
-* **Provisional:** Como medida cautelar durante la tramitación de un procedimiento judicial o expediente disciplinario. (No puede exceder de 6 meses, salvo paralización imputable al funcionario). Cobrará las retribuciones básicas, pero no las complementarias.
-* **Firme:** Impuesta por sentencia penal firme o sanción disciplinaria. Comporta la pérdida del puesto de trabajo si excede de 6 meses.
+### 4.3. La Evaluación del Desempeño (Art. 20)
+* **Concepto:** Procedimiento mediante el cual se mide y valora la **conducta profesional** y el **rendimiento o el logro de resultados**.
+* **Criterios obligatorios:** Transparencia, objetividad, imparcialidad y no discriminación, sin menoscabo de los derechos de los empleados públicos.
+* **Efectos:** Las AAPP determinarán sus efectos sobre la **carrera profesional horizontal**, la **formación**, la **provisión de puestos de trabajo** y la percepción de las **retribuciones complementarias** (art. 24).
+* La continuidad en un puesto de trabajo obtenido por **concurso** quedará vinculada a la evaluación del desempeño.
 
 ---
 
-## 5. RÉGIMEN DISCIPLINARIO
+## 5. Derechos Retributivos (Título III, Cap. III, Arts. 21 a 30)
 
-El régimen disciplinario sanciona el incumplimiento de los deberes de los empleados públicos. La potestad disciplinaria se ejerce de acuerdo con los principios de tipicidad, irretroactividad (salvo norma sancionadora más favorable), proporcionalidad y presunción de inocencia.
+### 5.1. Clasificación de las retribuciones de los funcionarios (Art. 22)
+Las cuantías de las retribuciones básicas y el incremento de las complementarias se reflejan cada año en la **Ley de Presupuestos Generales del Estado** (Art. 21). Se clasifican en **básicas** y **complementarias**:
 
-### 5.1. Faltas Disciplinarias
+#### A) Retribuciones Básicas (Art. 23)
+Retribuyen al funcionario según la adscripción de su cuerpo o escala a un determinado Subgrupo o Grupo y por su antigüedad. Están integradas **única y exclusivamente** por:
+* **Sueldo:** Asignado a cada Subgrupo o Grupo de clasificación profesional (A1, A2, B, C1, C2).
+* **Trienios:** Cantidad igual para cada Subgrupo o Grupo por cada **3 años de servicio**.
 
-Se clasifican en tres grados:
+#### B) Retribuciones Complementarias (Art. 24)
+Retribuyen las características de los puestos de trabajo, la carrera profesional o el desempeño, rendimiento o resultados alcanzados. Atienden a los siguientes factores:
+1. La **progresión alcanzada** dentro del sistema de carrera administrativa.
+2. La **especial dificultad técnica, responsabilidad, dedicación, incompatibilidad** exigible o condiciones de **peligrosidad o penosidad**.
+3. El **grado de interés, iniciativa o esfuerzo** con que el funcionario desempeña su trabajo y el **rendimiento o resultados** obtenidos.
+4. Los **servicios extraordinarios** prestados fuera de la jornada normal de trabajo.
 
-* **Muy Graves:** Previstas en el TREBEP estatal. Ejemplos: Discriminación, abandono del servicio, emisión de informes manifiestamente ilegales, violación de la imparcialidad, agresión grave, acoso laboral o sexual.
-* **Graves:** Reguladas en la Ley autonómica. Ejemplos: Falta de obediencia, abuso de autoridad, atentado grave a la dignidad, causar daños graves en los locales o documentos, el incumplimiento injustificado de la jornada laboral que acumulado suponga más de 10 horas al mes.
-* **Leves:** Ejemplos: El retraso, negligencia o descuido en el cumplimiento de sus funciones, la falta de asistencia injustificada de 1 día, el incumplimiento del horario de trabajo.
+#### C) Pagas Extraordinarias (Art. 22.4)
+* Son **dos al año** (junio y diciembre).
+* Cada una tiene el importe de **una mensualidad de retribuciones básicas** más la **totalidad de las retribuciones complementarias**, **EXCEPTO** las correspondientes al grado de interés/rendimiento (art. 24.c) y a los servicios extraordinarios (art. 24.d).
 
-### 5.2. Sanciones
+### 5.2. Otras retribuciones y reglas especiales (Arts. 25 a 30)
+* **Funcionarios interinos (Art. 25):** Perciben las retribuciones básicas y pagas extraordinarias correspondientes al Subgrupo/Grupo, las complementarias que procedan y **se les reconocen los trienios** correspondientes a los servicios prestados.
+* **Funcionarios en prácticas (Art. 26):** Como mínimo, las retribuciones correspondientes al **sueldo del Subgrupo o Grupo** en el que aspiren a ingresar.
+* **Personal laboral (Art. 27):** Se determinan de acuerdo con la legislación laboral, el convenio colectivo aplicable y el contrato de trabajo.
+* **Indemnizaciones por razón del servicio (Art. 28):** Dietas, desplazamientos, etc. (no son retribuciones salariales).
+* **Retribuciones diferidas (Art. 29):** Aportaciones a planes de pensiones o contratos de seguro colectivos.
+* **Deducción de retribuciones (Art. 30):**
+  * La diferencia en cómputo mensual entre la jornada reglamentaria y la efectivamente realizada da lugar a la deducción proporcional de haberes, **sin perjuicio de la sanción disciplinaria** que pueda corresponder.
+  * **Ejercicio del derecho de huelga:** No devenga retribución durante el tiempo de huelga, pero la deducción **NO tiene carácter de sanción disciplinaria** ni afecta al régimen de prestaciones sociales.
 
-Las sanciones aplicables pueden ser:
+---
 
-* **Separación del servicio:** Solo para faltas **muy graves**. Implica la pérdida definitiva de la condición de funcionario (despido total).
-* **Suspensión firme de funciones, o de empleo y sueldo:** Hasta un máximo de 6 años.
-* **Traslado forzoso** con o sin cambio de localidad de residencia.
-* **Demérito:** Penalización a efectos de carrera, promoción o movilidad.
-* **Apercibimiento:** Solo aplicable por escrito para las faltas leves. (Equivale a una reprimenda formal).
+## 6. Puntos Trampa de Examen
 
-### 5.3. Prescripción de Faltas y Sanciones
-
-Tanto la posibilidad de sancionar una falta, como la obligación de cumplir una sanción impuesta, caducan (prescriben) por el paso del tiempo.
-
-* **Faltas:**
-  * Muy graves: prescriben a los **3 años**.
-  * Graves: prescriben a los **2 años**.
-  * Leves: prescriben a los **6 meses**.
-* **Sanciones:**
-  * Impuestas por faltas Muy Graves: prescriben a los **3 años**.
-  * Impuestas por faltas Graves: prescriben a los **2 años**.
-  * Impuestas por faltas Leves: prescriben al **año**.
+* **4 clases de empleados públicos (Art. 8):** Funcionarios de carrera, interinos, laboral y eventual. El **personal directivo profesional (Art. 13)** NO está en la lista del art. 8.
+* **Plazos máximos de interinos (Art. 10):** Vacante (**3 años**), programa temporal (**3 años + 12 meses**), acumulación de tareas (**9 meses en un periodo de 18 meses**).
+* **Inamovilidad:** Es un derecho exclusivo de los **funcionarios de carrera**, no de todos los empleados públicos.
+* **Derechos individuales vs. colectivos:** La **libre asociación profesional** es un derecho individual (Art. 14), mientras que la **libertad sindical** es un derecho individual ejercido colectivamente (Art. 15).
+* **Antigüedad para promoción interna (Art. 18):** Mínimo **2 años de servicio activo** en el inferior Subgrupo o Grupo.
+* **Pagas extraordinarias (Art. 22.4):** Excluyen expresamente los complementos ligados al **rendimiento/esfuerzo (art. 24.c)** y a los **servicios extraordinarios (art. 24.d)**.
+* **Deducción por huelga (Art. 30.2):** **Nunca** tiene carácter de sanción disciplinaria ni afecta a las prestaciones sociales.
