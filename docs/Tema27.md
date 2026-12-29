@@ -1,121 +1,129 @@
-# TEMA 27: LA LEY 39/2015: EL ACTO ADMINISTRATIVO (CONCEPTO, CLASES Y ELEMENTOS). EL PROCEDIMIENTO ADMINISTRATIVO COMÚN (FASES). LOS RECURSOS ADMINISTRATIVOS
+# Tema 27. Régimen Jurídico del Sector Público (Ley 40/2015) y Procedimiento Administrativo Común (Ley 39/2015)
 
 ---
 
-## 1. EL ACTO ADMINISTRATIVO
+## 1. Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público (LRJSP)
 
-El núcleo de la actuación de la Administración Pública se materializa a través del acto administrativo. Aunque la Ley 39/2015 no ofrece una definición exacta, la doctrina (García de Enterría) lo define como: **Toda declaración de voluntad, de juicio, de conocimiento o de deseo realizada por la Administración en ejercicio de una potestad administrativa distinta de la potestad reglamentaria.**
+Regula el funcionamiento interno (*ad intra*) y la organización de las Administraciones Públicas, así como las relaciones entre ellas. Entró en vigor con carácter general el **2 de octubre de 2016** (al año de su publicación en el BOE).
 
-### 1.1. Elementos del Acto Administrativo
+### 1.1. Estructura de la Ley 40/2015
+Consta de **158 artículos** distribuidos en un **Título Preliminar** y **tres Títulos** (además de sus disposiciones adicionales, transitorias, derogatoria y finales):
 
-Para que un acto sea válido y produzca efectos jurídicos, debe reunir una serie de elementos estructurales:
+| Título | Contenido principal |
+| :--- | :--- |
+| **Título Preliminar** | Disposiciones generales, principios de actuación y funcionamiento del sector público (órganos administrativos, potestad sancionadora, responsabilidad patrimonial, funcionamiento electrónico y convenios). |
+| **Título I** | Administración General del Estado (organización central, territorial y en el exterior). |
+| **Título II** | Organización y funcionamiento del sector público institucional (organismos autónomos, entidades públicas empresariales, autoridades administrativas independientes, sociedades mercantiles estatales, consorcios, fundaciones y fondos). |
+| **Título III** | Relaciones interadministrativas (deber de colaboración, cooperación, conferencias sectoriales, coordinación y relaciones electrónicas entre AAPP). |
 
-* **Elemento Subjetivo:** El acto debe ser dictado por la Administración Pública, a través del órgano competente, y por una persona con la investidura legítima (el titular del órgano no debe estar incurso en causas de abstención o recusación).
-* **Elemento Objetivo:** Es el contenido del acto. El contenido debe ser lícito, posible, determinado o determinable, y adecuado a los fines de la potestad (art. 34 LPACAP).
-* **Elemento Teleológico (Causal):** El acto debe perseguir siempre un fin público. Desviarse de este fin supone incurrir en "desviación de poder" (vicio de anulabilidad).
-* **Elemento Formal:** El procedimiento. Los actos se producirán **por escrito** a través de medios electrónicos, a menos que su naturaleza exija otra forma más adecuada de expresión y constancia (art. 36 LPACAP). Es obligatoria la **motivación** (explicar las razones) en los actos que limiten derechos, resuelvan recursos o se separen del criterio a seguir.
+### 1.2. Disposiciones Generales (Título Preliminar, Cap. I)
 
-### 1.2. Clases de Actos Administrativos
+#### A) Objeto (Art. 1)
+La ley tiene una triple finalidad:
+1. Establecer y regular las **bases del régimen jurídico** de todas las Administraciones Públicas.
+2. Fijar los principios del **sistema de responsabilidad patrimonial** de las AAPP y de la **potestad sancionadora**.
+3. Regular la **organización y funcionamiento** de la Administración General del Estado (AGE) y de su sector público institucional.
 
-* **Resolutorios (Definitivos) vs. De Trámite:**
-  * *Resolutorios:* Ponen fin al procedimiento (ej. una resolución que deniega una beca).
-  * *De trámite:* Preparan la decisión final (ej. la petición de un informe). Por regla general, no se pueden recurrir de forma independiente, salvo que decidan directa o indirectamente el fondo del asunto o produzcan indefensión (actos de trámite cualificados).
-* **Firmes vs. No Firmes:**
-  * *Firmes:* Aquellos contra los que ya no cabe recurso ordinario alguno (porque ha pasado el plazo para recurrir o porque ya se han agotado todas las vías).
-  * *No firmes:* Aún son susceptibles de ser recurridos.
-* **Que ponen fin vs. Que no ponen fin a la vía administrativa:** Fundamental para saber qué tipo de recurso interponer (se analiza en la sección 5).
+#### B) Ámbito subjetivo (Art. 2)
+La ley se aplica a todo el **Sector Público**, integrado por:
+1. La **Administración General del Estado (AGE)**.
+2. Las **Administraciones de las Comunidades Autónomas**.
+3. Las **Entidades que integran la Administración Local**.
+4. El **Sector Público Institucional**, que a su vez engloba:
+   * Organismos públicos y entidades de **derecho público** vinculados o dependientes de las AAPP.
+   * Entidades de **derecho privado** vinculadas o dependientes de las AAPP (quedan sujetas a la ley en lo que esta disponga expresamente y, en todo caso, cuando ejerzan **potestades administrativas**).
+   * **Universidades Públicas**, que se rigen por su normativa específica y, de forma **supletoria**, por la Ley 40/2015.
 
----
+> **Distinción clave:** Tienen la consideración estricta de **Administraciones Públicas** únicamente las tres Administraciones territoriales (AGE, CCAA y Entidades Locales) junto con los organismos públicos y entidades de **derecho público** del sector público institucional. Las entidades de derecho privado y las universidades públicas forman parte del *sector público*, pero no se encuadran en esa definición estricta.
 
-## 2. EL PROCEDIMIENTO ADMINISTRATIVO COMÚN: CONCEPTO Y FASES
+#### C) Principios generales (Art. 3)
+Las Administraciones Públicas sirven con objetividad a los intereses generales y actúan con sometimiento pleno a la Constitución, a la Ley y al Derecho, siguiendo los principios de eficacia, jerarquía, descentralización, desconcentración y coordinación.
 
-El procedimiento administrativo es el cauce formal que la Administración está obligada a seguir para dictar un acto administrativo. Su regulación principal se encuentra en la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas.
+En su actuación y relaciones deben respetar, entre otros, los siguientes principios:
+* **Servicio efectivo** a los ciudadanos.
+* **Simplicidad, claridad y proximidad** a la ciudadanía.
+* **Participación, objetividad y transparencia** de la actuación administrativa.
+* **Racionalización y agilidad** de los procedimientos y de las actividades materiales de gestión.
+* **Buena fe, confianza legítima y lealtad institucional**.
+* **Responsabilidad** por la gestión pública.
+* **Planificación y dirección por objetivos** y control de la gestión y evaluación de los resultados.
+* **Eficacia** en el cumplimiento de los objetivos fijados.
+* **Economía, suficiencia y adecuación estricta** de los medios a los fines institucionales.
+* **Eficiencia** en la asignación y utilización de los recursos públicos.
+* **Cooperación, colaboración y coordinación** entre las distintas Administraciones Públicas.
 
-El procedimiento se estructura en cuatro fases cronológicas:
+Además, el artículo 3 establece dos reglas estructurales esenciales:
+* **Relación electrónica:** Las AAPP se relacionarán entre sí y con sus órganos y entidades vinculadas **a través de medios electrónicos**, garantizando la interoperabilidad y la seguridad.
+* **Personalidad jurídica única:** Cada una de las Administraciones Públicas actúa para el cumplimiento de sus fines con **personalidad jurídica única**.
 
-### 2.1. Fase de Iniciación
+#### D) Principios de intervención para el desarrollo de una actividad (Art. 4)
+Cuando una Administración establezca medidas que limiten el ejercicio de derechos individuales o colectivos, o exija requisitos para desarrollar una actividad económica o profesional, deberá observar estos criterios:
+1. **Principio de proporcionalidad:** Elegir siempre la medida **menos restrictiva**.
+2. **Motivación:** Justificar su necesidad para la protección del interés público.
+3. **Adecuación y no discriminación:** Demostrar que la medida es adecuada para lograr los fines perseguidos y que no genera diferencias de trato discriminatorias.
+4. **Evaluación periódica:** Revisar de manera periódica los efectos y resultados obtenidos.
 
-El procedimiento puede iniciarse de dos formas:
-
-1. **De oficio:** Por acuerdo del órgano competente. Puede ser por propia iniciativa, como consecuencia de orden superior, a petición razonada de otros órganos o por denuncia de un particular.
-2. **A instancia de parte interesada:** Mediante una solicitud presentada por el ciudadano.
-    * *Subsanación:* Si la solicitud no reúne los requisitos exigidos, se requerirá al interesado para que, en un plazo de **10 días**, subsane la falta o acompañe los documentos, con indicación de que, si no lo hace, se le tendrá por desistido.
-
-### 2.2. Fase de Ordenación
-
-Fase transversal que rige el desarrollo del procedimiento.
-
-* Se rige por los principios de:
-  * **Impulso de oficio:** El procedimiento se desarrolla de oficio en todos sus trámites.
-  * **Celeridad:** Se acordarán en un solo acto todos los trámites que admitan impulso simultáneo.
-  * **Despacho por orden de incoación:** En asuntos de homogénea naturaleza, se resolverán en orden de llegada, salvo orden motivada en contrario.
-
-### 2.3. Fase de Instrucción
-
-Son los actos necesarios para la determinación, conocimiento y comprobación de los datos en virtud de los cuales deba pronunciarse la resolución.
-
-* **Alegaciones:** Los interesados pueden, en cualquier momento anterior al trámite de audiencia, aportar alegaciones y documentos.
-* **Prueba:** Para acreditar los hechos. Se abre un periodo de prueba por un plazo no superior a 30 días ni inferior a 10 días.
-* **Informes:** Se solicitarán los informes que sean preceptivos por ley y los que se juzguen necesarios. Salvo disposición expresa, los informes serán **facultativos y no vinculantes**.
-* **Trámite de Audiencia:** Trámite crítico. Instruido el procedimiento, y *antes* de redactar la propuesta de resolución, se da a conocer el expediente a los interesados para que formulen alegaciones en un plazo no inferior a 10 días ni superior a 15.
-
-### 2.4. Fase de Finalización
-
-Termina el procedimiento y la Administración pierde el control sobre el expediente en esa instancia.
-
-* **Resolución:** Es la forma normal. Decide sobre todas las cuestiones planteadas.
-* **Desistimiento:** El interesado abandona su solicitud concreta, pero no pierde su derecho (podría volver a pedirlo mañana si está en plazo).
-* **Renuncia:** El interesado abandona el derecho en sí mismo (ya no podrá volver a ejercerlo).
-* **Caducidad:** Paralización del procedimiento por inactividad.
-  * Si se inició *a instancia de parte* y se paraliza por culpa del interesado: Caduca a los 3 meses de inactividad.
-  * Si se inició *de oficio* y es un procedimiento desfavorable para el ciudadano (ej. una multa): Caduca si pasa el plazo máximo sin dictar resolución.
+Asimismo, las AAPP velarán por el cumplimiento de los requisitos previstos en la legislación aplicable, pudiendo comprobar, verificar, investigar e inspeccionar hechos, actos, elementos y actividades, respetando los límites de la normativa de protección de datos.
 
 ---
 
-## 3. EL SILENCIO ADMINISTRATIVO
+## 2. Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común (LPACAP)
 
-La Administración está **obligada a dictar resolución expresa y a notificarla** en todos los procedimientos. Si no lo hace en el plazo máximo legal, entra en juego el silencio administrativo.
+Regula las relaciones externas (*ad extra*) entre las Administraciones Públicas y los ciudadanos, así como la validez de los actos y la tramitación de los procedimientos. Entró en vigor también el **2 de octubre de 2016**.
 
-* **Procedimientos iniciados a instancia de parte (El ciudadano pide algo):**
-  * *Regla general:* El silencio es **POSITIVO** (estimatorio). Se entiende concedido lo que se pide.
-  * *Excepciones (Silencio Negativo):* Cuando una norma con rango de ley diga lo contrario; en procedimientos de ejercicio del derecho de petición; transferencias de facultades relativas al dominio público; actividades que puedan dañar el medio ambiente; o resolución de recursos administrativos (salvo el recurso de alzada contra un silencio negativo previo, que será positivo).
-* **Procedimientos iniciados de oficio:**
-  * Si el procedimiento podía derivar en el reconocimiento de derechos para el ciudadano: Silencio **NEGATIVO** (desestimatorio).
-  * Si el procedimiento es sancionador o susceptible de producir efectos desfavorables: **CADUCIDAD**.
+### 2.1. Estructura de la Ley 39/2015
+Consta de **133 artículos** distribuidos en un **Título Preliminar** y **seis Títulos** (más disposiciones adicionales, transitorias, derogatoria y finales):
+
+| Título | Contenido principal |
+| :--- | :--- |
+| **Título Preliminar** | Disposiciones generales (objeto y ámbito subjetivo). |
+| **Título I** | De los interesados en el procedimiento (capacidad, representación, identificación y firma electrónica). |
+| **Título II** | De la actividad de las Administraciones Públicas (normas generales, derechos, obligación de resolver, silencio administrativo, términos y plazos). |
+| **Título III** | De los actos administrativos (requisitos, eficacia, nulidad y anulabilidad). |
+| **Título IV** | De las disposiciones sobre el procedimiento administrativo común (garantías, iniciación, ordenación, instrucción, finalización, ejecución y tramitación simplificada). |
+| **Título V** | De la revisión de los actos en vía administrativa (revisión de oficio y recursos administrativos: alzada, reposición y extraordinario de revisión). |
+| **Título VI** | De la iniciativa legislativa y de la potestad para dictar reglamentos y otras disposiciones. |
+
+### 2.2. Disposiciones Generales (Título Preliminar, Arts. 1 y 2)
+
+#### A) Objeto (Art. 1)
+La Ley 39/2015 tiene por objeto regular:
+1. Los **requisitos de validez y eficacia** de los actos administrativos.
+2. El **procedimiento administrativo común** a todas las Administraciones Públicas, incluyendo expresamente el **procedimiento sancionador** y el de **reclamación de responsabilidad** de las AAPP.
+3. Los **principios** a los que se debe ajustar el ejercicio de la **iniciativa legislativa y la potestad reglamentaria**.
+
+**Regla sobre trámites adicionales y especialidades procedimentales (Art. 1.2):**
+* Solo mediante **ley** (cuando resulte eficaz, proporcionado y necesario) podrán incluirse trámites adicionales o distintos a los previstos en esta ley.
+* Mediante **reglamento** únicamente podrán establecerse especialidades referidas a:
+  * Los órganos competentes.
+  * Los plazos propios del procedimiento por razón de la materia.
+  * Las formas de iniciación y terminación.
+  * La publicación.
+  * Los informes a recabar.
+
+#### B) Ámbito subjetivo de aplicación (Art. 2)
+Coincide con el ámbito de la Ley 40/2015 (todo el Sector Público: AGE, CCAA, Entidades Locales y Sector Público Institucional —entidades de derecho público, de derecho privado cuando ejerzan potestades administrativas y Universidades públicas con carácter supletorio—), añadiendo una precisión específica:
+* **Corporaciones de Derecho Público** (ej. Colegios Profesionales, Cámaras de Comercio): Se rigen por su **normativa específica** en el ejercicio de las funciones públicas que tengan atribuidas por ley o delegadas por una Administración, y **supletoriamente** por la Ley 39/2015.
 
 ---
 
-## 4. LOS RECURSOS ADMINISTRATIVOS
+## 3. Comparativa Rápida: Ley 40/2015 vs. Ley 39/2015
 
-Vías que tiene el ciudadano para impugnar un acto administrativo ante la propia Administración antes de acudir a los tribunales (vía contencioso-administrativa).
+| Aspecto | Ley 40/2015 (LRJSP) | Ley 39/2015 (LPACAP) |
+| :--- | :--- | :--- |
+| **Fecha de aprobación** | 1 de octubre de 2015 | 1 de octubre de 2015 |
+| **Enfoque principal** | Organización y funcionamiento interno (*ad intra*) y relaciones entre AAPP. | Relación con los ciudadanos (*ad extra*), actos y procedimiento común. |
+| **Número de Títulos** | Título Preliminar + **3 Títulos**. | Título Preliminar + **6 Títulos**. |
+| **Número de artículos** | **158 artículos**. | **133 artículos**. |
+| **Responsabilidad y potestad sancionadora** | Regula los **principios** materiales (Título Preliminar). | Regula las especialidades de su **procedimiento** (Título IV). |
 
-### 4.1. Concepto clave: Poner fin a la vía administrativa
+---
 
-Saber si un acto pone fin a la vía administrativa es el dato técnico que determina qué recurso utilizar. Ponen fin, entre otros: las resoluciones de los recursos de alzada, las resoluciones de órganos que carezcan de superior jerárquico, y los acuerdos, pactos, convenios o contratos.
+## 4. Puntos Trampa de Examen
 
-### 4.2. Recurso de Alzada (Art. 121 y 122)
-
-* **Objeto:** Actos que **NO ponen fin** a la vía administrativa.
-* **Órgano que resuelve:** El órgano superior jerárquico del que dictó el acto.
-* **Plazo de interposición:**
-  * Si el acto es *expreso*: **1 mes**.
-  * Si el acto no es expreso (silencio): En cualquier momento.
-* **Plazo máximo para resolver:** **3 meses**. (Si no contestan, silencio negativo).
-
-### 4.3. Recurso Potestativo de Reposición (Art. 123 y 124)
-
-* **Objeto:** Actos que **SÍ ponen fin** a la vía administrativa. (Es "potestativo" porque el ciudadano puede elegir saltarse este recurso e ir directamente al juez).
-* **Órgano que resuelve:** El mismo órgano que dictó el acto.
-* **Plazo de interposición:**
-  * Si el acto es *expreso*: **1 mes**.
-  * Si el acto no es expreso (silencio): En cualquier momento.
-* **Plazo máximo para resolver:** **1 mes**. (Si no contestan, silencio negativo).
-
-### 4.4. Recurso Extraordinario de Revisión (Art. 125 y 126)
-
-* **Objeto:** Contra actos **firmes** en vía administrativa (aquellos que ya no se pueden recurrir en alzada o reposición). Solo opera en circunstancias excepcionales (tasadas por ley).
-* **Motivos (Tasados):**
-    1. Error de hecho que resulte de los propios documentos incorporados al expediente (Plazo: 4 años).
-    2. Aparecen documentos de valor esencial no aportados por fuerza mayor (Plazo: 3 meses).
-    3. Documentos o testimonios declarados falsos por sentencia judicial firme (Plazo: 3 meses).
-    4. Resolución dictada como consecuencia de prevaricación, cohecho, violencia o maquinación fraudulenta declarada por sentencia firme (Plazo: 3 meses).
+* **Estructura (muy preguntable):** Ley 40/2015 = Título Preliminar + **3 Títulos** (158 arts.); Ley 39/2015 = Título Preliminar + **6 Títulos** (133 arts.).
+* **Sector Público vs. Administración Pública:** Las entidades de **derecho privado** vinculadas a la Administración forman parte del *sector público*, pero **NO** tienen la consideración de *Administración Pública* (y solo se les aplica la ley cuando así se disponga o ejerzan potestades administrativas).
+* **Universidades Públicas y Corporaciones de Derecho Público:** Ambas se rigen por su normativa específica y **supletoriamente** por estas leyes (las Corporaciones de Derecho Público aparecen recogidas expresamente en el art. 2.4 de la Ley 39/2015).
+* **Trámites adicionales en la Ley 39/2015:** Solo pueden crearse mediante **ley**, nunca mediante reglamento. Un reglamento solo puede fijar especialidades sobre órganos competentes, plazos por materia, iniciación/terminación, publicación e informes.
+* **Principio de proporcionalidad (Art. 4 Ley 40/2015):** Ante medidas que limiten derechos o exijan requisitos para una actividad, la Administración está obligada a elegir la medida **menos restrictiva** y motivar su necesidad.
+* **Personalidad jurídica:** Cada Administración Pública actúa con **personalidad jurídica única** (Art. 3.4 Ley 40/2015).
