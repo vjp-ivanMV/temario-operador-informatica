@@ -7,19 +7,25 @@
 La norma de referencia es la **Ley 8/2011, de 23 de marzo, de Igualdad entre Mujeres y Hombres y contra la Violencia de Género en Extremadura**.
 
 ### 1.1. Objeto (Art. 1)
+
 La ley tiene por objeto:
+
 1. Hacer efectivo el **derecho de igualdad de trato y de oportunidades** entre mujeres y hombres en la Comunidad Autónoma de Extremadura.
 2. Prevenir, combatir y erradicar la **violencia de género**, así como garantizar la **atención integral y efectiva** a las mujeres que la sufren (y a sus hijas e hijos o personas dependientes).
 
 ### 1.2. Ámbito de aplicación (Art. 2)
+
 Se aplica en todo el **territorio de la Comunidad Autónoma de Extremadura** a:
+
 * La **Administración de la Comunidad Autónoma de Extremadura**, sus organismos autónomos, empresas públicas y demás entidades del sector público autonómico.
 * Las **Entidades Locales** de Extremadura (Diputaciones y Ayuntamientos) y sus organismos dependientes.
 * La **Universidad de Extremadura**.
 * Las **personas físicas y jurídicas**, públicas o privadas, en los términos previstos en la ley (empresas, entidades subvencionadas, contratistas de la Administración, etc.).
 
 ### 1.3. Principios generales de actuación de los poderes públicos (Art. 3)
+
 Entre los principios rectores destacan:
+
 * **Igualdad de trato y de oportunidades** entre mujeres y hombres.
 * **Transversalidad de la perspectiva de género** en todas las políticas públicas.
 * **Representación equilibrada** en órganos de decisión y participación.
@@ -49,6 +55,7 @@ Entre los principios rectores destacan:
 La **transversalidad de género** (*gender mainstreaming*) consiste en **integrar la perspectiva de género** en el diseño, planificación, ejecución, seguimiento y evaluación de **todas las políticas públicas**, normas, programas y presupuestos de los poderes públicos extremeños.
 
 ### 2.1. Instrumentos principales de la transversalidad
+
 1. **Plan Estratégico para la Igualdad entre Mujeres y Hombres:** Instrumento de planificación general aprobado por la Junta de Extremadura que fija los objetivos, medidas y plazos de las políticas de igualdad.
 2. **Informe de Evaluación de Impacto de Género:**
    * Todos los **proyectos de ley**, disposiciones de carácter general (reglamentos) y planes de especial relevancia económica, social, cultural y artística que se sometan a la aprobación del Consejo de Gobierno deben incorporar preceptivamente un **informe sobre su impacto por razón de género**.
@@ -64,6 +71,7 @@ La **transversalidad de género** (*gender mainstreaming*) consiste en **integra
    * Se valoran los planes de igualdad y las medidas de conciliación en la concesión de ayudas y subvenciones públicas.
 
 ### 2.2. Órganos y estructuras de igualdad en Extremadura
+
 * **Instituto de la Mujer de Extremadura (IMEX):** Organismo autónomo encargado de impulsar, coordinar y ejecutar las políticas de igualdad y de prevención y atención frente a la violencia de género.
 * **Unidades de Igualdad:** Creadas en cada una de las **Consejerías** de la Junta de Extremadura para asesorar, impulsar y hacer seguimiento de la transversalidad de género dentro de su departamento.
 * **Comisión Interdepartamental para la Igualdad:** Órgano colegiado de coordinación entre las distintas Consejerías.
@@ -74,9 +82,11 @@ La **transversalidad de género** (*gender mainstreaming*) consiste en **integra
 ## 3. Violencia de Género: Derechos de las Mujeres a la Atención Integral y Efectiva (Título IV)
 
 ### 3.1. Concepto y formas de violencia de género en la Ley 8/2011
+
 A diferencia de la ley estatal (LO 1/2004, centrada en pareja o expareja), la **Ley 8/2011 de Extremadura** adopta un **concepto amplio** de violencia de género: comprende todo acto de violencia física o psicológica ejercido sobre las mujeres por el hecho de serlo, **exista o no relación afectiva o de pareja** con el agresor.
 
 Incluye, entre otras formas:
+
 * Violencia física, psicológica, sexual y económica en el ámbito de la pareja o expareja.
 * **Agresiones y abusos sexuales** fuera del ámbito de la pareja.
 * **Acoso sexual y acoso por razón de sexo** en el ámbito laboral.
@@ -84,13 +94,16 @@ Incluye, entre otras formas:
 * **Mutilación genital femenina**, matrimonios forzados y violencia ejercida a través de las TIC (ciberviolencia).
 
 ### 3.2. Red Extremeña de Atención a Víctimas de Violencia de Género
+
 La Junta de Extremadura articula la atención a través de una red pública coordinada que integra:
+
 * **Oficinas de Igualdad y Violencia de Género** (despliegue comarcal y local).
 * **Puntos de Atención Psicológica (PAP)**.
 * **Dispositivos de acogida y emergencia:** Casas de la Mujer, pisos tutelados y centros de emergencia 24 horas.
 * **Teléfono de atención e información** y coordinación con el **112**.
 
 ### 3.3. Catálogo de Derechos a la Atención Integral y Efectiva
+
 Las mujeres que sufran violencia de género en Extremadura (con independencia de su origen, religión o situación administrativa) tienen garantizados los siguientes derechos:
 
 | Área de derecho | Contenido principal garantizado |
@@ -106,7 +119,9 @@ Las mujeres que sufran violencia de género en Extremadura (con independencia de
 | **9. Escolarización inmediata** | Derecho a la **escolarización inmediata** y prioritaria de las hijas e hijos menores que se vean afectados por un cambio de residencia derivado de la situación de violencia de género. |
 
 ### 3.4. Acreditación de la situación de violencia de género
+
 Para acceder a los derechos y prestaciones, la situación de violencia de género puede acreditarse mediante:
+
 * **Sentencia condenatoria** por un delito de violencia de género.
 * **Orden de protección** o cualquier otra resolución judicial que acuerde una medida cautelar a favor de la víctima.
 * **Informe del Ministerio Fiscal** que indique la existencia de indicios de que la demandante es víctima de violencia de género.

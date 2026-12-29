@@ -7,10 +7,12 @@
 El **Esquema Nacional de Seguridad (ENS)** está regulado por el **Real Decreto 311/2022, de 3 de mayo** (que derogó al anterior RD 3/2010), en desarrollo del artículo 156.2 de la Ley 40/2015 (LRJSP).
 
 ### 1.1. Objeto (Art. 1)
+
 * Determinar la **política de seguridad** en la utilización de medios electrónicos en el ámbito de la Administración Pública.
 * Constituir el marco común de **principios básicos y requisitos mínimos** para una protección adecuada de la información tratada y los servicios prestados, con el fin de asegurar el acceso, la confidencialidad, la integridad, la trazabilidad, la autenticidad, la disponibilidad y la conservación de los datos, informaciones y servicios.
 
 ### 1.2. Ámbito de aplicación (Art. 2)
+
 * **Sector Público completo** (art. 2 de la Ley 40/2015):
   * Administración General del Estado (AGE).
   * Administraciones de las Comunidades Autónomas.
@@ -20,6 +22,7 @@ El **Esquema Nacional de Seguridad (ENS)** está regulado por el **Real Decreto 
 * **Exclusiones:** Sistemas que tratan **información clasificada** regulada por la Ley de Secretos Oficiales (se rigen por su normativa específica).
 
 ### 1.3. Definiciones y relación con Protección de Datos (Arts. 3 y 4)
+
 * **Art. 3:** Remite al glosario de términos del **Anexo IV**.
 * **Art. 4 (Protección de datos personales):** Cuando un sistema trate datos personales, además del ENS se aplicará el **RGPD** y la **LOPDGDD** (LO 3/2018), prevaleciendo las medidas derivadas del análisis de riesgos de protección de datos si resultan más exigentes.
 
@@ -46,6 +49,7 @@ Son los **7 principios** que deben regir cualquier decisión en materia de segur
 La categoría de un sistema determina el **nivel de exigencia de las medidas de seguridad** que debe aplicar.
 
 ### 3.1. Dimensiones de la seguridad (5 dimensiones)
+
 Cada información tratada y cada servicio prestado se valora en función del impacto que tendría un incidente en cinco dimensiones:
 
 * **Disponibilidad (D):** Propiedad de que los activos sean accesibles y utilizables por entidades autorizadas cuando lo requieran.
@@ -55,12 +59,15 @@ Cada información tratada y cada servicio prestado se valora en función del imp
 * **Trazabilidad (T):** Garantía de que las actuaciones de una entidad pueden ser imputadas exclusivamente a dicha entidad (auditoría/registro).
 
 ### 3.2. Niveles de impacto por dimensión
+
 Para cada dimensión se asigna un nivel (**BAJO**, **MEDIO** o **ALTO**) según el perjuicio que causaría un incidente:
+
 * **Nivel BAJO:** Perjuicio **limitado** sobre funciones, activos o individuos.
 * **Nivel MEDIO:** Perjuicio **grave** sobre funciones, activos o individuos.
 * **Nivel ALTO:** Perjuicio **muy grave** sobre funciones, activos o individuos.
 
 ### 3.3. Determinación de la Categoría del Sistema
+
 La categoría global del sistema viene determinada por el **nivel más alto** alcanzado en cualquiera de sus cinco dimensiones (**regla del máximo**):
 
 | Categoría del Sistema | Regla de determinación |
@@ -78,14 +85,18 @@ La categoría global del sistema viene determinada por el **nivel más alto** al
 El Anexo II recoge el catálogo de **73 medidas de seguridad** (actualizadas en el RD 311/2022), divididas en **tres grupos**:
 
 ### 4.1. Marco Organizativo (`org`)
+
 Conjunto de medidas relacionadas con la organización global de la seguridad:
+
 * `org.1` Política de seguridad.
 * `org.2` Normativa de seguridad.
 * `org.3` Procedimientos de seguridad.
 * `org.4` Proceso de autorización.
 
 ### 4.2. Marco Operacional (`op`)
+
 Medidas destinadas a proteger la operación diaria del sistema como conjunto integral de componentes:
+
 * `op.pl` Planificación (análisis de riesgos, arquitectura de seguridad, adquisición de nuevos componentes).
 * `op.acc` Control de acceso (identificación, requisitos de acceso, segregación de funciones, mecanismos de autenticación).
 * `op.exp` Explotación (inventario de activos, configuración de seguridad, gestión de cambios, protección frente a código dañino, gestión de incidentes, registro de la actividad).
@@ -95,7 +106,9 @@ Medidas destinadas a proteger la operación diaria del sistema como conjunto int
 * `op.mon` Monitorización del sistema (detección de intrusión, sistema de métricas, vigilancia).
 
 ### 4.3. Medidas de Protección (`mp`)
+
 Se centran en proteger activos concretos según su naturaleza:
+
 * `mp.if` Protección de las instalaciones e infraestructuras.
 * `mp.per` Gestión del personal.
 * `mp.eq` Protección de los equipos (puesto de trabajo despejado, bloqueo, dispositivos móviles).
@@ -106,6 +119,7 @@ Se centran en proteger activos concretos según su naturaleza:
 * `mp.s` Protección de los servicios (correo electrónico, servicios y aplicaciones web, protección frente a denegación de servicio DoS/DDoS).
 
 ### 4.4. Reglas de aplicación y Perfiles de Cumplimiento
+
 * **Aplicación proporcional:** Las medidas se aplican según la categoría del sistema (Básica, Media o Alta) y el nivel de las dimensiones afectadas.
 * **Refuerzos (`r`):** El RD 311/2022 introduce refuerzos opcionales/obligatorios para elevar la protección de una medida concreta.
 * **Perfiles de Cumplimiento Específicos (PCE):** Conjunto de medidas adaptadas a un colectivo o tipo de entidad concreta (ej. pequeños ayuntamientos) aprobados por el **CCN** (*Centro Criptológico Nacional*).
@@ -117,6 +131,7 @@ Se centran en proteger activos concretos según su naturaleza:
 La auditoría verifica el grado de cumplimiento del ENS y el funcionamiento real de las medidas implantadas.
 
 ### 5.1. Periodicidad y tipos de auditoría
+
 * **Auditoría ordinaria:** Al menos **cada 2 años**.
 * **Auditoría extraordinaria:** Siempre que se realicen **modificaciones sustanciales** en el sistema de información que puedan repercutir en el cumplimiento de las medidas de seguridad.
 
@@ -129,6 +144,7 @@ La auditoría verifica el grado de cumplimiento del ENS y el funcionamiento real
 | **CATEGORÍA ALTA** | **Auditoría formal** → **Certificación de Conformidad** | Entidad de certificación acreditada por **ENAC** (con mayores exigencias técnicas y evidencias). |
 
 ### 5.3. Informe de Auditoría
+
 Debe dictaminar sobre el grado de cumplimiento del ENS, identificar hallazgos y **no conformidades**, y proponer medidas correctoras. El informe se presentará al **Responsable del Sistema** y al **Responsable de la Seguridad**, y será analizado por este último para elevar conclusiones al órgano responsable.
 
 ---
