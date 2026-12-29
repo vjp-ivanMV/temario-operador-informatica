@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html class="writer-html5" lang="en" >
+<head>
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+      <link rel="shortcut icon" href="../img/favicon.ico" />
+    <title>Tema 15 - Normativas Hardware y Compra Verde - Temario Operador de Informática C1</title>
+    <link rel="stylesheet" href="../css/theme.css" />
+    <link rel="stylesheet" href="../css/theme_extra.css" />
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/styles/github.min.css" />
+    
+      <script>
+        // Current page data
+        var mkdocs_page_name = "Tema 15 - Normativas Hardware y Compra Verde";
+        var mkdocs_page_input_path = "Tema15.md";
+        var mkdocs_page_url = null;
+      </script>
+    
+    <!--[if lt IE 9]>
+      <script src="../js/html5shiv.min.js"></script>
+    <![endif]-->
+      <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/highlight.min.js"></script>
+      <script>hljs.highlightAll();</script> 
+</head>
+
+<body class="wy-body-for-nav" role="document">
+
+  <div class="wy-grid-for-nav">
+    <nav data-toggle="wy-nav-shift" class="wy-nav-side stickynav">
+    <div class="wy-side-scroll">
+      <div class="wy-side-nav-search">
+          <a href=".." class="icon icon-home"> Temario Operador de Informática C1
+        </a><div role="search">
+  <form id ="rtd-search-form" class="wy-form" action="../search.html" method="get">
+      <input type="text" name="q" placeholder="Search docs" aria-label="Search docs" title="Type search term here" />
+  </form>
+</div>
+      </div>
+
+      <div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="Navigation menu">
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="..">Inicio</a>
+                </li>
+              </ul>
+              <p class="caption"><span class="caption-text">Bloque Específico - Arquitectura, Sistemas y BBDD</span></p>
+              <ul>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema1/">Tema 1 - Arquitectura de Ordenadores</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema2/">Tema 2 - Periféricos y Almacenamiento</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema3/">Tema 3 - Representación de la Información</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema4/">Tema 4 - Sistemas Operativos Generales</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema5/">Tema 5 - Administración de Windows</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema6/">Tema 6 - Administración de Linux</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema7/">Tema 7 - Conceptos de Bases de Datos</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema8/">Tema 8 - Sistemas Gestores de Bases de Datos</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema9/">Tema 9 - Ingeniería del Software</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema10/">Tema 10 - Lenguajes de Programación</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema11/">Tema 11 - Accesibilidad y Usabilidad Web</a>
+                  </li>
+              </ul>
+              <p class="caption"><span class="caption-text">Bloque Específico - Ofimática, Redes y Seguridad</span></p>
+              <ul class="current">
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema12/">Tema 12 - Herramientas Colaborativas M365</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema13/">Tema 13 - Ofimática y Configuración Outlook</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema14/">Tema 14 - Lenguaje SQL y SGBDR</a>
+                  </li>
+                  <li class="toctree-l1 current"><a class="reference internal current" href="#">Tema 15 - Normativas Hardware y Compra Verde</a>
+    <ul class="current">
+    <li class="toctree-l2"><a class="reference internal" href="#1-introduccion-a-las-normativas-de-hardware">1. INTRODUCCIÓN A LAS NORMATIVAS DE HARDWARE</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#2-chip-de-seguridad-tpm-trusted-platform-module">2. CHIP DE SEGURIDAD TPM (TRUSTED PLATFORM MODULE)</a>
+        <ul>
+    <li class="toctree-l3"><a class="reference internal" href="#21-funciones-principales-del-tpm">2.1. Funciones Principales del TPM</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#22-tipos-de-implementacion-tpm">2.2. Tipos de implementación TPM</a>
+    </li>
+        </ul>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#3-certificacion-de-robustez-mil-std-810h">3. CERTIFICACIÓN DE ROBUSTEZ MIL-STD-810H</a>
+        <ul>
+    <li class="toctree-l3"><a class="reference internal" href="#31-importancia-en-la-administracion">3.1. Importancia en la Administración</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#32-pruebas-de-laboratorio-de-la-mil-std-810h">3.2. Pruebas de Laboratorio de la MIL-STD-810H</a>
+    </li>
+        </ul>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#4-normativas-de-proteccion-y-evaluacion-ambiental-de-dispositivos-compra-verde">4. NORMATIVAS DE PROTECCIÓN Y EVALUACIÓN AMBIENTAL DE DISPOSITIVOS (COMPRA VERDE)</a>
+        <ul>
+    <li class="toctree-l3"><a class="reference internal" href="#41-certificacion-epeat-electronic-product-environmental-assessment-tool">4.1. Certificación EPEAT (Electronic Product Environmental Assessment Tool)</a>
+    </li>
+        </ul>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#5-certificado-energy-star">5. CERTIFICADO ENERGY STAR</a>
+        <ul>
+    <li class="toctree-l3"><a class="reference internal" href="#51-criterios-de-energy-star-en-equipos-informaticos">5.1. Criterios de Energy Star en Equipos Informáticos</a>
+    </li>
+        </ul>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#6-otras-normativas-europeas-relacionadas">6. OTRAS NORMATIVAS EUROPEAS RELACIONADAS</a>
+    </li>
+    </ul>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema16/">Tema 16 - Seguridad Endpoint y Malware</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema17/">Tema 17 - Seguridad Perimetral y VPN</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema18/">Tema 18 - Arquitectura Web y Protocolos HTTP</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema19/">Tema 19 - Direccionamiento IPv4 e IPv6</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema20/">Tema 20 - Redes LAN y Estándares IEEE 802</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema21/">Tema 21 - Redes WLAN y Seguridad 802.11</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema22/">Tema 22 - Criptografía y Certificados Digitales</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema23/">Tema 23 - Interoperabilidad y Red SARA</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema24/">Tema 24 - Esquema Nacional de Seguridad (ENS)</a>
+                  </li>
+              </ul>
+              <p class="caption"><span class="caption-text">Bloque Común - Legislación</span></p>
+              <ul>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema25/">Tema 25 - Estatuto Autonomía y Junta de Extremadura</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema26/">Tema 26 - Ley de Función Pública</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema27/">Tema 27 - Ley 39/2015 (Procedimiento Administrativo)</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema28/">Tema 28 - Ley 40/2015 (Régimen del Sector Público)</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema29/">Tema 29 - Protección de Datos (RGPD y LOPDGDD)</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema30/">Tema 30 - Políticas de Igualdad y PRL</a>
+                  </li>
+              </ul>
+      </div>
+    </div>
+    </nav>
+
+    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap">
+      <nav class="wy-nav-top" role="navigation" aria-label="Mobile navigation menu">
+          <i data-toggle="wy-nav-top" class="fa fa-bars"></i>
+          <a href="..">Temario Operador de Informática C1</a>
+        
+      </nav>
+      <div class="wy-nav-content">
+        <div class="rst-content"><div role="navigation" aria-label="breadcrumbs navigation">
+  <ul class="wy-breadcrumbs">
+    <li><a href=".." class="icon icon-home" aria-label="Docs"></a></li>
+          <li class="breadcrumb-item">Bloque Específico - Ofimática, Redes y Seguridad</li>
+      <li class="breadcrumb-item active">Tema 15 - Normativas Hardware y Compra Verde</li>
+    <li class="wy-breadcrumbs-aside">
+    </li>
+  </ul>
+  <hr/>
+</div>
+          <div role="main" class="document" itemscope="itemscope" itemtype="http://schema.org/Article">
+            <div class="section" itemprop="articleBody">
+              
+                <h1 id="tema-15-nuevas-normativas-y-especificaciones-de-dispositivos-informaticos-chip-de-seguridad-tpm-certificacion-de-robustez-mil-std-810h-normativas-de-proteccion-y-evaluacion-ambiental-de-dispositivos-certificacion-epeat-y-certificado-energy-star">TEMA 15: NUEVAS NORMATIVAS Y ESPECIFICACIONES DE DISPOSITIVOS INFORMÁTICOS: CHIP DE SEGURIDAD TPM. CERTIFICACIÓN DE ROBUSTEZ MIL-STD-810H. NORMATIVAS DE PROTECCIÓN Y EVALUACIÓN AMBIENTAL DE DISPOSITIVOS. CERTIFICACIÓN EPEAT Y CERTIFICADO ENERGY STAR</h1>
+<hr />
+<h2 id="1-introduccion-a-las-normativas-de-hardware">1. INTRODUCCIÓN A LAS NORMATIVAS DE HARDWARE</h2>
+<p>En el entorno de la Administración Pública, la adquisición de equipos microinformáticos (ordenadores de sobremesa, portátiles, monitores) no se rige únicamente por la potencia del procesador o la memoria RAM. Para garantizar la seguridad de la información, la durabilidad de la inversión y el respeto al medio ambiente, los equipos deben cumplir con una serie de normativas y certificaciones internacionales estandarizadas.</p>
+<p>Conocer estas especificaciones es fundamental para un Operador C1, ya que forman parte del ciclo de vida del hardware, desde su validación al ser recepcionados hasta su reciclaje final.</p>
+<hr />
+<h2 id="2-chip-de-seguridad-tpm-trusted-platform-module">2. CHIP DE SEGURIDAD TPM (TRUSTED PLATFORM MODULE)</h2>
+<p>El <strong>TPM (Módulo de Plataforma Segura)</strong> es un estándar internacional para un criptoprocesador seguro. Es un microchip dedicado (o implementado en el firmware del procesador) diseñado específicamente para asegurar el hardware mediante la integración de claves criptográficas.</p>
+<p>La adopción de TPM se ha vuelto un requisito crítico e ineludible en los pliegos de compra desde la salida de <strong>Windows 11</strong>, que exige obligatoriamente la versión <strong>TPM 2.0</strong> para poder ser instalado.</p>
+<h3 id="21-funciones-principales-del-tpm">2.1. Funciones Principales del TPM</h3>
+<ul>
+<li><strong>Generación y almacenamiento de claves:</strong> El TPM puede crear, almacenar y proteger claves criptográficas, certificados y contraseñas. Estas claves están "selladas" dentro del chip y nunca se exponen a la memoria RAM, lo que las hace invulnerables a ataques de malware o <em>phishing</em>.</li>
+<li><strong>Arranque Seguro (Secure Boot) y Medición de Integridad:</strong> Durante el proceso de arranque (POST/UEFI), el TPM mide el estado del hardware, el firmware y el sector de arranque. Estos valores (hashes) se almacenan en unos registros llamados <strong>PCR</strong> (Platform Configuration Registers). Si un virus de tipo <em>rootkit</em> o <em>bootkit</em> altera el gestor de arranque, los hashes no coincidirán y el TPM bloqueará el inicio del sistema operativo para proteger los datos.</li>
+<li><strong>Integración con BitLocker:</strong> Es su uso más común en la Administración. TPM guarda las claves maestras de descifrado del disco duro de forma transparente para el usuario. Si alguien roba un portátil y extrae el disco SSD para leerlo en otro equipo, el disco será completamente ilegible, ya que el chip TPM original (necesario para descifrarlo) se quedó en la placa base del portátil robado.</li>
+</ul>
+<h3 id="22-tipos-de-implementacion-tpm">2.2. Tipos de implementación TPM</h3>
+<ol>
+<li><strong>TPM Discreto (dTPM):</strong> Un chip físico e independiente soldado a la placa base. Es la opción más segura y la requerida en entornos militares o de altísima seguridad.</li>
+<li><strong>TPM Integrado:</strong> Integrado físicamente dentro de otro chip principal, pero con hardware lógico separado.</li>
+<li><strong>TPM de Firmware (fTPM / PTT):</strong> Es la solución más común en equipos de consumo y oficina actuales. La funcionalidad TPM se ejecuta por software dentro del entorno de ejecución de confianza (TEE) de la propia CPU principal (Ej. <em>Intel PTT</em> o <em>AMD fTPM</em>).</li>
+</ol>
+<hr />
+<h2 id="3-certificacion-de-robustez-mil-std-810h">3. CERTIFICACIÓN DE ROBUSTEZ MIL-STD-810H</h2>
+<p>La certificación <strong>MIL-STD-810</strong> (Military Standard) es un estándar del Departamento de Defensa de los Estados Unidos que detalla pruebas rigurosas para evaluar la durabilidad y fiabilidad del equipamiento. La letra <strong>"H"</strong> indica la revisión más reciente (2019).</p>
+<p>Aunque su origen es militar, los fabricantes comerciales (HP, Lenovo, Dell) someten sus gamas profesionales de portátiles (como la gama <em>ThinkPad</em> o <em>EliteBook</em>) a estas pruebas para certificar su altísima resistencia frente al uso diario "agresivo".</p>
+<h3 id="31-importancia-en-la-administracion">3.1. Importancia en la Administración</h3>
+<p>Es una exigencia común para equipos destinados a trabajos de campo (inspectores de Sanidad, Medio Ambiente, técnicos de Fomento) o servicios de emergencias (112, bomberos), donde los dispositivos estarán expuestos a condiciones adversas.</p>
+<h3 id="32-pruebas-de-laboratorio-de-la-mil-std-810h">3.2. Pruebas de Laboratorio de la MIL-STD-810H</h3>
+<p>Para obtener el sello, el dispositivo no tiene que pasar "todas" las pruebas del manual, pero sí aquellas relevantes para su categorización como "Rugged" (Ruguerizado/Robusto):</p>
+<ul>
+<li><strong>Caídas y Choques (Shock):</strong> Caídas desde diferentes alturas (generalmente 1,2 metros - la altura de un escritorio o de la mano) sobre superficies duras, impactando en diferentes ángulos y esquinas, y comprobando que el equipo sigue arrancando y la pantalla no se fractura.</li>
+<li><strong>Temperaturas Extremas:</strong> Ciclos de funcionamiento continuo y almacenamiento en frío extremo (congelación) y calor extremo.</li>
+<li><strong>Vibración:</strong> Pruebas que simulan el transporte continuo en vehículos todoterreno o helicópteros, asegurando que las soldaduras de la placa base o los conectores no se suelten.</li>
+<li><strong>Arena y Polvo:</strong> Exposición a partículas abrasivas impulsadas por viento.</li>
+<li><strong>Humedad y Niebla Salina:</strong> Pruebas de corrosión para equipos que operarán en entornos marítimos o muy húmedos.</li>
+</ul>
+<p><em>(Nota: En ocasiones, se complementa con la certificación civil <strong>IP</strong> (Ingress Protection), donde el primer dígito indica protección contra polvo y el segundo contra agua. Ej: IP68 = Totalmente estanco al polvo e inmersión prolongada).</em></p>
+<hr />
+<h2 id="4-normativas-de-proteccion-y-evaluacion-ambiental-de-dispositivos-compra-verde">4. NORMATIVAS DE PROTECCIÓN Y EVALUACIÓN AMBIENTAL DE DISPOSITIVOS (COMPRA VERDE)</h2>
+<p>La Estrategia de Contratación Pública Ecológica obliga a las AAPP a integrar consideraciones ambientales en sus contratos, reduciendo el impacto ecológico de la tecnología (Green IT).</p>
+<h3 id="41-certificacion-epeat-electronic-product-environmental-assessment-tool">4.1. Certificación EPEAT (Electronic Product Environmental Assessment Tool)</h3>
+<p>EPEAT es un sistema de clasificación global, gestionado por el GEC (Global Electronics Council), que evalúa el impacto ambiental de los productos electrónicos basándose en el estándar técnico IEEE 1680.1. Es el estándar de oro en las licitaciones públicas.</p>
+<p><strong>Criterios de Evaluación EPEAT:</strong>
+EPEAT evalúa el ciclo de vida completo del producto (de la cuna a la tumba) en base a numerosos criterios obligatorios y opcionales:</p>
+<ol>
+<li><strong>Reducción de sustancias tóxicas:</strong> Ausencia de plomo, mercurio, PVC y retardantes de llama bromados (BFR).</li>
+<li><strong>Selección de materiales:</strong> Porcentaje de plásticos reciclados postconsumo utilizados en la carcasa.</li>
+<li><strong>Diseño para el fin de su vida útil:</strong> Que el equipo sea fácilmente desmontable por un técnico con herramientas comunes para facilitar el reciclaje de sus piezas.</li>
+<li><strong>Embalaje:</strong> Uso de cartón reciclado y eliminación de plásticos de un solo uso en las cajas.</li>
+<li><strong>Desempeño corporativo:</strong> La empresa fabricante debe tener políticas ambientales demostrables.</li>
+</ol>
+<p><strong>Niveles de Certificación:</strong></p>
+<ul>
+<li><strong>EPEAT Bronze:</strong> Cumple el 100% de los criterios obligatorios.</li>
+<li><strong>EPEAT Silver:</strong> Cumple todos los obligatorios + al menos el 50% de los criterios opcionales.</li>
+<li><strong>EPEAT Gold:</strong> Cumple todos los obligatorios + al menos el 75% de los criterios opcionales. (Es el nivel que suelen exigir los pliegos de prescripciones técnicas para ordenadores en la Administración).</li>
+</ul>
+<hr />
+<h2 id="5-certificado-energy-star">5. CERTIFICADO ENERGY STAR</h2>
+<p>Mientras que EPEAT evalúa el ciclo de vida completo y los materiales, <strong>Energy Star</strong> se centra única y exclusivamente en la <strong>eficiencia energética</strong>.</p>
+<p>Fue creado en EE. UU. por la Agencia de Protección Ambiental (EPA), pero es un estándar reconocido mundialmente (adoptado en su momento por la UE, aunque ahora se integra en normativas de ecodiseño europeas). Es requisito previo (criterio obligatorio) para poder obtener el nivel Bronce de EPEAT.</p>
+<h3 id="51-criterios-de-energy-star-en-equipos-informaticos">5.1. Criterios de Energy Star en Equipos Informáticos</h3>
+<p>Los equipos con esta pegatina azul garantizan un menor consumo eléctrico (reduciendo los gastos corrientes/OPEX de la Administración) y generan menos calor, lo que alarga su vida útil.</p>
+<ul>
+<li><strong>Límites de Consumo Eléctrico Típico (TEC):</strong> Fija el máximo de kilovatios-hora (kWh) que un ordenador puede consumir en un año bajo un patrón de uso normal.</li>
+<li><strong>Modos de Energía Exigidos:</strong></li>
+<li><em>Modo de Suspensión (Sleep Mode):</em> El equipo debe entrar automáticamente en este modo tras un periodo de inactividad, reduciendo su consumo a menos de 2 o 3 vatios. (Salva el estado en la RAM).</li>
+<li><em>Modo de Apagado (Standby):</em> Cuando el equipo está apagado pero enchufado a la corriente, el consumo debe ser casi nulo (habitualmente inferior a 0.5 o 1 vatio).</li>
+<li><strong>Eficiencia de la Fuente de Alimentación:</strong> Las fuentes de los ordenadores de sobremesa y servidores deben tener una alta eficiencia de conversión (ej. convertir el 80% o más de la energía alterna del enchufe en energía continua para los componentes, desperdiciando el mínimo en forma de calor - Relacionado con la certificación <strong>80 PLUS</strong>).</li>
+</ul>
+<hr />
+<h2 id="6-otras-normativas-europeas-relacionadas">6. OTRAS NORMATIVAS EUROPEAS RELACIONADAS</h2>
+<p>Para completar la visión sobre certificaciones que un técnico puede encontrar en las etiquetas de los dispositivos, destacan:</p>
+<ul>
+<li><strong>RoHS (Restriction of Hazardous Substances):</strong> Directiva europea que prohíbe el uso de seis materiales peligrosos en la fabricación de equipos electrónicos (Plomo, Mercurio, Cadmio, Cromo hexavalente, PBB y PBDE). Sin RoHS, un equipo no se puede vender en la UE.</li>
+<li><strong>Marcado CE (Conformité Européenne):</strong> Declaración obligatoria del fabricante de que el producto cumple con los requisitos mínimos de seguridad, salud y protección ambiental exigidos por las directivas de la Unión Europea. No es una certificación de calidad, sino un pasaporte legal para su venta en la UE.</li>
+</ul>
+              
+            </div>
+          </div><footer>
+    <div class="rst-footer-buttons" role="navigation" aria-label="Footer Navigation">
+        <a href="../Tema14/" class="btn btn-neutral float-left" title="Tema 14 - Lenguaje SQL y SGBDR"><span class="icon icon-circle-arrow-left"></span> Previous</a>
+        <a href="../Tema16/" class="btn btn-neutral float-right" title="Tema 16 - Seguridad Endpoint y Malware">Next <span class="icon icon-circle-arrow-right"></span></a>
+    </div>
+
+  <hr/>
+
+  <div role="contentinfo">
+    <!-- Copyright etc -->
+  </div>
+
+  Built with <a href="https://www.mkdocs.org/">MkDocs</a> using a <a href="https://github.com/readthedocs/sphinx_rtd_theme">theme</a> provided by <a href="https://readthedocs.org">Read the Docs</a>.
+</footer>
+          
+        </div>
+      </div>
+
+    </section>
+
+  </div>
+
+  <div class="rst-versions" role="note" aria-label="Versions">
+  <span class="rst-current-version" data-toggle="rst-current-version">
+    
+    
+      <span><a href="../Tema14/" style="color: #fcfcfc">&laquo; Previous</a></span>
+    
+    
+      <span><a href="../Tema16/" style="color: #fcfcfc">Next &raquo;</a></span>
+    
+  </span>
+</div>
+    <script src="../js/jquery-3.6.0.min.js"></script>
+    <script>var base_url = "..";</script>
+    <script src="../js/theme_extra.js"></script>
+    <script src="../js/theme.js"></script>
+      <script src="../search/main.js"></script>
+    <script>
+        jQuery(function () {
+            SphinxRtdTheme.Navigation.enable(true);
+        });
+    </script>
+
+</body>
+</html>

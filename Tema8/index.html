@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html class="writer-html5" lang="en" >
+<head>
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+      <link rel="shortcut icon" href="../img/favicon.ico" />
+    <title>Tema 8 - Sistemas Gestores de Bases de Datos - Temario Operador de Informática C1</title>
+    <link rel="stylesheet" href="../css/theme.css" />
+    <link rel="stylesheet" href="../css/theme_extra.css" />
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/styles/github.min.css" />
+    
+      <script>
+        // Current page data
+        var mkdocs_page_name = "Tema 8 - Sistemas Gestores de Bases de Datos";
+        var mkdocs_page_input_path = "Tema8.md";
+        var mkdocs_page_url = null;
+      </script>
+    
+    <!--[if lt IE 9]>
+      <script src="../js/html5shiv.min.js"></script>
+    <![endif]-->
+      <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/highlight.min.js"></script>
+      <script>hljs.highlightAll();</script> 
+</head>
+
+<body class="wy-body-for-nav" role="document">
+
+  <div class="wy-grid-for-nav">
+    <nav data-toggle="wy-nav-shift" class="wy-nav-side stickynav">
+    <div class="wy-side-scroll">
+      <div class="wy-side-nav-search">
+          <a href=".." class="icon icon-home"> Temario Operador de Informática C1
+        </a><div role="search">
+  <form id ="rtd-search-form" class="wy-form" action="../search.html" method="get">
+      <input type="text" name="q" placeholder="Search docs" aria-label="Search docs" title="Type search term here" />
+  </form>
+</div>
+      </div>
+
+      <div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="Navigation menu">
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="..">Inicio</a>
+                </li>
+              </ul>
+              <p class="caption"><span class="caption-text">Bloque Específico - Arquitectura, Sistemas y BBDD</span></p>
+              <ul class="current">
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema1/">Tema 1 - Arquitectura de Ordenadores</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema2/">Tema 2 - Periféricos y Almacenamiento</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema3/">Tema 3 - Representación de la Información</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema4/">Tema 4 - Sistemas Operativos Generales</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema5/">Tema 5 - Administración de Windows</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema6/">Tema 6 - Administración de Linux</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema7/">Tema 7 - Conceptos de Bases de Datos</a>
+                  </li>
+                  <li class="toctree-l1 current"><a class="reference internal current" href="#">Tema 8 - Sistemas Gestores de Bases de Datos</a>
+    <ul class="current">
+    <li class="toctree-l2"><a class="reference internal" href="#1-el-entorno-powershell">1. EL ENTORNO POWERSHELL</a>
+        <ul>
+    <li class="toctree-l3"><a class="reference internal" href="#11-los-cmdlets-command-lets">1.1. Los Cmdlets (Command-lets)</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#12-politicas-de-ejecucion-execution-policies">1.2. Políticas de Ejecución (Execution Policies)</a>
+    </li>
+        </ul>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#2-ayuda-con-powershell">2. AYUDA CON POWERSHELL</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#3-variables-y-operadores">3. VARIABLES Y OPERADORES</a>
+        <ul>
+    <li class="toctree-l3"><a class="reference internal" href="#31-variables">3.1. Variables</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#32-operadores">3.2. Operadores</a>
+    </li>
+        </ul>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#4-arrays-y-strings">4. ARRAYS Y STRINGS</a>
+        <ul>
+    <li class="toctree-l3"><a class="reference internal" href="#41-arrays-matrices-o-arreglos">4.1. Arrays (Matrices o Arreglos)</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#42-strings-cadenas-de-texto">4.2. Strings (Cadenas de texto)</a>
+    </li>
+        </ul>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#5-metacaracteres-comodines-wildcards">5. METACARACTERES (COMODINES / WILDCARDS)</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#6-tuberias-pipelines-y-direccionamiento">6. TUBERÍAS (PIPELINES) Y DIRECCIONAMIENTO</a>
+        <ul>
+    <li class="toctree-l3"><a class="reference internal" href="#61-el-pipeline">6.1. El Pipeline (|)</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#62-direccionamiento-redireccion-de-salida">6.2. Direccionamiento (Redirección de Salida)</a>
+    </li>
+        </ul>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#7-estructuras-de-control-de-flujo">7. ESTRUCTURAS DE CONTROL DE FLUJO</a>
+        <ul>
+    <li class="toctree-l3"><a class="reference internal" href="#71-condicionales-if-elseif-else">7.1. Condicionales (IF / ELSEIF / ELSE)</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#72-bucles-loops">7.2. Bucles (Loops)</a>
+    </li>
+        </ul>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#8-ficheros-sistema-de-archivos">8. FICHEROS (SISTEMA DE ARCHIVOS)</a>
+    </li>
+    </ul>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema9/">Tema 9 - Ingeniería del Software</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema10/">Tema 10 - Lenguajes de Programación</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema11/">Tema 11 - Accesibilidad y Usabilidad Web</a>
+                  </li>
+              </ul>
+              <p class="caption"><span class="caption-text">Bloque Específico - Ofimática, Redes y Seguridad</span></p>
+              <ul>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema12/">Tema 12 - Herramientas Colaborativas M365</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema13/">Tema 13 - Ofimática y Configuración Outlook</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema14/">Tema 14 - Lenguaje SQL y SGBDR</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema15/">Tema 15 - Normativas Hardware y Compra Verde</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema16/">Tema 16 - Seguridad Endpoint y Malware</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema17/">Tema 17 - Seguridad Perimetral y VPN</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema18/">Tema 18 - Arquitectura Web y Protocolos HTTP</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema19/">Tema 19 - Direccionamiento IPv4 e IPv6</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema20/">Tema 20 - Redes LAN y Estándares IEEE 802</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema21/">Tema 21 - Redes WLAN y Seguridad 802.11</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema22/">Tema 22 - Criptografía y Certificados Digitales</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema23/">Tema 23 - Interoperabilidad y Red SARA</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema24/">Tema 24 - Esquema Nacional de Seguridad (ENS)</a>
+                  </li>
+              </ul>
+              <p class="caption"><span class="caption-text">Bloque Común - Legislación</span></p>
+              <ul>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema25/">Tema 25 - Estatuto Autonomía y Junta de Extremadura</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema26/">Tema 26 - Ley de Función Pública</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema27/">Tema 27 - Ley 39/2015 (Procedimiento Administrativo)</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema28/">Tema 28 - Ley 40/2015 (Régimen del Sector Público)</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema29/">Tema 29 - Protección de Datos (RGPD y LOPDGDD)</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema30/">Tema 30 - Políticas de Igualdad y PRL</a>
+                  </li>
+              </ul>
+      </div>
+    </div>
+    </nav>
+
+    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap">
+      <nav class="wy-nav-top" role="navigation" aria-label="Mobile navigation menu">
+          <i data-toggle="wy-nav-top" class="fa fa-bars"></i>
+          <a href="..">Temario Operador de Informática C1</a>
+        
+      </nav>
+      <div class="wy-nav-content">
+        <div class="rst-content"><div role="navigation" aria-label="breadcrumbs navigation">
+  <ul class="wy-breadcrumbs">
+    <li><a href=".." class="icon icon-home" aria-label="Docs"></a></li>
+          <li class="breadcrumb-item">Bloque Específico - Arquitectura, Sistemas y BBDD</li>
+      <li class="breadcrumb-item active">Tema 8 - Sistemas Gestores de Bases de Datos</li>
+    <li class="wy-breadcrumbs-aside">
+    </li>
+  </ul>
+  <hr/>
+</div>
+          <div role="main" class="document" itemscope="itemscope" itemtype="http://schema.org/Article">
+            <div class="section" itemprop="articleBody">
+              
+                <h1 id="tema-8-introduccion-a-powershell-entorno-powershell-ayuda-con-powershell-variables-y-operadores-arrays-strings-metacaracteres-tuberias-y-direccionamiento-estructuras-de-control-ficheros">TEMA 8: INTRODUCCIÓN A POWERSHELL: ENTORNO POWERSHELL. AYUDA CON POWERSHELL. VARIABLES Y OPERADORES. ARRAYS. STRINGS. METACARACTERES. TUBERÍAS Y DIRECCIONAMIENTO. ESTRUCTURAS DE CONTROL. FICHEROS</h1>
+<hr />
+<h2 id="1-el-entorno-powershell">1. EL ENTORNO POWERSHELL</h2>
+<p>Windows PowerShell es un framework de automatización de tareas y gestión de configuración multiplataforma, desarrollado por Microsoft. Está compuesto por un <strong>intérprete de línea de comandos (CLI)</strong> y un lenguaje de <em>scripting</em> robusto basado en el entorno <strong>.NET</strong>.</p>
+<p>A diferencia de la mayoría de los shells tradicionales (como Bash en Linux o el clásico CMD en Windows) que aceptan y devuelven texto plano (cadenas de caracteres simples), <strong>PowerShell se basa completamente en objetos</strong>. Todo en PowerShell (procesos, servicios, archivos, registros) es un objeto .NET con <strong>Propiedades</strong> (datos/atributos que describen el objeto) y <strong>Métodos</strong> (acciones o verbos que el objeto puede realizar).</p>
+<h3 id="11-los-cmdlets-command-lets">1.1. Los Cmdlets (Command-lets)</h3>
+<p>Los comandos nativos integrados en PowerShell se denominan <strong>Cmdlets</strong>. Siguen una convención de nomenclatura estricta, predecible y estandarizada de <strong>Verbo-Sustantivo</strong> (en inglés), lo que facilita enormemente su aprendizaje y uso intuitivo.</p>
+<ul>
+<li><strong>Ejemplos:</strong> <code>Get-Process</code> (Obtener procesos), <code>Stop-Service</code> (Detener un servicio), <code>New-Item</code> (Crear un nuevo elemento/archivo), <code>Set-ExecutionPolicy</code> (Establecer política de ejecución).</li>
+</ul>
+<h3 id="12-politicas-de-ejecucion-execution-policies">1.2. Políticas de Ejecución (Execution Policies)</h3>
+<p>Por motivos de seguridad, PowerShell restringe por defecto la ejecución de scripts (<code>.ps1</code>) para evitar que software malicioso o scripts no intencionados se ejecuten automáticamente en el sistema. Como administrador, es una tarea habitual tener que modificar esta política mediante el cmdlet <code>Set-ExecutionPolicy</code>.</p>
+<ul>
+<li><strong>Restricted:</strong> Bloquea la ejecución de todos los scripts. Es el estado por defecto en los sistemas Windows cliente. Solo permite la ejecución de comandos interactivos individuales.</li>
+<li><strong>RemoteSigned:</strong> Permite ejecutar scripts locales (creados en la propia máquina) aunque no estén firmados, pero exige obligatoriamente que los scripts descargados de Internet tengan una firma digital válida de un editor de confianza. (Es la configuración más recomendada y habitual en la Administración Pública).</li>
+<li><strong>Unrestricted:</strong> Permite ejecutar cualquier script, independientemente de su origen o firma. Es la configuración menos segura.</li>
+<li><strong>AllSigned:</strong> Requiere que todos los scripts (tanto locales como descargados) estén firmados digitalmente.</li>
+</ul>
+<hr />
+<h2 id="2-ayuda-con-powershell">2. AYUDA CON POWERSHELL</h2>
+<p>El sistema de ayuda integrado es una de las herramientas más potentes y necesarias para el administrador de sistemas. Al carecer de interfaz gráfica para las tareas administrativas, la consola debe ser autodescriptiva.</p>
+<ul>
+<li><strong><code>Get-Help</code>:</strong> Es el equivalente al comando <code>man</code> de los sistemas Unix/Linux. Proporciona la sintaxis, descripción detallada, parámetros y ejemplos de uso de cualquier cmdlet.</li>
+<li><em>Ejemplo 1:</em> <code>Get-Help Get-Process -Examples</code> (Muestra únicamente ejemplos prácticos de uso del comando).</li>
+<li><em>Ejemplo 2:</em> <code>Get-Help Get-Process -Detailed</code> (Muestra información exhaustiva de todos los parámetros disponibles).</li>
+<li><strong><code>Update-Help</code>:</strong> Descarga e instala los archivos de ayuda más recientes directamente desde los servidores de Microsoft (requiere conexión a Internet y abrir la consola con privilegios de administrador).</li>
+<li><strong><code>Get-Command</code>:</strong> Permite buscar cmdlets, funciones, flujos de trabajo o alias disponibles instalados en el sistema. Muy útil cuando no se recuerda el nombre exacto de una herramienta.</li>
+<li><em>Ejemplo:</em> <code>Get-Command *Network*</code> (Busca y lista cualquier comando cuyo nombre contenga la palabra "Network").</li>
+<li><strong><code>Get-Member</code>:</strong> Es un cmdlet crucial para entender y trabajar con la filosofía orientada a objetos de PowerShell. Se utiliza generalmente a través de una tubería para "inspeccionar" un objeto y descubrir exactamente qué Propiedades y Métodos tiene disponibles.</li>
+<li><em>Ejemplo:</em> <code>Get-Process | Get-Member</code></li>
+</ul>
+<hr />
+<h2 id="3-variables-y-operadores">3. VARIABLES Y OPERADORES</h2>
+<h3 id="31-variables">3.1. Variables</h3>
+<p>Las variables en PowerShell se utilizan para almacenar datos temporalmente en la memoria durante la ejecución de una sesión o de un script.</p>
+<ul>
+<li><strong>Sintaxis:</strong> El nombre de todas las variables debe comenzar obligatoriamente con el símbolo del dólar <strong><code>$</code></strong>.</li>
+<li><strong>Tipado dinámico:</strong> PowerShell infiere automáticamente el tipo de dato (entero, texto, booleano, objeto complejo) basándose en el valor asignado. No es estrictamente necesario declarar el tipo previamente, aunque se puede forzar o "castear" por seguridad (ej. <code>[int]$Numero = 5</code> o <code>[string]$Texto = "Hola"</code>).</li>
+<li><em>Ejemplo de asignación básica:</em> <code>$NombreUsuario = "Juan Perez"</code></li>
+</ul>
+<h3 id="32-operadores">3.2. Operadores</h3>
+<p>PowerShell utiliza una sintaxis de operadores basada en letras (similar a la de lenguajes como Bash) en lugar de los tradicionales símbolos matemáticos (<code>&gt;</code>, <code>&lt;</code>) para las comparaciones lógicas. Esto se debe a que los símbolos matemáticos tradicionales están reservados para funciones de redireccionamiento de archivos.</p>
+<ul>
+<li><strong>Operadores de Comparación:</strong></li>
+<li><code>-eq</code> (Equal): Igual a.</li>
+<li><code>-ne</code> (Not Equal): Distinto de.</li>
+<li><code>-gt</code> (Greater Than): Mayor que.</li>
+<li><code>-lt</code> (Less Than): Menor que.</li>
+<li><code>-ge</code> (Greater or Equal): Mayor o igual que.</li>
+<li><code>-le</code> (Less or Equal): Menor o igual que.</li>
+<li><code>-like</code>: Coincidencia de patrones utilizando caracteres comodín (ej. <code>if ($Nombre -like "A*")</code>).</li>
+<li><code>-match</code>: Coincidencia avanzada utilizando expresiones regulares (RegEx).</li>
+<li><strong>Operadores Lógicos:</strong> <code>-and</code> (Y lógico), <code>-or</code> (O lógico), <code>-not</code> o <code>!</code> (Negación lógica).</li>
+<li><strong>Operadores Aritméticos:</strong> <code>+</code> (suma), <code>-</code> (resta), <code>*</code> (multiplicación), <code>/</code> (división), <code>%</code> (módulo o resto de la división).</li>
+</ul>
+<hr />
+<h2 id="4-arrays-y-strings">4. ARRAYS Y STRINGS</h2>
+<h3 id="41-arrays-matrices-o-arreglos">4.1. Arrays (Matrices o Arreglos)</h3>
+<p>Un array es una estructura de datos secuencial que permite almacenar una colección de múltiples valores (elementos) bajo el nombre de una misma variable.</p>
+<ul>
+<li><strong>Creación:</strong> La forma más sencilla de crear un array es separando los elementos por comas.</li>
+<li><em>Ejemplo:</em> <code>$Servidores = "SRV01", "SRV02", "SRV03", "SRV04"</code></li>
+<li><strong>Acceso a elementos:</strong> Se accede a elementos individuales especificando su índice (su posición en la lista) entre corchetes, recordando siempre que <strong>los índices comienzan a contar desde el cero <code>[0]</code></strong>.</li>
+<li><em>Ejemplo:</em> <code>$Servidores[0]</code> devolvería la cadena <code>"SRV01"</code>. <code>$Servidores[-1]</code> devolvería el último elemento, <code>"SRV04"</code>.</li>
+</ul>
+<h3 id="42-strings-cadenas-de-texto">4.2. Strings (Cadenas de texto)</h3>
+<p>Se utilizan para almacenar secuencias de caracteres (texto). Es fundamental entender cómo PowerShell procesa los dos tipos de comillas utilizadas para delimitar strings:</p>
+<ul>
+<li><strong>Comillas simples (<code>' '</code>):</strong> Tratan el contenido de forma estrictamente literal. Todo lo que escribes entre ellas se interpreta exactamente como texto, sin evaluar variables ni caracteres especiales.</li>
+<li><strong>Comillas dobles (<code>" "</code>):</strong> Permiten la <strong>expansión de variables</strong> (interpolación) y la interpretación de caracteres de escape especiales (como <code>`n</code> para una nueva línea o <code>`t</code> para una tabulación).</li>
+<li><em>Ejemplo:</em> Si hemos definido la variable <code>$Edad = 30</code>:<ul>
+<li>El comando <code>Write-Host "El usuario tiene $Edad años"</code> imprimirá en pantalla: <em>El usuario tiene 30 años</em>.</li>
+<li>El comando <code>Write-Host 'El usuario tiene $Edad años'</code> imprimirá en pantalla literalmente: <em>El usuario tiene $Edad años</em>.</li>
+</ul>
+</li>
+</ul>
+<hr />
+<h2 id="5-metacaracteres-comodines-wildcards">5. METACARACTERES (COMODINES / WILDCARDS)</h2>
+<p>Los metacaracteres (wildcards) se utilizan intensivamente para realizar búsquedas o filtrados mediante patrones aproximados cuando no se conoce el nombre exacto del elemento (archivo, proceso, servicio) que se busca.</p>
+<ul>
+<li><strong>Asterisco (<code>*</code>):</strong> Es el comodín más utilizado. Sustituye a <strong>cero, uno o múltiples</strong> caracteres cualesquiera en esa posición.</li>
+<li><em>Ejemplo:</em> <code>Get-Service *SQL*</code> (Devuelve la lista de todos los servicios cuyo nombre contenga la palabra SQL, sin importar qué texto haya antes o después).</li>
+<li><strong>Signo de interrogación (<code>?</code>):</strong> Sustituye a <strong>un único</strong> carácter específico en esa posición.</li>
+<li><em>Ejemplo:</em> <code>Get-Process app?</code> (Coincidiría con procesos llamados "app1", "appA" o "appX", pero no coincidiría con "app12" ni con "app").</li>
+<li><strong>Corchetes (<code>[ ]</code>):</strong> Coincide con caracteres específicos individuales o rangos de caracteres definidos dentro de los corchetes.</li>
+<li><em>Ejemplo:</em> <code>Get-ChildItem [a-c]archivo.txt</code> (Buscaría y listaría archivos que se llamen exactamente aarchivo.txt, barchivo.txt o carchivo.txt).</li>
+</ul>
+<hr />
+<h2 id="6-tuberias-pipelines-y-direccionamiento">6. TUBERÍAS (PIPELINES) Y DIRECCIONAMIENTO</h2>
+<p>El uso de tuberías es el concepto arquitectónico más potente de PowerShell, heredado conceptualmente de los sistemas Unix, pero llevado a un nuevo nivel gracias al uso de objetos.</p>
+<h3 id="61-el-pipeline">6.1. El Pipeline (<code>|</code>)</h3>
+<p>La tubería (representada por el carácter de barra vertical <code>|</code>) se utiliza para encadenar comandos. Toma la salida (output) generada por el comando de la izquierda y la envía directamente como entrada (input) al comando situado a su derecha.
+La diferencia fundamental con otros shells es que en PowerShell <strong>lo que viaja a través de la tubería no es texto plano (strings), sino objetos .NET estructurados con todas sus propiedades y métodos intactos</strong>.</p>
+<ul>
+<li><strong>Ejemplo clásico de filtrado y ordenación:</strong> <code>Get-Process | Sort-Object CPU -Descending | Select-Object -First 5</code><ol>
+<li>El comando <code>Get-Process</code> se ejecuta primero y obtiene todos los objetos que representan a los procesos activos en el sistema.</li>
+<li>Pasa todos esos objetos a través del pipeline <code>|</code> al comando <code>Sort-Object</code>, que los recibe y los ordena basándose en el valor de su propiedad numérica "CPU", de mayor a menor consumo (-Descending).</li>
+<li>Pasa esa lista de objetos ya ordenada a través del siguiente pipeline <code>|</code> al comando <code>Select-Object</code>, que filtra la lista y se queda únicamente con los 5 primeros objetos, descartando el resto. Finalmente, esos 5 objetos se imprimen en pantalla.</li>
+</ol>
+</li>
+</ul>
+<h3 id="62-direccionamiento-redireccion-de-salida">6.2. Direccionamiento (Redirección de Salida)</h3>
+<p>Se utiliza para capturar la salida (ya sea el resultado exitoso o los mensajes de error) de un comando y enviarla a un archivo de texto en el disco, en lugar de mostrarla por la pantalla de la consola.</p>
+<ul>
+<li><strong><code>&gt;</code></strong> : Redirección de sobrescritura. Crea un nuevo archivo con la salida. Si el archivo ya existía, borra todo su contenido previo y lo reemplaza. (Ej. <code>Get-Process &gt; procesos_actuales.txt</code>)</li>
+<li><strong><code>&gt;&gt;</code></strong> : Redirección de adición (Append). Añade la nueva información al final del archivo existente sin borrar el contenido previo. Si el archivo no existe, lo crea.</li>
+</ul>
+<hr />
+<h2 id="7-estructuras-de-control-de-flujo">7. ESTRUCTURAS DE CONTROL DE FLUJO</h2>
+<p>Las estructuras de control permiten a un script tomar decisiones (ejecutar bloques de código condicionalmente) o repetir acciones en bucle (iteraciones), dotando a PowerShell de capacidades completas de un lenguaje de programación procedimental.</p>
+<h3 id="71-condicionales-if-elseif-else">7.1. Condicionales (IF / ELSEIF / ELSE)</h3>
+<p>Evalúan una expresión lógica. Si la condición se evalúa como verdadera (<code>$true</code>), se ejecuta el bloque de código encerrado entre llaves <code>{}</code> correspondiente; si es falsa (<code>$false</code>), el script salta al siguiente bloque <code>elseif</code> o <code>else</code> (si existen).</p>
+<pre><code class="language-powershell">$Servicio = Get-Service -Name &quot;Spooler&quot;
+if ($Servicio.Status -eq &quot;Running&quot;) {
+    Write-Host &quot;La cola de impresión está funcionando correctamente.&quot;
+} elseif ($Servicio.Status -eq &quot;Paused&quot;) {
+    Write-Host &quot;La cola de impresión está en pausa.&quot;
+} else {
+    Write-Host &quot;Atención: El servicio de impresión está detenido. Intentando iniciarlo...&quot;
+    Start-Service -Name &quot;Spooler&quot;
+}
+</code></pre>
+<h3 id="72-bucles-loops">7.2. Bucles (Loops)</h3>
+<p>Repiten un bloque de código múltiple veces.</p>
+<ul>
+<li><strong>Foreach:</strong> Es el bucle más utilizado en tareas de administración de sistemas. Itera secuencialmente a través de cada objeto individual dentro de una colección (como un array o la salida de un cmdlet).</li>
+<li><em>Ejemplo:</em> <code>foreach ($pc in $ListaOrdenadores) { Restart-Computer -ComputerName $pc }</code> (Toma la lista de ordenadores y ejecuta el comando de reinicio para cada uno de ellos, uno por uno).</li>
+<li><strong>While:</strong> Repite el bloque de código continuamente <em>mientras</em> la condición especificada siga evaluándose como verdadera.</li>
+<li><strong>Do-While / Do-Until:</strong> A diferencia del While normal, esta estructura garantiza que el bloque de código se ejecute al menos una vez antes de evaluar la condición por primera vez.</li>
+<li><strong>For:</strong> Repite el bloque de código un número exacto y controlado de veces mediante la inicialización de una variable contador, una condición de límite y un incremento en cada pasada.</li>
+</ul>
+<hr />
+<h2 id="8-ficheros-sistema-de-archivos">8. FICHEROS (SISTEMA DE ARCHIVOS)</h2>
+<p>PowerShell maneja el acceso al sistema de archivos (y a otras estructuras jerárquicas como el Registro de Windows o el almacén de Certificados) mediante una abstracción llamada <strong>Proveedores (Providers)</strong> y <strong>Unidades (Drives)</strong>. Para PowerShell, navegar por el disco duro C: (<code>C:\</code>) o por la clave local del registro de Windows (<code>HKLM:\</code>) se realiza exactamente de la misma forma, utilizando los mismos cmdlets genéricos.</p>
+<p>Los cmdlets principales para trabajar con archivos y directorios utilizan el sustantivo genérico <strong>Item</strong> (Elemento) o <strong>ChildItem</strong> (Elemento hijo o contenido):</p>
+<ul>
+<li><strong><code>Get-ChildItem</code>:</strong> (Alias comunes: <code>dir</code> o <code>ls</code>). Lista el contenido (archivos y subcarpetas) de un directorio especificado.</li>
+<li><strong><code>New-Item</code>:</strong> Crea un nuevo elemento. Requiere especificar el tipo de elemento (archivo o directorio).</li>
+<li><em>Ejemplo:</em> <code>New-Item -Path "C:\temp\informe_mensual.txt" -ItemType File</code></li>
+<li><strong><code>Remove-Item</code>:</strong> (Alias comunes: <code>rm</code> o <code>del</code>). Elimina archivos o carpetas.</li>
+<li><strong><code>Copy-Item</code> / <code>Move-Item</code>:</strong> Copia o mueve elementos de una ubicación a otra.</li>
+<li><strong><code>Get-Content</code>:</strong> (Alias común: <code>cat</code>). Lee el contenido de texto del interior de un archivo y lo devuelve línea por línea para mostrarlo por pantalla o pasarlo por el pipeline.</li>
+<li><strong><code>Set-Content</code> / <code>Add-Content</code>:</strong> Escribe texto nuevo reemplazando todo el contenido (<code>Set-Content</code>) o añade líneas nuevas al final del archivo existente (<code>Add-Content</code>).</li>
+</ul>
+              
+            </div>
+          </div><footer>
+    <div class="rst-footer-buttons" role="navigation" aria-label="Footer Navigation">
+        <a href="../Tema7/" class="btn btn-neutral float-left" title="Tema 7 - Conceptos de Bases de Datos"><span class="icon icon-circle-arrow-left"></span> Previous</a>
+        <a href="../Tema9/" class="btn btn-neutral float-right" title="Tema 9 - Ingeniería del Software">Next <span class="icon icon-circle-arrow-right"></span></a>
+    </div>
+
+  <hr/>
+
+  <div role="contentinfo">
+    <!-- Copyright etc -->
+  </div>
+
+  Built with <a href="https://www.mkdocs.org/">MkDocs</a> using a <a href="https://github.com/readthedocs/sphinx_rtd_theme">theme</a> provided by <a href="https://readthedocs.org">Read the Docs</a>.
+</footer>
+          
+        </div>
+      </div>
+
+    </section>
+
+  </div>
+
+  <div class="rst-versions" role="note" aria-label="Versions">
+  <span class="rst-current-version" data-toggle="rst-current-version">
+    
+    
+      <span><a href="../Tema7/" style="color: #fcfcfc">&laquo; Previous</a></span>
+    
+    
+      <span><a href="../Tema9/" style="color: #fcfcfc">Next &raquo;</a></span>
+    
+  </span>
+</div>
+    <script src="../js/jquery-3.6.0.min.js"></script>
+    <script>var base_url = "..";</script>
+    <script src="../js/theme_extra.js"></script>
+    <script src="../js/theme.js"></script>
+      <script src="../search/main.js"></script>
+    <script>
+        jQuery(function () {
+            SphinxRtdTheme.Navigation.enable(true);
+        });
+    </script>
+
+</body>
+</html>

@@ -1,0 +1,437 @@
+<!DOCTYPE html>
+<html class="writer-html5" lang="en" >
+<head>
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+      <link rel="shortcut icon" href="../img/favicon.ico" />
+    <title>Tema 26 - Ley de Función Pública - Temario Operador de Informática C1</title>
+    <link rel="stylesheet" href="../css/theme.css" />
+    <link rel="stylesheet" href="../css/theme_extra.css" />
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/styles/github.min.css" />
+    
+      <script>
+        // Current page data
+        var mkdocs_page_name = "Tema 26 - Ley de Funci\u00f3n P\u00fablica";
+        var mkdocs_page_input_path = "Tema26.md";
+        var mkdocs_page_url = null;
+      </script>
+    
+    <!--[if lt IE 9]>
+      <script src="../js/html5shiv.min.js"></script>
+    <![endif]-->
+      <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/highlight.min.js"></script>
+      <script>hljs.highlightAll();</script> 
+</head>
+
+<body class="wy-body-for-nav" role="document">
+
+  <div class="wy-grid-for-nav">
+    <nav data-toggle="wy-nav-shift" class="wy-nav-side stickynav">
+    <div class="wy-side-scroll">
+      <div class="wy-side-nav-search">
+          <a href=".." class="icon icon-home"> Temario Operador de Informática C1
+        </a><div role="search">
+  <form id ="rtd-search-form" class="wy-form" action="../search.html" method="get">
+      <input type="text" name="q" placeholder="Search docs" aria-label="Search docs" title="Type search term here" />
+  </form>
+</div>
+      </div>
+
+      <div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="Navigation menu">
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="..">Inicio</a>
+                </li>
+              </ul>
+              <p class="caption"><span class="caption-text">Bloque Específico - Arquitectura, Sistemas y BBDD</span></p>
+              <ul>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema1/">Tema 1 - Arquitectura de Ordenadores</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema2/">Tema 2 - Periféricos y Almacenamiento</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema3/">Tema 3 - Representación de la Información</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema4/">Tema 4 - Sistemas Operativos Generales</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema5/">Tema 5 - Administración de Windows</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema6/">Tema 6 - Administración de Linux</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema7/">Tema 7 - Conceptos de Bases de Datos</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema8/">Tema 8 - Sistemas Gestores de Bases de Datos</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema9/">Tema 9 - Ingeniería del Software</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema10/">Tema 10 - Lenguajes de Programación</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema11/">Tema 11 - Accesibilidad y Usabilidad Web</a>
+                  </li>
+              </ul>
+              <p class="caption"><span class="caption-text">Bloque Específico - Ofimática, Redes y Seguridad</span></p>
+              <ul>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema12/">Tema 12 - Herramientas Colaborativas M365</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema13/">Tema 13 - Ofimática y Configuración Outlook</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema14/">Tema 14 - Lenguaje SQL y SGBDR</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema15/">Tema 15 - Normativas Hardware y Compra Verde</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema16/">Tema 16 - Seguridad Endpoint y Malware</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema17/">Tema 17 - Seguridad Perimetral y VPN</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema18/">Tema 18 - Arquitectura Web y Protocolos HTTP</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema19/">Tema 19 - Direccionamiento IPv4 e IPv6</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema20/">Tema 20 - Redes LAN y Estándares IEEE 802</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema21/">Tema 21 - Redes WLAN y Seguridad 802.11</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema22/">Tema 22 - Criptografía y Certificados Digitales</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema23/">Tema 23 - Interoperabilidad y Red SARA</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema24/">Tema 24 - Esquema Nacional de Seguridad (ENS)</a>
+                  </li>
+              </ul>
+              <p class="caption"><span class="caption-text">Bloque Común - Legislación</span></p>
+              <ul class="current">
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema25/">Tema 25 - Estatuto Autonomía y Junta de Extremadura</a>
+                  </li>
+                  <li class="toctree-l1 current"><a class="reference internal current" href="#">Tema 26 - Ley de Función Pública</a>
+    <ul class="current">
+    <li class="toctree-l2"><a class="reference internal" href="#1-objeto-y-ambito-de-aplicacion-titulo-i-arts-1-a-7">1. Objeto y Ámbito de Aplicación (Título I, Arts. 1 a 7)</a>
+        <ul>
+    <li class="toctree-l3"><a class="reference internal" href="#11-objeto-y-fundamentos-de-actuacion-art-1">1.1. Objeto y fundamentos de actuación (Art. 1)</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#12-ambito-de-aplicacion-arts-2-a-7">1.2. Ámbito de aplicación (Arts. 2 a 7)</a>
+    </li>
+        </ul>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#2-clases-de-personal-al-servicio-de-las-aapp-titulo-ii-arts-8-a-13">2. Clases de Personal al Servicio de las AAPP (Título II, Arts. 8 a 13)</a>
+        <ul>
+    <li class="toctree-l3"><a class="reference internal" href="#21-concepto-y-clasificacion-art-8">2.1. Concepto y clasificación (Art. 8)</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#22-supuestos-tasados-de-nombramiento-de-funcionarios-interinos-art-10">2.2. Supuestos tasados de nombramiento de Funcionarios Interinos (Art. 10)</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#23-personal-directivo-profesional-art-13">2.3. Personal Directivo Profesional (Art. 13)</a>
+    </li>
+        </ul>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#3-derechos-de-los-empleados-publicos-titulo-iii-cap-i-arts-14-y-15">3. Derechos de los Empleados Públicos (Título III, Cap. I, Arts. 14 y 15)</a>
+        <ul>
+    <li class="toctree-l3"><a class="reference internal" href="#31-derechos-individuales-art-14">3.1. Derechos individuales (Art. 14)</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#32-derechos-individuales-ejercidos-colectivamente-art-15">3.2. Derechos individuales ejercidos colectivamente (Art. 15)</a>
+    </li>
+        </ul>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#4-carrera-profesional-promocion-interna-y-evaluacion-del-desempeno-titulo-iii-cap-ii-arts-16-a-20">4. Carrera Profesional, Promoción Interna y Evaluación del Desempeño (Título III, Cap. II, Arts. 16 a 20)</a>
+        <ul>
+    <li class="toctree-l3"><a class="reference internal" href="#41-modalidades-de-carrera-de-los-funcionarios-de-carrera-art-16">4.1. Modalidades de carrera de los funcionarios de carrera (Art. 16)</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#42-reglas-de-la-carrera-horizontal-y-la-promocion-interna-arts-17-y-18">4.2. Reglas de la Carrera Horizontal y la Promoción Interna (Arts. 17 y 18)</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#43-la-evaluacion-del-desempeno-art-20">4.3. La Evaluación del Desempeño (Art. 20)</a>
+    </li>
+        </ul>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#5-derechos-retributivos-titulo-iii-cap-iii-arts-21-a-30">5. Derechos Retributivos (Título III, Cap. III, Arts. 21 a 30)</a>
+        <ul>
+    <li class="toctree-l3"><a class="reference internal" href="#51-clasificacion-de-las-retribuciones-de-los-funcionarios-art-22">5.1. Clasificación de las retribuciones de los funcionarios (Art. 22)</a>
+        <ul>
+    <li class="toctree-l4"><a class="reference internal" href="#a-retribuciones-basicas-art-23">A) Retribuciones Básicas (Art. 23)</a>
+    </li>
+    <li class="toctree-l4"><a class="reference internal" href="#b-retribuciones-complementarias-art-24">B) Retribuciones Complementarias (Art. 24)</a>
+    </li>
+    <li class="toctree-l4"><a class="reference internal" href="#c-pagas-extraordinarias-art-224">C) Pagas Extraordinarias (Art. 22.4)</a>
+    </li>
+        </ul>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#52-otras-retribuciones-y-reglas-especiales-arts-25-a-30">5.2. Otras retribuciones y reglas especiales (Arts. 25 a 30)</a>
+    </li>
+        </ul>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#6-puntos-trampa-de-examen">6. Puntos Trampa de Examen</a>
+    </li>
+    </ul>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema27/">Tema 27 - Ley 39/2015 (Procedimiento Administrativo)</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema28/">Tema 28 - Ley 40/2015 (Régimen del Sector Público)</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema29/">Tema 29 - Protección de Datos (RGPD y LOPDGDD)</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema30/">Tema 30 - Políticas de Igualdad y PRL</a>
+                  </li>
+              </ul>
+      </div>
+    </div>
+    </nav>
+
+    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap">
+      <nav class="wy-nav-top" role="navigation" aria-label="Mobile navigation menu">
+          <i data-toggle="wy-nav-top" class="fa fa-bars"></i>
+          <a href="..">Temario Operador de Informática C1</a>
+        
+      </nav>
+      <div class="wy-nav-content">
+        <div class="rst-content"><div role="navigation" aria-label="breadcrumbs navigation">
+  <ul class="wy-breadcrumbs">
+    <li><a href=".." class="icon icon-home" aria-label="Docs"></a></li>
+          <li class="breadcrumb-item">Bloque Común - Legislación</li>
+      <li class="breadcrumb-item active">Tema 26 - Ley de Función Pública</li>
+    <li class="wy-breadcrumbs-aside">
+    </li>
+  </ul>
+  <hr/>
+</div>
+          <div role="main" class="document" itemscope="itemscope" itemtype="http://schema.org/Article">
+            <div class="section" itemprop="articleBody">
+              
+                <h1 id="tema-26-estatuto-basico-del-empleado-publico-trebep">Tema 26. Estatuto Básico del Empleado Público (TREBEP)</h1>
+<hr />
+<h2 id="1-objeto-y-ambito-de-aplicacion-titulo-i-arts-1-a-7">1. Objeto y Ámbito de Aplicación (Título I, Arts. 1 a 7)</h2>
+<p>La norma vigente es el <strong>Real Decreto Legislativo 5/2015, de 30 de octubre</strong>, por el que se aprueba el texto refundido de la Ley del Estatuto Básico del Empleado Público (<strong>TREBEP</strong>).</p>
+<h3 id="11-objeto-y-fundamentos-de-actuacion-art-1">1.1. Objeto y fundamentos de actuación (Art. 1)</h3>
+<ul>
+<li><strong>Objeto:</strong> Establecer las bases del régimen estatutario de los funcionarios públicos incluidos en su ámbito de aplicación y determinar las normas aplicables al personal laboral al servicio de las Administraciones Públicas.</li>
+<li><strong>Fundamentos de actuación principales:</strong> Servicio a los ciudadanos y a los intereses generales; igualdad, mérito y capacidad en el acceso y en la promoción profesional; sometimiento pleno a la ley y al Derecho; igualdad de trato entre mujeres y hombres; objetividad, profesionalidad e imparcialidad; eficacia, transparencia y evaluación de la gestión.</li>
+</ul>
+<h3 id="12-ambito-de-aplicacion-arts-2-a-7">1.2. Ámbito de aplicación (Arts. 2 a 7)</h3>
+<p>El TREBEP se aplica al personal funcionario y, en lo que proceda, al personal laboral al servicio de:</p>
+<ol>
+<li>La <strong>Administración General del Estado (AGE)</strong>.</li>
+<li>Las <strong>Administraciones de las Comunidades Autónomas</strong> y de las ciudades de Ceuta y Melilla.</li>
+<li>Las <strong>Administraciones de las Entidades Locales</strong>.</li>
+<li>Los <strong>organismos públicos, agencias y demás entidades de derecho público</strong> con personalidad jurídica propia, vinculadas o dependientes de cualquiera de las AAPP.</li>
+<li>
+<p>Las <strong>Universidades Públicas</strong>.</p>
+</li>
+<li>
+<p><strong>Personal docente y personal estatutario de los Servicios de Salud (Art. 2.3):</strong> Se rigen por la legislación específica dictada por el Estado y las CCAA y por el TREBEP, <strong>excepto</strong> en lo relativo a carrera profesional, retribuciones complementarias y movilidad voluntaria entre AAPP (que se regulan por su normativa propia).</p>
+</li>
+<li><strong>Personal con legislación específica propia (Art. 4):</strong> El TREBEP solo se aplica directamente cuando así lo disponga su legislación específica a: personal de las Cortes Generales y Asambleas Legislativas, órganos constitucionales, Jueces/Magistrados/Fiscales, personal militar de las Fuerzas Armadas, Fuerzas y Cuerpos de Seguridad, personal del CNI, Banco de España y Sociedad Estatal Correos y Telégrafos.</li>
+<li><strong>Personal laboral (Art. 7):</strong> Se rige, además de por la legislación laboral y normas convencionales, por los preceptos del TREBEP que así lo dispongan.</li>
+</ol>
+<hr />
+<h2 id="2-clases-de-personal-al-servicio-de-las-aapp-titulo-ii-arts-8-a-13">2. Clases de Personal al Servicio de las AAPP (Título II, Arts. 8 a 13)</h2>
+<h3 id="21-concepto-y-clasificacion-art-8">2.1. Concepto y clasificación (Art. 8)</h3>
+<p>Son <strong>empleados públicos</strong> quienes desempeñan funciones retribuidas en las Administraciones Públicas al servicio de los intereses generales. Se clasifican en <strong>cuatro clases</strong>:</p>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Clase de personal</th>
+<th style="text-align: left;">Naturaleza de la relación</th>
+<th style="text-align: left;">Notas clave de examen</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><strong>1. Funcionarios de carrera</strong> (Art. 9)</td>
+<td style="text-align: left;">Estatutaria (Derecho Administrativo), permanente.</td>
+<td style="text-align: left;">Nombramiento legal. El ejercicio de funciones que impliquen participación directa o indirecta en el ejercicio de <strong>potestades públicas</strong> corresponde <strong>exclusivamente</strong> a los funcionarios públicos.</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>2. Funcionarios interinos</strong> (Art. 10)</td>
+<td style="text-align: left;">Estatutaria (Derecho Administrativo), temporal.</td>
+<td style="text-align: left;">Nombrados por razones expresamente justificadas de <strong>necesidad y urgencia</strong>. Se les aplica el régimen general de los funcionarios de carrera en cuanto sea adecuado a su naturaleza temporal.</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>3. Personal laboral</strong> (Art. 11)</td>
+<td style="text-align: left;">Contrato de trabajo (Derecho Laboral).</td>
+<td style="text-align: left;">Puede ser <strong>fijo</strong>, por <strong>tiempo indefinido</strong> o <strong>temporal</strong>.</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>4. Personal eventual</strong> (Art. 12)</td>
+<td style="text-align: left;">Nombramiento no permanente.</td>
+<td style="text-align: left;">Funciones expresamente calificadas como de <strong>confianza o asesoramiento especial</strong>. Nombramiento y cese libres; cesa automáticamente al cesar la autoridad. <strong>No constituye mérito</strong> para el acceso a la Función Pública ni para la promoción interna.</td>
+</tr>
+</tbody>
+</table>
+<h3 id="22-supuestos-tasados-de-nombramiento-de-funcionarios-interinos-art-10">2.2. Supuestos tasados de nombramiento de Funcionarios Interinos (Art. 10)</h3>
+<p>(Redacción vigente tras la Ley 20/2021 de reducción de la temporalidad)</p>
+<ol>
+<li><strong>Plazas vacantes</strong> cuando no sea posible su cobertura por funcionarios de carrera: duración máxima de <strong>3 años</strong>.</li>
+<li><strong>Sustitución transitoria</strong> de los titulares: durante el tiempo estrictamente necesario.</li>
+<li><strong>Ejecución de programas de carácter temporal:</strong> duración máxima de <strong>3 años</strong>, ampliable hasta <strong>12 meses más</strong> por las leyes de Función Pública.</li>
+<li><strong>Exceso o acumulación de tareas:</strong> plazo máximo de <strong>9 meses</strong>, dentro de un periodo de <strong>18 meses</strong>.</li>
+</ol>
+<h3 id="23-personal-directivo-profesional-art-13">2.3. Personal Directivo Profesional (Art. 13)</h3>
+<ul>
+<li>No es una quinta clase del art. 8, sino una figura específica que desarrolla funciones directivas profesionales.</li>
+<li>Su designación atiende a principios de <strong>mérito, capacidad e idoneidad</strong>, mediante procedimientos que garanticen la publicidad y concurrencia.</li>
+<li>Está sujeto a <strong>evaluación</strong> con arreglo a criterios de eficacia, eficiencia, responsabilidad por su gestión y control de resultados.</li>
+<li>La determinación de sus condiciones de empleo <strong>no tiene la consideración de materia objeto de negociación colectiva</strong>.</li>
+</ul>
+<hr />
+<h2 id="3-derechos-de-los-empleados-publicos-titulo-iii-cap-i-arts-14-y-15">3. Derechos de los Empleados Públicos (Título III, Cap. I, Arts. 14 y 15)</h2>
+<h3 id="31-derechos-individuales-art-14">3.1. Derechos individuales (Art. 14)</h3>
+<ul>
+<li>A la <strong>inamovilidad</strong> en la condición de funcionario de carrera.</li>
+<li>Al desempeño efectivo de las funciones o tareas propias de su condición profesional.</li>
+<li>A la <strong>progresión en la carrera profesional y promoción interna</strong> según principios de igualdad, mérito y capacidad.</li>
+<li>A percibir las <strong>retribuciones</strong> y las indemnizaciones por razón del servicio.</li>
+<li>A participar en la consecución de los objetivos atribuidos a la unidad y a ser informado por sus superiores.</li>
+<li>A la <strong>defensa jurídica y protección</strong> de la Administración en procedimientos derivados del ejercicio legítimo de sus funciones.</li>
+<li>A la <strong>formación continua</strong> y a la actualización permanente de sus conocimientos (preferentemente en horario laboral).</li>
+<li>Al respeto de su <strong>intimidad</strong>, orientación e identidad sexual, propia imagen y dignidad en el trabajo, frente al acoso sexual, por razón de sexo, moral y laboral.</li>
+<li>A la no discriminación por cualquier condición o circunstancia personal o social.</li>
+<li>A la adopción de medidas que favorezcan la <strong>conciliación</strong> de la vida personal, familiar y laboral.</li>
+<li>A la <strong>intimidad en el uso de dispositivos digitales</strong> y a la <strong>desconexión digital</strong> (incorporado por la LOPDGDD).</li>
+<li>A la libertad de expresión dentro de los límites del ordenamiento jurídico.</li>
+<li>A recibir protección eficaz en materia de <strong>seguridad y salud en el trabajo</strong>.</li>
+<li>A las vacaciones, descansos, permisos y licencias.</li>
+<li>A la jubilación y a las prestaciones de Seguridad Social correspondientes.</li>
+<li>A la libre asociación profesional.</li>
+</ul>
+<h3 id="32-derechos-individuales-ejercidos-colectivamente-art-15">3.2. Derechos individuales ejercidos colectivamente (Art. 15)</h3>
+<p>Son exactamente <strong>cinco</strong>:</p>
+<ol>
+<li>A la <strong>libertad sindical</strong>.</li>
+<li>A la <strong>negociación colectiva</strong> y a la participación en la determinación de las condiciones de trabajo.</li>
+<li>Al ejercicio de la <strong>huelga</strong>, con la garantía del mantenimiento de los <strong>servicios esenciales</strong> de la comunidad.</li>
+<li>Al planteamiento de <strong>conflictos colectivos</strong> de trabajo.</li>
+<li>Al derecho de <strong>reunión</strong>.</li>
+</ol>
+<hr />
+<h2 id="4-carrera-profesional-promocion-interna-y-evaluacion-del-desempeno-titulo-iii-cap-ii-arts-16-a-20">4. Carrera Profesional, Promoción Interna y Evaluación del Desempeño (Título III, Cap. II, Arts. 16 a 20)</h2>
+<h3 id="41-modalidades-de-carrera-de-los-funcionarios-de-carrera-art-16">4.1. Modalidades de carrera de los funcionarios de carrera (Art. 16)</h3>
+<p>La carrera profesional es el conjunto ordenado de oportunidades de ascenso y expectativas de progreso profesional conforme a los principios de igualdad, mérito y capacidad. Comprende <strong>cuatro modalidades</strong> (que pueden aplicarse de forma aislada o simultánea):</p>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Modalidad</th>
+<th style="text-align: left;">Definición exacta</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><strong>Carrera horizontal</strong></td>
+<td style="text-align: left;">Progresión de grado, categoría, escalón u otros conceptos análogos, <strong>sin necesidad de cambiar de puesto de trabajo</strong>.</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Carrera vertical</strong></td>
+<td style="text-align: left;">Ascenso en la estructura de puestos de trabajo por los procedimientos de provisión (concurso o libre designación).</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Promoción interna vertical</strong></td>
+<td style="text-align: left;">Ascenso desde un cuerpo o escala de un <strong>Subgrupo</strong> (o Grupo) a otro <strong>superior</strong>.</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Promoción interna horizontal</strong></td>
+<td style="text-align: left;">Acceso a cuerpos o escalas del <strong>mismo Subgrupo profesional</strong>.</td>
+</tr>
+</tbody>
+</table>
+<h3 id="42-reglas-de-la-carrera-horizontal-y-la-promocion-interna-arts-17-y-18">4.2. Reglas de la Carrera Horizontal y la Promoción Interna (Arts. 17 y 18)</h3>
+<ul>
+<li><strong>Carrera horizontal (Art. 17):</strong> Se valora la trayectoria y actuación profesional, la calidad de los trabajos realizados, los conocimientos adquiridos y el resultado de la <strong>evaluación del desempeño</strong>. Los ascensos serán consecutivos con carácter general.</li>
+<li><strong>Promoción interna (Art. 18):</strong></li>
+<li>Se realiza mediante procesos selectivos que garanticen igualdad, mérito y capacidad.</li>
+<li>Requisitos: poseer los requisitos exigidos para el ingreso, tener una <strong>antigüedad de al menos 2 años de servicio activo</strong> en el inferior Subgrupo (o Grupo), y superar las pruebas selectivas.</li>
+<li><strong>Personal laboral (Art. 19):</strong> Su carrera y promoción se hace efectiva a través de los procedimientos previstos en el Estatuto de los Trabajadores o en los convenios colectivos.</li>
+</ul>
+<h3 id="43-la-evaluacion-del-desempeno-art-20">4.3. La Evaluación del Desempeño (Art. 20)</h3>
+<ul>
+<li><strong>Concepto:</strong> Procedimiento mediante el cual se mide y valora la <strong>conducta profesional</strong> y el <strong>rendimiento o el logro de resultados</strong>.</li>
+<li><strong>Criterios obligatorios:</strong> Transparencia, objetividad, imparcialidad y no discriminación, sin menoscabo de los derechos de los empleados públicos.</li>
+<li><strong>Efectos:</strong> Las AAPP determinarán sus efectos sobre la <strong>carrera profesional horizontal</strong>, la <strong>formación</strong>, la <strong>provisión de puestos de trabajo</strong> y la percepción de las <strong>retribuciones complementarias</strong> (art. 24).</li>
+<li>La continuidad en un puesto de trabajo obtenido por <strong>concurso</strong> quedará vinculada a la evaluación del desempeño.</li>
+</ul>
+<hr />
+<h2 id="5-derechos-retributivos-titulo-iii-cap-iii-arts-21-a-30">5. Derechos Retributivos (Título III, Cap. III, Arts. 21 a 30)</h2>
+<h3 id="51-clasificacion-de-las-retribuciones-de-los-funcionarios-art-22">5.1. Clasificación de las retribuciones de los funcionarios (Art. 22)</h3>
+<p>Las cuantías de las retribuciones básicas y el incremento de las complementarias se reflejan cada año en la <strong>Ley de Presupuestos Generales del Estado</strong> (Art. 21). Se clasifican en <strong>básicas</strong> y <strong>complementarias</strong>:</p>
+<h4 id="a-retribuciones-basicas-art-23">A) Retribuciones Básicas (Art. 23)</h4>
+<p>Retribuyen al funcionario según la adscripción de su cuerpo o escala a un determinado Subgrupo o Grupo y por su antigüedad. Están integradas <strong>única y exclusivamente</strong> por:</p>
+<ul>
+<li><strong>Sueldo:</strong> Asignado a cada Subgrupo o Grupo de clasificación profesional (A1, A2, B, C1, C2).</li>
+<li><strong>Trienios:</strong> Cantidad igual para cada Subgrupo o Grupo por cada <strong>3 años de servicio</strong>.</li>
+</ul>
+<h4 id="b-retribuciones-complementarias-art-24">B) Retribuciones Complementarias (Art. 24)</h4>
+<p>Retribuyen las características de los puestos de trabajo, la carrera profesional o el desempeño, rendimiento o resultados alcanzados. Atienden a los siguientes factores:</p>
+<ol>
+<li>La <strong>progresión alcanzada</strong> dentro del sistema de carrera administrativa.</li>
+<li>La <strong>especial dificultad técnica, responsabilidad, dedicación, incompatibilidad</strong> exigible o condiciones de <strong>peligrosidad o penosidad</strong>.</li>
+<li>El <strong>grado de interés, iniciativa o esfuerzo</strong> con que el funcionario desempeña su trabajo y el <strong>rendimiento o resultados</strong> obtenidos.</li>
+<li>Los <strong>servicios extraordinarios</strong> prestados fuera de la jornada normal de trabajo.</li>
+</ol>
+<h4 id="c-pagas-extraordinarias-art-224">C) Pagas Extraordinarias (Art. 22.4)</h4>
+<ul>
+<li>Son <strong>dos al año</strong> (junio y diciembre).</li>
+<li>Cada una tiene el importe de <strong>una mensualidad de retribuciones básicas</strong> más la <strong>totalidad de las retribuciones complementarias</strong>, <strong>EXCEPTO</strong> las correspondientes al grado de interés/rendimiento (art. 24.c) y a los servicios extraordinarios (art. 24.d).</li>
+</ul>
+<h3 id="52-otras-retribuciones-y-reglas-especiales-arts-25-a-30">5.2. Otras retribuciones y reglas especiales (Arts. 25 a 30)</h3>
+<ul>
+<li><strong>Funcionarios interinos (Art. 25):</strong> Perciben las retribuciones básicas y pagas extraordinarias correspondientes al Subgrupo/Grupo, las complementarias que procedan y <strong>se les reconocen los trienios</strong> correspondientes a los servicios prestados.</li>
+<li><strong>Funcionarios en prácticas (Art. 26):</strong> Como mínimo, las retribuciones correspondientes al <strong>sueldo del Subgrupo o Grupo</strong> en el que aspiren a ingresar.</li>
+<li><strong>Personal laboral (Art. 27):</strong> Se determinan de acuerdo con la legislación laboral, el convenio colectivo aplicable y el contrato de trabajo.</li>
+<li><strong>Indemnizaciones por razón del servicio (Art. 28):</strong> Dietas, desplazamientos, etc. (no son retribuciones salariales).</li>
+<li><strong>Retribuciones diferidas (Art. 29):</strong> Aportaciones a planes de pensiones o contratos de seguro colectivos.</li>
+<li><strong>Deducción de retribuciones (Art. 30):</strong></li>
+<li>La diferencia en cómputo mensual entre la jornada reglamentaria y la efectivamente realizada da lugar a la deducción proporcional de haberes, <strong>sin perjuicio de la sanción disciplinaria</strong> que pueda corresponder.</li>
+<li><strong>Ejercicio del derecho de huelga:</strong> No devenga retribución durante el tiempo de huelga, pero la deducción <strong>NO tiene carácter de sanción disciplinaria</strong> ni afecta al régimen de prestaciones sociales.</li>
+</ul>
+<hr />
+<h2 id="6-puntos-trampa-de-examen">6. Puntos Trampa de Examen</h2>
+<ul>
+<li><strong>4 clases de empleados públicos (Art. 8):</strong> Funcionarios de carrera, interinos, laboral y eventual. El <strong>personal directivo profesional (Art. 13)</strong> NO está en la lista del art. 8.</li>
+<li><strong>Plazos máximos de interinos (Art. 10):</strong> Vacante (<strong>3 años</strong>), programa temporal (<strong>3 años + 12 meses</strong>), acumulación de tareas (<strong>9 meses en un periodo de 18 meses</strong>).</li>
+<li><strong>Inamovilidad:</strong> Es un derecho exclusivo de los <strong>funcionarios de carrera</strong>, no de todos los empleados públicos.</li>
+<li><strong>Derechos individuales vs. colectivos:</strong> La <strong>libre asociación profesional</strong> es un derecho individual (Art. 14), mientras que la <strong>libertad sindical</strong> es un derecho individual ejercido colectivamente (Art. 15).</li>
+<li><strong>Antigüedad para promoción interna (Art. 18):</strong> Mínimo <strong>2 años de servicio activo</strong> en el inferior Subgrupo o Grupo.</li>
+<li><strong>Pagas extraordinarias (Art. 22.4):</strong> Excluyen expresamente los complementos ligados al <strong>rendimiento/esfuerzo (art. 24.c)</strong> y a los <strong>servicios extraordinarios (art. 24.d)</strong>.</li>
+<li><strong>Deducción por huelga (Art. 30.2):</strong> <strong>Nunca</strong> tiene carácter de sanción disciplinaria ni afecta a las prestaciones sociales.</li>
+</ul>
+              
+            </div>
+          </div><footer>
+    <div class="rst-footer-buttons" role="navigation" aria-label="Footer Navigation">
+        <a href="../Tema25/" class="btn btn-neutral float-left" title="Tema 25 - Estatuto Autonomía y Junta de Extremadura"><span class="icon icon-circle-arrow-left"></span> Previous</a>
+        <a href="../Tema27/" class="btn btn-neutral float-right" title="Tema 27 - Ley 39/2015 (Procedimiento Administrativo)">Next <span class="icon icon-circle-arrow-right"></span></a>
+    </div>
+
+  <hr/>
+
+  <div role="contentinfo">
+    <!-- Copyright etc -->
+  </div>
+
+  Built with <a href="https://www.mkdocs.org/">MkDocs</a> using a <a href="https://github.com/readthedocs/sphinx_rtd_theme">theme</a> provided by <a href="https://readthedocs.org">Read the Docs</a>.
+</footer>
+          
+        </div>
+      </div>
+
+    </section>
+
+  </div>
+
+  <div class="rst-versions" role="note" aria-label="Versions">
+  <span class="rst-current-version" data-toggle="rst-current-version">
+    
+    
+      <span><a href="../Tema25/" style="color: #fcfcfc">&laquo; Previous</a></span>
+    
+    
+      <span><a href="../Tema27/" style="color: #fcfcfc">Next &raquo;</a></span>
+    
+  </span>
+</div>
+    <script src="../js/jquery-3.6.0.min.js"></script>
+    <script>var base_url = "..";</script>
+    <script src="../js/theme_extra.js"></script>
+    <script src="../js/theme.js"></script>
+      <script src="../search/main.js"></script>
+    <script>
+        jQuery(function () {
+            SphinxRtdTheme.Navigation.enable(true);
+        });
+    </script>
+
+</body>
+</html>

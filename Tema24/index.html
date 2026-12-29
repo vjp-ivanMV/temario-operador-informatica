@@ -1,0 +1,456 @@
+<!DOCTYPE html>
+<html class="writer-html5" lang="en" >
+<head>
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+      <link rel="shortcut icon" href="../img/favicon.ico" />
+    <title>Tema 24 - Esquema Nacional de Seguridad (ENS) - Temario Operador de Informática C1</title>
+    <link rel="stylesheet" href="../css/theme.css" />
+    <link rel="stylesheet" href="../css/theme_extra.css" />
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/styles/github.min.css" />
+    
+      <script>
+        // Current page data
+        var mkdocs_page_name = "Tema 24 - Esquema Nacional de Seguridad (ENS)";
+        var mkdocs_page_input_path = "Tema24.md";
+        var mkdocs_page_url = null;
+      </script>
+    
+    <!--[if lt IE 9]>
+      <script src="../js/html5shiv.min.js"></script>
+    <![endif]-->
+      <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/highlight.min.js"></script>
+      <script>hljs.highlightAll();</script> 
+</head>
+
+<body class="wy-body-for-nav" role="document">
+
+  <div class="wy-grid-for-nav">
+    <nav data-toggle="wy-nav-shift" class="wy-nav-side stickynav">
+    <div class="wy-side-scroll">
+      <div class="wy-side-nav-search">
+          <a href=".." class="icon icon-home"> Temario Operador de Informática C1
+        </a><div role="search">
+  <form id ="rtd-search-form" class="wy-form" action="../search.html" method="get">
+      <input type="text" name="q" placeholder="Search docs" aria-label="Search docs" title="Type search term here" />
+  </form>
+</div>
+      </div>
+
+      <div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="Navigation menu">
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="..">Inicio</a>
+                </li>
+              </ul>
+              <p class="caption"><span class="caption-text">Bloque Específico - Arquitectura, Sistemas y BBDD</span></p>
+              <ul>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema1/">Tema 1 - Arquitectura de Ordenadores</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema2/">Tema 2 - Periféricos y Almacenamiento</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema3/">Tema 3 - Representación de la Información</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema4/">Tema 4 - Sistemas Operativos Generales</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema5/">Tema 5 - Administración de Windows</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema6/">Tema 6 - Administración de Linux</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema7/">Tema 7 - Conceptos de Bases de Datos</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema8/">Tema 8 - Sistemas Gestores de Bases de Datos</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema9/">Tema 9 - Ingeniería del Software</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema10/">Tema 10 - Lenguajes de Programación</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema11/">Tema 11 - Accesibilidad y Usabilidad Web</a>
+                  </li>
+              </ul>
+              <p class="caption"><span class="caption-text">Bloque Específico - Ofimática, Redes y Seguridad</span></p>
+              <ul class="current">
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema12/">Tema 12 - Herramientas Colaborativas M365</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema13/">Tema 13 - Ofimática y Configuración Outlook</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema14/">Tema 14 - Lenguaje SQL y SGBDR</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema15/">Tema 15 - Normativas Hardware y Compra Verde</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema16/">Tema 16 - Seguridad Endpoint y Malware</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema17/">Tema 17 - Seguridad Perimetral y VPN</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema18/">Tema 18 - Arquitectura Web y Protocolos HTTP</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema19/">Tema 19 - Direccionamiento IPv4 e IPv6</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema20/">Tema 20 - Redes LAN y Estándares IEEE 802</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema21/">Tema 21 - Redes WLAN y Seguridad 802.11</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema22/">Tema 22 - Criptografía y Certificados Digitales</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema23/">Tema 23 - Interoperabilidad y Red SARA</a>
+                  </li>
+                  <li class="toctree-l1 current"><a class="reference internal current" href="#">Tema 24 - Esquema Nacional de Seguridad (ENS)</a>
+    <ul class="current">
+    <li class="toctree-l2"><a class="reference internal" href="#1-capitulo-i-disposiciones-generales-arts-1-a-4">1. Capítulo I: Disposiciones Generales (Arts. 1 a 4)</a>
+        <ul>
+    <li class="toctree-l3"><a class="reference internal" href="#11-objeto-art-1">1.1. Objeto (Art. 1)</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#12-ambito-de-aplicacion-art-2">1.2. Ámbito de aplicación (Art. 2)</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#13-definiciones-y-relacion-con-proteccion-de-datos-arts-3-y-4">1.3. Definiciones y relación con Protección de Datos (Arts. 3 y 4)</a>
+    </li>
+        </ul>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#2-capitulo-ii-principios-basicos-arts-5-a-11">2. Capítulo II: Principios Básicos (Arts. 5 a 11)</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#3-anexo-i-categoria-de-los-sistemas">3. Anexo I: Categoría de los Sistemas</a>
+        <ul>
+    <li class="toctree-l3"><a class="reference internal" href="#31-dimensiones-de-la-seguridad-5-dimensiones">3.1. Dimensiones de la seguridad (5 dimensiones)</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#32-niveles-de-impacto-por-dimension">3.2. Niveles de impacto por dimensión</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#33-determinacion-de-la-categoria-del-sistema">3.3. Determinación de la Categoría del Sistema</a>
+    </li>
+        </ul>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#4-anexo-ii-medidas-de-seguridad">4. Anexo II: Medidas de Seguridad</a>
+        <ul>
+    <li class="toctree-l3"><a class="reference internal" href="#41-marco-organizativo-org">4.1. Marco Organizativo (org)</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#42-marco-operacional-op">4.2. Marco Operacional (op)</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#43-medidas-de-proteccion-mp">4.3. Medidas de Protección (mp)</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#44-reglas-de-aplicacion-y-perfiles-de-cumplimiento">4.4. Reglas de aplicación y Perfiles de Cumplimiento</a>
+    </li>
+        </ul>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#5-anexo-iii-auditoria-de-la-seguridad">5. Anexo III: Auditoría de la Seguridad</a>
+        <ul>
+    <li class="toctree-l3"><a class="reference internal" href="#51-periodicidad-y-tipos-de-auditoria">5.1. Periodicidad y tipos de auditoría</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#52-mecanismos-de-conformidad-segun-la-categoria-del-sistema">5.2. Mecanismos de conformidad según la categoría del sistema</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#53-informe-de-auditoria">5.3. Informe de Auditoría</a>
+    </li>
+        </ul>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#6-anexo-iv-glosario-terminos-clave-de-examen">6. Anexo IV: Glosario (Términos Clave de Examen)</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#7-puntos-trampa-de-examen">7. Puntos Trampa de Examen</a>
+    </li>
+    </ul>
+                  </li>
+              </ul>
+              <p class="caption"><span class="caption-text">Bloque Común - Legislación</span></p>
+              <ul>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema25/">Tema 25 - Estatuto Autonomía y Junta de Extremadura</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema26/">Tema 26 - Ley de Función Pública</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema27/">Tema 27 - Ley 39/2015 (Procedimiento Administrativo)</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema28/">Tema 28 - Ley 40/2015 (Régimen del Sector Público)</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema29/">Tema 29 - Protección de Datos (RGPD y LOPDGDD)</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema30/">Tema 30 - Políticas de Igualdad y PRL</a>
+                  </li>
+              </ul>
+      </div>
+    </div>
+    </nav>
+
+    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap">
+      <nav class="wy-nav-top" role="navigation" aria-label="Mobile navigation menu">
+          <i data-toggle="wy-nav-top" class="fa fa-bars"></i>
+          <a href="..">Temario Operador de Informática C1</a>
+        
+      </nav>
+      <div class="wy-nav-content">
+        <div class="rst-content"><div role="navigation" aria-label="breadcrumbs navigation">
+  <ul class="wy-breadcrumbs">
+    <li><a href=".." class="icon icon-home" aria-label="Docs"></a></li>
+          <li class="breadcrumb-item">Bloque Específico - Ofimática, Redes y Seguridad</li>
+      <li class="breadcrumb-item active">Tema 24 - Esquema Nacional de Seguridad (ENS)</li>
+    <li class="wy-breadcrumbs-aside">
+    </li>
+  </ul>
+  <hr/>
+</div>
+          <div role="main" class="document" itemscope="itemscope" itemtype="http://schema.org/Article">
+            <div class="section" itemprop="articleBody">
+              
+                <h1 id="tema-24-esquema-nacional-de-seguridad-rd-3112022">Tema 24. Esquema Nacional de Seguridad (RD 311/2022)</h1>
+<hr />
+<h2 id="1-capitulo-i-disposiciones-generales-arts-1-a-4">1. Capítulo I: Disposiciones Generales (Arts. 1 a 4)</h2>
+<p>El <strong>Esquema Nacional de Seguridad (ENS)</strong> está regulado por el <strong>Real Decreto 311/2022, de 3 de mayo</strong> (que derogó al anterior RD 3/2010), en desarrollo del artículo 156.2 de la Ley 40/2015 (LRJSP).</p>
+<h3 id="11-objeto-art-1">1.1. Objeto (Art. 1)</h3>
+<ul>
+<li>Determinar la <strong>política de seguridad</strong> en la utilización de medios electrónicos en el ámbito de la Administración Pública.</li>
+<li>Constituir el marco común de <strong>principios básicos y requisitos mínimos</strong> para una protección adecuada de la información tratada y los servicios prestados, con el fin de asegurar el acceso, la confidencialidad, la integridad, la trazabilidad, la autenticidad, la disponibilidad y la conservación de los datos, informaciones y servicios.</li>
+</ul>
+<h3 id="12-ambito-de-aplicacion-art-2">1.2. Ámbito de aplicación (Art. 2)</h3>
+<ul>
+<li><strong>Sector Público completo</strong> (art. 2 de la Ley 40/2015):</li>
+<li>Administración General del Estado (AGE).</li>
+<li>Administraciones de las Comunidades Autónomas.</li>
+<li>Entidades que integran la Administración Local.</li>
+<li>Sector público institucional.</li>
+<li><strong>Sistemas de entidades del sector privado</strong> cuando presten servicios o provean soluciones a las entidades públicas para el ejercicio de sus competencias y potestades administrativas (cadena de suministro / contratistas).</li>
+<li><strong>Exclusiones:</strong> Sistemas que tratan <strong>información clasificada</strong> regulada por la Ley de Secretos Oficiales (se rigen por su normativa específica).</li>
+</ul>
+<h3 id="13-definiciones-y-relacion-con-proteccion-de-datos-arts-3-y-4">1.3. Definiciones y relación con Protección de Datos (Arts. 3 y 4)</h3>
+<ul>
+<li><strong>Art. 3:</strong> Remite al glosario de términos del <strong>Anexo IV</strong>.</li>
+<li><strong>Art. 4 (Protección de datos personales):</strong> Cuando un sistema trate datos personales, además del ENS se aplicará el <strong>RGPD</strong> y la <strong>LOPDGDD</strong> (LO 3/2018), prevaleciendo las medidas derivadas del análisis de riesgos de protección de datos si resultan más exigentes.</li>
+</ul>
+<hr />
+<h2 id="2-capitulo-ii-principios-basicos-arts-5-a-11">2. Capítulo II: Principios Básicos (Arts. 5 a 11)</h2>
+<p>Son los <strong>7 principios</strong> que deben regir cualquier decisión en materia de seguridad de la información:</p>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Artículo</th>
+<th style="text-align: left;">Principio Básico</th>
+<th style="text-align: left;">Contenido esencial</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><strong>Art. 5</strong></td>
+<td style="text-align: left;"><strong>Seguridad como proceso integral</strong></td>
+<td style="text-align: left;">La seguridad abarca elementos técnicos, humanos, materiales y organizativos, relacionados con el sistema. Se descartan actuaciones puntuales o coyunturales.</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Art. 6</strong></td>
+<td style="text-align: left;"><strong>Gestión de la seguridad basada en los riesgos</strong></td>
+<td style="text-align: left;">El análisis y gestión de riesgos es parte esencial del proceso de seguridad. Permite mantener un entorno controlado minimizando los riesgos hasta niveles aceptables (nunca riesgo cero).</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Art. 7</strong></td>
+<td style="text-align: left;"><strong>Prevención, detección, respuesta y conservación</strong></td>
+<td style="text-align: left;">La seguridad debe contemplar los cuatro ejes: prevenir incidentes, detectarlos a tiempo, responder eficazmente y conservar los datos y servicios en el tiempo.</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Art. 8</strong></td>
+<td style="text-align: left;"><strong>Existencia de líneas de defensa</strong></td>
+<td style="text-align: left;">Estrategia de <strong>defensa en profundidad</strong>: múltiples capas de seguridad (organizativas, físicas y lógicas) para que, si una falla, las siguientes contengan el ataque y den tiempo a reaccionar.</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Art. 9</strong></td>
+<td style="text-align: left;"><strong>Vigilancia continua</strong></td>
+<td style="text-align: left;">Monitorización permanente para detectar actividades o comportamientos anómalos y evaluar de forma continua el estado de la seguridad de los activos.</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Art. 10</strong></td>
+<td style="text-align: left;"><strong>Reevaluación periódica</strong></td>
+<td style="text-align: left;">Las medidas de seguridad se reevaluarán y actualizarán periódicamente para adecuar su eficacia a la evolución de los riesgos y los sistemas.</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Art. 11</strong></td>
+<td style="text-align: left;"><strong>Función diferenciada</strong></td>
+<td style="text-align: left;">Separación de responsabilidades en cuatro roles diferenciados: <strong>Responsable de la Información</strong>, <strong>Responsable del Servicio</strong>, <strong>Responsable de la Seguridad</strong> y <strong>Responsable del Sistema</strong>. <em>(En categoría BÁSICA o entidades pequeñas pueden acumularse, respetando siempre la segregación de funciones).</em></td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2 id="3-anexo-i-categoria-de-los-sistemas">3. Anexo I: Categoría de los Sistemas</h2>
+<p>La categoría de un sistema determina el <strong>nivel de exigencia de las medidas de seguridad</strong> que debe aplicar.</p>
+<h3 id="31-dimensiones-de-la-seguridad-5-dimensiones">3.1. Dimensiones de la seguridad (5 dimensiones)</h3>
+<p>Cada información tratada y cada servicio prestado se valora en función del impacto que tendría un incidente en cinco dimensiones:</p>
+<ul>
+<li><strong>Disponibilidad (D):</strong> Propiedad de que los activos sean accesibles y utilizables por entidades autorizadas cuando lo requieran.</li>
+<li><strong>Autenticidad (A):</strong> Garantía de que una entidad es quien dice ser o que garantiza la fuente de la que proceden los datos.</li>
+<li><strong>Integridad (I):</strong> Garantía de la exactitud y completitud de la información y los métodos de procesamiento.</li>
+<li><strong>Confidencialidad (C):</strong> Garantía de que la información no se pone a disposición ni se revela a individuos, entidades o procesos no autorizados.</li>
+<li><strong>Trazabilidad (T):</strong> Garantía de que las actuaciones de una entidad pueden ser imputadas exclusivamente a dicha entidad (auditoría/registro).</li>
+</ul>
+<h3 id="32-niveles-de-impacto-por-dimension">3.2. Niveles de impacto por dimensión</h3>
+<p>Para cada dimensión se asigna un nivel (<strong>BAJO</strong>, <strong>MEDIO</strong> o <strong>ALTO</strong>) según el perjuicio que causaría un incidente:</p>
+<ul>
+<li><strong>Nivel BAJO:</strong> Perjuicio <strong>limitado</strong> sobre funciones, activos o individuos.</li>
+<li><strong>Nivel MEDIO:</strong> Perjuicio <strong>grave</strong> sobre funciones, activos o individuos.</li>
+<li><strong>Nivel ALTO:</strong> Perjuicio <strong>muy grave</strong> sobre funciones, activos o individuos.</li>
+</ul>
+<h3 id="33-determinacion-de-la-categoria-del-sistema">3.3. Determinación de la Categoría del Sistema</h3>
+<p>La categoría global del sistema viene determinada por el <strong>nivel más alto</strong> alcanzado en cualquiera de sus cinco dimensiones (<strong>regla del máximo</strong>):</p>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Categoría del Sistema</th>
+<th style="text-align: left;">Regla de determinación</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><strong>CATEGORÍA BÁSICA</strong></td>
+<td style="text-align: left;">Alguna dimensión alcanza el nivel <strong>BAJO</strong> y ninguna supera ese nivel.</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>CATEGORÍA MEDIA</strong></td>
+<td style="text-align: left;">Alguna dimensión alcanza el nivel <strong>MEDIO</strong> y ninguna alcanza el nivel ALTO.</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>CATEGORÍA ALTA</strong></td>
+<td style="text-align: left;">Al menos <strong>una</strong> dimensión alcanza el nivel <strong>ALTO</strong>.</td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p><strong>Responsables de la valoración:</strong> El <strong>Responsable de la Información</strong> valora las dimensiones de la información; el <strong>Responsable del Servicio</strong> valora las de los servicios; y el <strong>Responsable de la Seguridad</strong> determina la categoría final del sistema.</p>
+</blockquote>
+<hr />
+<h2 id="4-anexo-ii-medidas-de-seguridad">4. Anexo II: Medidas de Seguridad</h2>
+<p>El Anexo II recoge el catálogo de <strong>73 medidas de seguridad</strong> (actualizadas en el RD 311/2022), divididas en <strong>tres grupos</strong>:</p>
+<h3 id="41-marco-organizativo-org">4.1. Marco Organizativo (<code>org</code>)</h3>
+<p>Conjunto de medidas relacionadas con la organización global de la seguridad:</p>
+<ul>
+<li><code>org.1</code> Política de seguridad.</li>
+<li><code>org.2</code> Normativa de seguridad.</li>
+<li><code>org.3</code> Procedimientos de seguridad.</li>
+<li><code>org.4</code> Proceso de autorización.</li>
+</ul>
+<h3 id="42-marco-operacional-op">4.2. Marco Operacional (<code>op</code>)</h3>
+<p>Medidas destinadas a proteger la operación diaria del sistema como conjunto integral de componentes:</p>
+<ul>
+<li><code>op.pl</code> Planificación (análisis de riesgos, arquitectura de seguridad, adquisición de nuevos componentes).</li>
+<li><code>op.acc</code> Control de acceso (identificación, requisitos de acceso, segregación de funciones, mecanismos de autenticación).</li>
+<li><code>op.exp</code> Explotación (inventario de activos, configuración de seguridad, gestión de cambios, protección frente a código dañino, gestión de incidentes, registro de la actividad).</li>
+<li><code>op.ext</code> Recursos externos (contratación y acuerdos de nivel de servicio, relación con proveedores).</li>
+<li><code>op.nub</code> Servicios en la nube (protección de servicios en la nube).</li>
+<li><code>op.cont</code> Continuidad del servicio (análisis de impacto, plan de continuidad, pruebas periódicas).</li>
+<li><code>op.mon</code> Monitorización del sistema (detección de intrusión, sistema de métricas, vigilancia).</li>
+</ul>
+<h3 id="43-medidas-de-proteccion-mp">4.3. Medidas de Protección (<code>mp</code>)</h3>
+<p>Se centran en proteger activos concretos según su naturaleza:</p>
+<ul>
+<li><code>mp.if</code> Protección de las instalaciones e infraestructuras.</li>
+<li><code>mp.per</code> Gestión del personal.</li>
+<li><code>mp.eq</code> Protección de los equipos (puesto de trabajo despejado, bloqueo, dispositivos móviles).</li>
+<li><code>mp.com</code> Protección de las comunicaciones (perímetro seguro, protección de confidencialidad e integridad, separación de flujos de información en la red).</li>
+<li><code>mp.si</code> Protección de los soportes de información.</li>
+<li><code>mp.sw</code> Protección de las aplicaciones informáticas (desarrollo seguro, aceptación y puesta en servicio).</li>
+<li><code>mp.info</code> Protección de la información (datos personales, calificación de la información, <strong>cifrado</strong>, <strong>firma electrónica</strong>, <strong>sellos de tiempo</strong>, limpieza de documentos, <strong>copias de seguridad</strong>).</li>
+<li><code>mp.s</code> Protección de los servicios (correo electrónico, servicios y aplicaciones web, protección frente a denegación de servicio DoS/DDoS).</li>
+</ul>
+<h3 id="44-reglas-de-aplicacion-y-perfiles-de-cumplimiento">4.4. Reglas de aplicación y Perfiles de Cumplimiento</h3>
+<ul>
+<li><strong>Aplicación proporcional:</strong> Las medidas se aplican según la categoría del sistema (Básica, Media o Alta) y el nivel de las dimensiones afectadas.</li>
+<li><strong>Refuerzos (<code>r</code>):</strong> El RD 311/2022 introduce refuerzos opcionales/obligatorios para elevar la protección de una medida concreta.</li>
+<li><strong>Perfiles de Cumplimiento Específicos (PCE):</strong> Conjunto de medidas adaptadas a un colectivo o tipo de entidad concreta (ej. pequeños ayuntamientos) aprobados por el <strong>CCN</strong> (<em>Centro Criptológico Nacional</em>).</li>
+</ul>
+<hr />
+<h2 id="5-anexo-iii-auditoria-de-la-seguridad">5. Anexo III: Auditoría de la Seguridad</h2>
+<p>La auditoría verifica el grado de cumplimiento del ENS y el funcionamiento real de las medidas implantadas.</p>
+<h3 id="51-periodicidad-y-tipos-de-auditoria">5.1. Periodicidad y tipos de auditoría</h3>
+<ul>
+<li><strong>Auditoría ordinaria:</strong> Al menos <strong>cada 2 años</strong>.</li>
+<li><strong>Auditoría extraordinaria:</strong> Siempre que se realicen <strong>modificaciones sustanciales</strong> en el sistema de información que puedan repercutir en el cumplimiento de las medidas de seguridad.</li>
+</ul>
+<h3 id="52-mecanismos-de-conformidad-segun-la-categoria-del-sistema">5.2. Mecanismos de conformidad según la categoría del sistema</h3>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Categoría del Sistema</th>
+<th style="text-align: left;">Mecanismo de conformidad</th>
+<th style="text-align: left;">Quién lo realiza</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><strong>CATEGORÍA BÁSICA</strong></td>
+<td style="text-align: left;"><strong>Autoevaluación</strong> → <strong>Declaración de Conformidad</strong></td>
+<td style="text-align: left;">Personal propio de la entidad o terceros (no exige certificación externa obligatoria).</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>CATEGORÍA MEDIA</strong></td>
+<td style="text-align: left;"><strong>Auditoría formal</strong> → <strong>Certificación de Conformidad</strong></td>
+<td style="text-align: left;">Entidad de certificación acreditada por <strong>ENAC</strong> (o auditoría interna/externa equivalente según normativa CCN-STIC).</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>CATEGORÍA ALTA</strong></td>
+<td style="text-align: left;"><strong>Auditoría formal</strong> → <strong>Certificación de Conformidad</strong></td>
+<td style="text-align: left;">Entidad de certificación acreditada por <strong>ENAC</strong> (con mayores exigencias técnicas y evidencias).</td>
+</tr>
+</tbody>
+</table>
+<h3 id="53-informe-de-auditoria">5.3. Informe de Auditoría</h3>
+<p>Debe dictaminar sobre el grado de cumplimiento del ENS, identificar hallazgos y <strong>no conformidades</strong>, y proponer medidas correctoras. El informe se presentará al <strong>Responsable del Sistema</strong> y al <strong>Responsable de la Seguridad</strong>, y será analizado por este último para elevar conclusiones al órgano responsable.</p>
+<hr />
+<h2 id="6-anexo-iv-glosario-terminos-clave-de-examen">6. Anexo IV: Glosario (Términos Clave de Examen)</h2>
+<ul>
+<li><strong>Activo:</strong> Componente o funcionalidad de un sistema de información susceptible de ser atacado deliberada o accidentalmente con consecuencias para la organización (información, datos, servicios, aplicaciones, equipos, comunicaciones, personal).</li>
+<li><strong>Amenaza:</strong> Evento que puede desencadenar un incidente en la organización, produciendo daños materiales o pérdidas inmateriales en sus activos.</li>
+<li><strong>Vulnerabilidad:</strong> Debilidad de un activo o control que puede ser explotada por una o más amenazas.</li>
+<li><strong>Riesgo:</strong> Estimación del grado de exposición a que una amenaza se materialice sobre uno o más activos causando daños o perjuicios a la organización.</li>
+<li><strong>Incidente de seguridad:</strong> Suceso inesperado o no deseado con consecuencias en detrimento de la seguridad del sistema de información.</li>
+<li><strong>CCN-CERT:</strong> Capacidad de Respuesta a Incidentes de Seguridad de la Información del Centro Criptológico Nacional (adscrito al CNI). Coordina la respuesta a incidentes en el sector público español.</li>
+<li><strong>Declaración de Aplicabilidad:</strong> Documento que relaciona las medidas del Anexo II aplicables a un sistema concreto, justificando las exclusiones y los refuerzos.</li>
+<li><strong>Política de seguridad:</strong> Conjunto de directrices plasmadas en documento escrito que rigen la forma en que una organización gestiona y protege la información y los servicios que considera críticos.</li>
+<li><strong>Sistema de Información:</strong> Conjunto organizado de recursos para que la información se pueda recoger, almacenar, procesar o tratar, mantener, usar, compartir, distribuir, poner a disposición, presentar o transmitir.</li>
+</ul>
+<hr />
+<h2 id="7-puntos-trampa-de-examen">7. Puntos Trampa de Examen</h2>
+<ul>
+<li><strong>Norma vigente del ENS:</strong> <strong>Real Decreto 311/2022</strong>, de 3 de mayo <em>(no confundir con el derogado RD 3/2010)</em>.</li>
+<li><strong>Categoría del sistema:</strong> Basta con que <strong>UNA sola dimensión</strong> tenga nivel MEDIO o ALTO para que todo el sistema suba a esa categoría (regla del máximo, nunca se hace media aritmética).</li>
+<li><strong>Número de principios básicos (Capítulo II):</strong> <strong>7 principios</strong> (Arts. 5 al 11).</li>
+<li><strong>Número de dimensiones de seguridad (Anexo I):</strong> <strong>5 dimensiones</strong> (D, A, I, C, T).</li>
+<li><strong>Periodicidad de la auditoría ordinaria:</strong> Cada <strong>2 años</strong> (y extraordinaria ante modificaciones sustanciales).</li>
+<li><strong>Categoría BÁSICA vs. MEDIA/ALTA:</strong> La categoría <strong>BÁSICA</strong> solo requiere <strong>autoevaluación</strong> (Declaración de Conformidad); las categorías <strong>MEDIA y ALTA</strong> requieren <strong>Certificación de Conformidad</strong>.</li>
+<li><strong>Información clasificada:</strong> Queda <strong>excluida</strong> del ámbito del ENS (se rige por la Ley de Secretos Oficiales).</li>
+</ul>
+              
+            </div>
+          </div><footer>
+    <div class="rst-footer-buttons" role="navigation" aria-label="Footer Navigation">
+        <a href="../Tema23/" class="btn btn-neutral float-left" title="Tema 23 - Interoperabilidad y Red SARA"><span class="icon icon-circle-arrow-left"></span> Previous</a>
+        <a href="../Tema25/" class="btn btn-neutral float-right" title="Tema 25 - Estatuto Autonomía y Junta de Extremadura">Next <span class="icon icon-circle-arrow-right"></span></a>
+    </div>
+
+  <hr/>
+
+  <div role="contentinfo">
+    <!-- Copyright etc -->
+  </div>
+
+  Built with <a href="https://www.mkdocs.org/">MkDocs</a> using a <a href="https://github.com/readthedocs/sphinx_rtd_theme">theme</a> provided by <a href="https://readthedocs.org">Read the Docs</a>.
+</footer>
+          
+        </div>
+      </div>
+
+    </section>
+
+  </div>
+
+  <div class="rst-versions" role="note" aria-label="Versions">
+  <span class="rst-current-version" data-toggle="rst-current-version">
+    
+    
+      <span><a href="../Tema23/" style="color: #fcfcfc">&laquo; Previous</a></span>
+    
+    
+      <span><a href="../Tema25/" style="color: #fcfcfc">Next &raquo;</a></span>
+    
+  </span>
+</div>
+    <script src="../js/jquery-3.6.0.min.js"></script>
+    <script>var base_url = "..";</script>
+    <script src="../js/theme_extra.js"></script>
+    <script src="../js/theme.js"></script>
+      <script src="../search/main.js"></script>
+    <script>
+        jQuery(function () {
+            SphinxRtdTheme.Navigation.enable(true);
+        });
+    </script>
+
+</body>
+</html>

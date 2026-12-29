@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html class="writer-html5" lang="en" >
+<head>
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+      <link rel="shortcut icon" href="../img/favicon.ico" />
+    <title>Tema 9 - Ingeniería del Software - Temario Operador de Informática C1</title>
+    <link rel="stylesheet" href="../css/theme.css" />
+    <link rel="stylesheet" href="../css/theme_extra.css" />
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/styles/github.min.css" />
+    
+      <script>
+        // Current page data
+        var mkdocs_page_name = "Tema 9 - Ingenier\u00eda del Software";
+        var mkdocs_page_input_path = "Tema9.md";
+        var mkdocs_page_url = null;
+      </script>
+    
+    <!--[if lt IE 9]>
+      <script src="../js/html5shiv.min.js"></script>
+    <![endif]-->
+      <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/highlight.min.js"></script>
+      <script>hljs.highlightAll();</script> 
+</head>
+
+<body class="wy-body-for-nav" role="document">
+
+  <div class="wy-grid-for-nav">
+    <nav data-toggle="wy-nav-shift" class="wy-nav-side stickynav">
+    <div class="wy-side-scroll">
+      <div class="wy-side-nav-search">
+          <a href=".." class="icon icon-home"> Temario Operador de Informática C1
+        </a><div role="search">
+  <form id ="rtd-search-form" class="wy-form" action="../search.html" method="get">
+      <input type="text" name="q" placeholder="Search docs" aria-label="Search docs" title="Type search term here" />
+  </form>
+</div>
+      </div>
+
+      <div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="Navigation menu">
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="..">Inicio</a>
+                </li>
+              </ul>
+              <p class="caption"><span class="caption-text">Bloque Específico - Arquitectura, Sistemas y BBDD</span></p>
+              <ul class="current">
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema1/">Tema 1 - Arquitectura de Ordenadores</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema2/">Tema 2 - Periféricos y Almacenamiento</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema3/">Tema 3 - Representación de la Información</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema4/">Tema 4 - Sistemas Operativos Generales</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema5/">Tema 5 - Administración de Windows</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema6/">Tema 6 - Administración de Linux</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema7/">Tema 7 - Conceptos de Bases de Datos</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema8/">Tema 8 - Sistemas Gestores de Bases de Datos</a>
+                  </li>
+                  <li class="toctree-l1 current"><a class="reference internal current" href="#">Tema 9 - Ingeniería del Software</a>
+    <ul class="current">
+    <li class="toctree-l2"><a class="reference internal" href="#1-introduccion-e-instalacion-del-sistema-linux">1. INTRODUCCIÓN E INSTALACIÓN DEL SISTEMA LINUX</a>
+        <ul>
+    <li class="toctree-l3"><a class="reference internal" href="#11-distribuciones-distros">1.1. Distribuciones (Distros)</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#12-proceso-de-instalacion">1.2. Proceso de Instalación</a>
+    </li>
+        </ul>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#2-estructura-y-sistema-de-archivos">2. ESTRUCTURA Y SISTEMA DE ARCHIVOS</a>
+        <ul>
+    <li class="toctree-l3"><a class="reference internal" href="#21-el-estandar-de-jerarquia-del-sistema-de-archivos-fhs">2.1. El Estándar de Jerarquía del Sistema de Archivos (FHS)</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#22-tipos-de-sistemas-de-archivos-logicos">2.2. Tipos de Sistemas de Archivos Lógicos</a>
+    </li>
+        </ul>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#3-usuarios-y-grupos">3. USUARIOS Y GRUPOS</a>
+        <ul>
+    <li class="toctree-l3"><a class="reference internal" href="#31-tipos-de-usuarios">3.1. Tipos de Usuarios</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#32-gestion-de-usuarios-y-grupos-archivos-clave">3.2. Gestión de Usuarios y Grupos (Archivos clave)</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#33-comandos-de-administracion-de-cuentas">3.3. Comandos de Administración de Cuentas</a>
+    </li>
+        </ul>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#4-utilizacion-del-shell-en-el-sistema-operativo-linux">4. UTILIZACIÓN DEL SHELL EN EL SISTEMA OPERATIVO LINUX</a>
+        <ul>
+    <li class="toctree-l3"><a class="reference internal" href="#41-caracteristicas-del-shell-bash">4.1. Características del Shell (Bash)</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#42-tuberias-pipes-y-redireccionamiento">4.2. Tuberías (Pipes) y Redireccionamiento</a>
+    </li>
+        </ul>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#5-arranques-y-paradas">5. ARRANQUES Y PARADAS</a>
+        <ul>
+    <li class="toctree-l3"><a class="reference internal" href="#51-el-proceso-de-arranque-boot">5.1. El proceso de Arranque (Boot)</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#52-comandos-de-parada-y-reinicio">5.2. Comandos de Parada y Reinicio</a>
+    </li>
+        </ul>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#6-herramientas-basicas-de-administracion-comandos-esenciales">6. HERRAMIENTAS BÁSICAS DE ADMINISTRACIÓN (COMANDOS ESENCIALES)</a>
+        <ul>
+    <li class="toctree-l3"><a class="reference internal" href="#61-navegacion-y-gestion-de-directorios">6.1. Navegación y Gestión de Directorios</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#62-manipulacion-de-archivos">6.2. Manipulación de Archivos</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#63-visualizacion-de-archivos-de-texto">6.3. Visualización de Archivos de Texto</a>
+    </li>
+        </ul>
+    </li>
+    </ul>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema10/">Tema 10 - Lenguajes de Programación</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema11/">Tema 11 - Accesibilidad y Usabilidad Web</a>
+                  </li>
+              </ul>
+              <p class="caption"><span class="caption-text">Bloque Específico - Ofimática, Redes y Seguridad</span></p>
+              <ul>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema12/">Tema 12 - Herramientas Colaborativas M365</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema13/">Tema 13 - Ofimática y Configuración Outlook</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema14/">Tema 14 - Lenguaje SQL y SGBDR</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema15/">Tema 15 - Normativas Hardware y Compra Verde</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema16/">Tema 16 - Seguridad Endpoint y Malware</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema17/">Tema 17 - Seguridad Perimetral y VPN</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema18/">Tema 18 - Arquitectura Web y Protocolos HTTP</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema19/">Tema 19 - Direccionamiento IPv4 e IPv6</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema20/">Tema 20 - Redes LAN y Estándares IEEE 802</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema21/">Tema 21 - Redes WLAN y Seguridad 802.11</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema22/">Tema 22 - Criptografía y Certificados Digitales</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema23/">Tema 23 - Interoperabilidad y Red SARA</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema24/">Tema 24 - Esquema Nacional de Seguridad (ENS)</a>
+                  </li>
+              </ul>
+              <p class="caption"><span class="caption-text">Bloque Común - Legislación</span></p>
+              <ul>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema25/">Tema 25 - Estatuto Autonomía y Junta de Extremadura</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema26/">Tema 26 - Ley de Función Pública</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema27/">Tema 27 - Ley 39/2015 (Procedimiento Administrativo)</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema28/">Tema 28 - Ley 40/2015 (Régimen del Sector Público)</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema29/">Tema 29 - Protección de Datos (RGPD y LOPDGDD)</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema30/">Tema 30 - Políticas de Igualdad y PRL</a>
+                  </li>
+              </ul>
+      </div>
+    </div>
+    </nav>
+
+    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap">
+      <nav class="wy-nav-top" role="navigation" aria-label="Mobile navigation menu">
+          <i data-toggle="wy-nav-top" class="fa fa-bars"></i>
+          <a href="..">Temario Operador de Informática C1</a>
+        
+      </nav>
+      <div class="wy-nav-content">
+        <div class="rst-content"><div role="navigation" aria-label="breadcrumbs navigation">
+  <ul class="wy-breadcrumbs">
+    <li><a href=".." class="icon icon-home" aria-label="Docs"></a></li>
+          <li class="breadcrumb-item">Bloque Específico - Arquitectura, Sistemas y BBDD</li>
+      <li class="breadcrumb-item active">Tema 9 - Ingeniería del Software</li>
+    <li class="wy-breadcrumbs-aside">
+    </li>
+  </ul>
+  <hr/>
+</div>
+          <div role="main" class="document" itemscope="itemscope" itemtype="http://schema.org/Article">
+            <div class="section" itemprop="articleBody">
+              
+                <h1 id="tema-9-administracion-basica-del-sistema-operativo-linux-instalacion-del-sistema-estructura-y-sistema-de-archivos-usuarios-y-grupos-utilizacion-del-shell-en-el-sistema-operativo-linux-arranques-y-paradas-herramientas-basicas-de-administracion">TEMA 9: ADMINISTRACIÓN BÁSICA DEL SISTEMA OPERATIVO LINUX: INSTALACIÓN DEL SISTEMA. ESTRUCTURA Y SISTEMA DE ARCHIVOS. USUARIOS Y GRUPOS. UTILIZACIÓN DEL SHELL EN EL SISTEMA OPERATIVO LINUX. ARRANQUES Y PARADAS. HERRAMIENTAS BÁSICAS DE ADMINISTRACIÓN</h1>
+<hr />
+<h2 id="1-introduccion-e-instalacion-del-sistema-linux">1. INTRODUCCIÓN E INSTALACIÓN DEL SISTEMA LINUX</h2>
+<p>Linux (o GNU/Linux) es una familia de sistemas operativos de código abierto basados en el kernel desarrollado por Linus Torvalds. En el entorno de la Administración Pública, Linux es ampliamente utilizado en servidores web, bases de datos y seguridad perimetral debido a su estabilidad, seguridad y nulo coste de licencias.</p>
+<h3 id="11-distribuciones-distros">1.1. Distribuciones (Distros)</h3>
+<p>A diferencia de Windows, Linux se distribuye en diferentes "sabores" empaquetados por organizaciones o empresas. Las más comunes en entornos corporativos son:</p>
+<ul>
+<li><strong>Familia Debian:</strong> Ubuntu, Debian, Linux Mint. Utilizan el gestor de paquetes <code>APT</code> y paquetes <code>.deb</code>.</li>
+<li><strong>Familia Red Hat:</strong> RHEL (Red Hat Enterprise Linux), CentOS, Fedora, Rocky Linux. Utilizan el gestor <code>YUM/DNF</code> y paquetes <code>.rpm</code>.</li>
+<li><strong>Familia SUSE:</strong> SLES, openSUSE. Usan <code>Zypper</code>.</li>
+</ul>
+<h3 id="12-proceso-de-instalacion">1.2. Proceso de Instalación</h3>
+<p>La instalación moderna suele ser gráfica y guiada (como el instalador <em>Anaconda</em> en Red Hat o <em>Ubiquity</em> en Ubuntu). Fases críticas para el administrador:</p>
+<ol>
+<li><strong>Selección del entorno:</strong> En servidores, se suele instalar la versión "Server" (sin entorno gráfico de escritorio o GUI) para maximizar el rendimiento y reducir la superficie de ataque. Todo se gestiona por línea de comandos (CLI).</li>
+<li><strong>Particionado de Discos:</strong> Es el paso más crítico.<ul>
+<li>Partición raíz (<code>/</code>): Obligatoria. Contiene el sistema operativo.</li>
+<li>Partición de intercambio (<code>swap</code>): Obligatoria tradicionalmente. Actúa como memoria virtual cuando la RAM física se agota. Su tamaño solía ser el doble de la RAM (en equipos antiguos) o igual a la RAM en servidores modernos.</li>
+<li>Partición <code>/boot</code>: (Opcional pero recomendada). Contiene el kernel y el gestor de arranque (GRUB).</li>
+<li>Partición <code>/home</code>: (Opcional pero muy recomendada). Separa los datos de los usuarios del sistema operativo. Si hay que reinstalar el SO, los datos de usuario no se tocan.</li>
+</ul>
+</li>
+<li><strong>Configuración de Red:</strong> Asignación de IP estática o DHCP, puerta de enlace y DNS.</li>
+<li><strong>Creación de usuarios:</strong> Se define la contraseña del superusuario (<code>root</code>) y se crea un usuario estándar inicial.</li>
+</ol>
+<hr />
+<h2 id="2-estructura-y-sistema-de-archivos">2. ESTRUCTURA Y SISTEMA DE ARCHIVOS</h2>
+<p>En Linux, la filosofía fundamental es: <strong>"Todo es un archivo"</strong> (Everything is a file). Los directorios, los dispositivos de hardware (discos, ratones, puertos serie) y los procesos en memoria se representan y se acceden como si fueran archivos de texto en una estructura jerárquica de árbol invertido.</p>
+<h3 id="21-el-estandar-de-jerarquia-del-sistema-de-archivos-fhs">2.1. El Estándar de Jerarquía del Sistema de Archivos (FHS)</h3>
+<p>Define el propósito de cada directorio principal. Conocer este árbol es vital para cualquier administrador:</p>
+<ul>
+<li><code>/</code> (Directorio Raíz): La base del sistema. Todo cuelga de aquí. No confundir con el usuario <code>root</code>.</li>
+<li><code>/bin</code> (Binarios): Comandos ejecutables básicos para todos los usuarios (ej. <code>ls</code>, <code>cp</code>, <code>cat</code>).</li>
+<li><code>/sbin</code> (Binarios del Sistema): Ejecutables esenciales para la administración del sistema (solo <code>root</code>, ej. <code>fdisk</code>, <code>ifconfig</code>).</li>
+<li><code>/boot</code>: Archivos estáticos del gestor de arranque (GRUB) y el núcleo del sistema operativo (vmlinuz).</li>
+<li><code>/dev</code> (Devices): Archivos especiales que representan a los dispositivos de hardware físicos (ej. <code>/dev/sda</code> es el primer disco duro SATA).</li>
+<li><code>/etc</code>: Archivos de <strong>configuración global</strong> del sistema y de los programas instalados. (Muy importante para el examen).</li>
+<li><code>/home</code>: Directorios personales de los usuarios estándar (ej. <code>/home/juan</code>). Equivale a "C:\Users" en Windows.</li>
+<li><code>/root</code>: El directorio personal exclusivo del superusuario administrador (<code>root</code>).</li>
+<li><code>/var</code> (Variable): Archivos cuyo tamaño crece y cambia dinámicamente. Contiene los registros del sistema (logs en <code>/var/log</code>), bases de datos y colas de impresión.</li>
+<li><code>/tmp</code>: Archivos temporales. Se borra su contenido al reiniciar el sistema.</li>
+<li><code>/usr</code> (User System Resources): Programas, librerías y documentación instalada para el uso general de los usuarios.</li>
+</ul>
+<h3 id="22-tipos-de-sistemas-de-archivos-logicos">2.2. Tipos de Sistemas de Archivos Lógicos</h3>
+<p>El formato en el que se graban los datos en el disco.</p>
+<ul>
+<li><strong>ext4 (Fourth Extended Filesystem):</strong> Es el estándar más utilizado y maduro en la mayoría de distribuciones. Soporta <em>Journaling</em> (registro por transacciones que previene la corrupción de datos ante apagones repentinos).</li>
+<li><strong>XFS:</strong> Sistema de archivos de alto rendimiento, excelente para manejar archivos muy grandes. Es el predeterminado en Red Hat/CentOS.</li>
+<li><strong>Btrfs / ZFS:</strong> Sistemas de archivos de nueva generación con características avanzadas como instantáneas (snapshots) nativas y volúmenes dinámicos.</li>
+</ul>
+<hr />
+<h2 id="3-usuarios-y-grupos">3. USUARIOS Y GRUPOS</h2>
+<p>Linux es un sistema operativo multiusuario nativo. La seguridad se basa en un estricto control de quién puede acceder a qué.</p>
+<h3 id="31-tipos-de-usuarios">3.1. Tipos de Usuarios</h3>
+<ul>
+<li><strong>El superusuario (root):</strong> Tiene identificador de usuario (<code>UID = 0</code>). Posee privilegios absolutos sobre el sistema. Puede borrar cualquier archivo, parar cualquier servicio y cambiar cualquier permiso. No debe usarse para el trabajo diario, sino que los administradores usan el comando <code>sudo</code> para elevar sus privilegios puntualmente.</li>
+<li><strong>Usuarios del sistema:</strong> (UIDs del 1 al 999). Son cuentas creadas automáticamente durante la instalación de programas (ej. el usuario <code>apache</code> o <code>mysql</code>) para ejecutar servicios (demonios) con privilegios mínimos por seguridad. No pueden iniciar sesión interactiva.</li>
+<li><strong>Usuarios regulares:</strong> (UIDs a partir del 1000). Personas físicas. Tienen permisos restringidos, normalmente solo pueden modificar archivos dentro de su propio directorio <code>/home/usuario</code>.</li>
+</ul>
+<h3 id="32-gestion-de-usuarios-y-grupos-archivos-clave">3.2. Gestión de Usuarios y Grupos (Archivos clave)</h3>
+<ul>
+<li><code>/etc/passwd</code>: Almacena la información de las cuentas de usuario (nombre, UID, GID principal, directorio personal y el shell asignado). <em>Nota: A pesar de su nombre, hoy en día ya NO almacena la contraseña por seguridad.</em></li>
+<li><code>/etc/shadow</code>: Almacena las contraseñas cifradas (hashes) de los usuarios y las políticas de caducidad de las claves. Solo es legible por <code>root</code>.</li>
+<li><code>/etc/group</code>: Define los grupos del sistema y qué usuarios pertenecen a ellos.</li>
+</ul>
+<h3 id="33-comandos-de-administracion-de-cuentas">3.3. Comandos de Administración de Cuentas</h3>
+<ul>
+<li><code>useradd</code> o <code>adduser</code>: Crea un nuevo usuario.</li>
+<li><code>usermod</code>: Modifica las propiedades de un usuario existente (ej. añadirlo a un grupo secundario con <code>usermod -aG grupo usuario</code>).</li>
+<li><code>userdel</code>: Elimina un usuario (la opción <code>-r</code> borra también su carpeta <code>/home</code>).</li>
+<li><code>passwd</code>: Cambia la contraseña de un usuario.</li>
+<li><code>groupadd</code> / <code>groupdel</code>: Crea y elimina grupos.</li>
+</ul>
+<hr />
+<h2 id="4-utilizacion-del-shell-en-el-sistema-operativo-linux">4. UTILIZACIÓN DEL SHELL EN EL SISTEMA OPERATIVO LINUX</h2>
+<p>El <strong>Shell</strong> es el intérprete de comandos. Es el programa que lee lo que escribes en la terminal, lo interpreta, lo envía al Kernel para su ejecución y te devuelve el resultado. El shell predeterminado en casi todas las distribuciones es <strong>Bash (Bourne Again SHell)</strong>.</p>
+<h3 id="41-caracteristicas-del-shell-bash">4.1. Características del Shell (Bash)</h3>
+<ul>
+<li><strong>Autocompletado:</strong> Al escribir las primeras letras de un comando o ruta y pulsar el tabulador (<code>Tab</code>), Bash completa el nombre automáticamente.</li>
+<li><strong>Historial:</strong> Almacena los comandos ejecutados previamente. Se puede navegar por ellos con las flechas Arriba/Abajo, o buscar con <code>Ctrl+R</code>. El comando <code>history</code> muestra la lista completa.</li>
+<li><strong>Sensibilidad a mayúsculas (Case Sensitive):</strong> En Linux, "Archivo.txt", "archivo.txt" y "ARCHIVO.TXT" son tres archivos completamente diferentes.</li>
+<li><strong>El Prompt:</strong> Es el indicador de que la terminal está lista para recibir órdenes.</li>
+<li>Si termina en <code>$</code>, estás logueado como un usuario regular. (Ej. <code>usuario@servidor:~$</code>)</li>
+<li>Si termina en <code>#</code>, estás logueado como superusuario (<code>root</code>). (Ej. <code>root@servidor:~#</code>)</li>
+</ul>
+<h3 id="42-tuberias-pipes-y-redireccionamiento">4.2. Tuberías (Pipes) y Redireccionamiento</h3>
+<p>Al igual que en PowerShell (Tema 8), Bash permite conectar comandos, aunque en Linux lo que viaja por la tubería es <strong>texto plano</strong> (flujo de caracteres), no objetos.</p>
+<ul>
+<li><strong><code>|</code> (Tubería):</strong> Pasa la salida estándar (stdout) del comando izquierdo como entrada estándar (stdin) al comando derecho.</li>
+<li><em>Ejemplo:</em> <code>ls -la /etc | less</code> (Lista el contenido de /etc y lo pasa al paginador 'less' para leerlo pantalla a pantalla).</li>
+<li><strong><code>&gt;</code> (Redirección de salida):</strong> Guarda la salida de un comando en un archivo de texto, sobrescribiéndolo.</li>
+<li><strong><code>&gt;&gt;</code> (Redirección de adición):</strong> Añade la salida al final del archivo de texto existente.</li>
+</ul>
+<hr />
+<h2 id="5-arranques-y-paradas">5. ARRANQUES Y PARADAS</h2>
+<p>El control del ciclo de vida del servidor es esencial para evitar la pérdida de datos o la corrupción de los sistemas de archivos.</p>
+<h3 id="51-el-proceso-de-arranque-boot">5.1. El proceso de Arranque (Boot)</h3>
+<ol>
+<li><strong>BIOS/UEFI:</strong> Realiza el chequeo de hardware (POST) y busca un dispositivo arrancable.</li>
+<li><strong>GRUB (GRand Unified Bootloader):</strong> Es el gestor de arranque. Muestra un menú (si hay varios SO instalados) y carga el Kernel de Linux en la memoria RAM.</li>
+<li><strong>Kernel:</strong> El núcleo toma el control, inicializa el hardware y carga los drivers.</li>
+<li><strong>Init / Systemd:</strong> Es el primer proceso que se ejecuta (siempre tiene el <code>PID = 1</code>). Es el "padre de todos los procesos". En los sistemas modernos, el antiguo programa <code>init</code> ha sido sustituido por <strong><code>systemd</code></strong>, que se encarga de arrancar todos los servicios (demonios) del sistema de forma paralela y montar las unidades de disco según el archivo <code>/etc/fstab</code>.</li>
+</ol>
+<h3 id="52-comandos-de-parada-y-reinicio">5.2. Comandos de Parada y Reinicio</h3>
+<p><strong>Nunca</strong> se debe apagar un servidor cortando la corriente, ya que los datos en la memoria caché RAM no se habrán escrito en el disco, provocando corrupción.</p>
+<ul>
+<li><code>shutdown -h now</code> o <code>poweroff</code>: Apaga el sistema de forma segura inmediatamente.</li>
+<li><code>shutdown -h +15</code>: Programa un apagado en 15 minutos (avisa a todos los usuarios conectados por terminal).</li>
+<li><code>shutdown -r now</code> o <code>reboot</code>: Reinicia el sistema inmediatamente.</li>
+<li><code>shutdown -c</code>: Cancela un apagado programado pendiente.</li>
+</ul>
+<hr />
+<h2 id="6-herramientas-basicas-de-administracion-comandos-esenciales">6. HERRAMIENTAS BÁSICAS DE ADMINISTRACIÓN (COMANDOS ESENCIALES)</h2>
+<p>El operador C1 debe dominar un conjunto básico de comandos para moverse por el sistema, manipular archivos y obtener información del entorno.</p>
+<h3 id="61-navegacion-y-gestion-de-directorios">6.1. Navegación y Gestión de Directorios</h3>
+<ul>
+<li><code>pwd</code> (Print Working Directory): Muestra la ruta absoluta del directorio en el que estás actualmente.</li>
+<li><code>cd</code> (Change Directory): Cambia de directorio. (<code>cd /var/log</code> va a esa ruta; <code>cd ..</code> sube un nivel; <code>cd ~</code> va a tu directorio personal).</li>
+<li><code>ls</code> (List): Lista el contenido de un directorio.</li>
+<li><em>Opciones clave:</em> <code>-l</code> (formato largo con permisos y dueño), <code>-a</code> (muestra archivos ocultos, que empiezan por punto <code>.</code>), <code>-h</code> (tamaños legibles para humanos: KB, MB).</li>
+</ul>
+<h3 id="62-manipulacion-de-archivos">6.2. Manipulación de Archivos</h3>
+<ul>
+<li><code>cp</code> (Copy): Copia archivos o directorios. (Usar <code>-r</code> para copiar carpetas enteras de forma recursiva).</li>
+<li><code>mv</code> (Move): Mueve un archivo a otra ubicación, o lo <strong>renombra</strong> si el destino es en la misma carpeta.</li>
+<li><code>rm</code> (Remove): Elimina archivos de forma permanente. (Usar <code>-r</code> para borrar directorios y su contenido). <strong>Peligro:</strong> No hay papelera de reciclaje por defecto en consola.</li>
+<li><code>touch</code>: Crea un archivo vacío nuevo, o actualiza la fecha de modificación de un archivo existente.</li>
+<li><code>mkdir</code> (Make Directory): Crea un directorio nuevo.</li>
+</ul>
+<h3 id="63-visualizacion-de-archivos-de-texto">6.3. Visualización de Archivos de Texto</h3>
+<ul>
+<li><code>cat</code> (Concatenate): Muestra todo el contenido de un archivo de texto de golpe por la pantalla. (Ideal para archivos cortos).</li>
+<li><code>less</code> o <code>more</code>: Paginadores. Permiten leer archivos de texto muy largos desplazándose línea a línea o página a página (usando las flechas o AvPág).</li>
+<li><code>head</code>: Muestra por defecto las 10 <strong>primeras</strong> líneas de un archivo.</li>
+<li><code>tail</code>: Muestra por defecto las 10 <strong>últimas</strong> líneas de un archivo.</li>
+<li><em>Opción vital:</em> <code>tail -f /var/log/syslog</code> (Follow). Mantiene el archivo abierto y muestra en tiempo real las nuevas líneas que se van añadiendo. Es la herramienta principal para leer logs y diagnosticar errores al momento.</li>
+</ul>
+              
+            </div>
+          </div><footer>
+    <div class="rst-footer-buttons" role="navigation" aria-label="Footer Navigation">
+        <a href="../Tema8/" class="btn btn-neutral float-left" title="Tema 8 - Sistemas Gestores de Bases de Datos"><span class="icon icon-circle-arrow-left"></span> Previous</a>
+        <a href="../Tema10/" class="btn btn-neutral float-right" title="Tema 10 - Lenguajes de Programación">Next <span class="icon icon-circle-arrow-right"></span></a>
+    </div>
+
+  <hr/>
+
+  <div role="contentinfo">
+    <!-- Copyright etc -->
+  </div>
+
+  Built with <a href="https://www.mkdocs.org/">MkDocs</a> using a <a href="https://github.com/readthedocs/sphinx_rtd_theme">theme</a> provided by <a href="https://readthedocs.org">Read the Docs</a>.
+</footer>
+          
+        </div>
+      </div>
+
+    </section>
+
+  </div>
+
+  <div class="rst-versions" role="note" aria-label="Versions">
+  <span class="rst-current-version" data-toggle="rst-current-version">
+    
+    
+      <span><a href="../Tema8/" style="color: #fcfcfc">&laquo; Previous</a></span>
+    
+    
+      <span><a href="../Tema10/" style="color: #fcfcfc">Next &raquo;</a></span>
+    
+  </span>
+</div>
+    <script src="../js/jquery-3.6.0.min.js"></script>
+    <script>var base_url = "..";</script>
+    <script src="../js/theme_extra.js"></script>
+    <script src="../js/theme.js"></script>
+      <script src="../search/main.js"></script>
+    <script>
+        jQuery(function () {
+            SphinxRtdTheme.Navigation.enable(true);
+        });
+    </script>
+
+</body>
+</html>

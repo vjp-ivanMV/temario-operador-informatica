@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html class="writer-html5" lang="en" >
+<head>
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+      <link rel="shortcut icon" href="../img/favicon.ico" />
+    <title>Tema 20 - Redes LAN y Estándares IEEE 802 - Temario Operador de Informática C1</title>
+    <link rel="stylesheet" href="../css/theme.css" />
+    <link rel="stylesheet" href="../css/theme_extra.css" />
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/styles/github.min.css" />
+    
+      <script>
+        // Current page data
+        var mkdocs_page_name = "Tema 20 - Redes LAN y Est\u00e1ndares IEEE 802";
+        var mkdocs_page_input_path = "Tema20.md";
+        var mkdocs_page_url = null;
+      </script>
+    
+    <!--[if lt IE 9]>
+      <script src="../js/html5shiv.min.js"></script>
+    <![endif]-->
+      <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/highlight.min.js"></script>
+      <script>hljs.highlightAll();</script> 
+</head>
+
+<body class="wy-body-for-nav" role="document">
+
+  <div class="wy-grid-for-nav">
+    <nav data-toggle="wy-nav-shift" class="wy-nav-side stickynav">
+    <div class="wy-side-scroll">
+      <div class="wy-side-nav-search">
+          <a href=".." class="icon icon-home"> Temario Operador de Informática C1
+        </a><div role="search">
+  <form id ="rtd-search-form" class="wy-form" action="../search.html" method="get">
+      <input type="text" name="q" placeholder="Search docs" aria-label="Search docs" title="Type search term here" />
+  </form>
+</div>
+      </div>
+
+      <div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="Navigation menu">
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="..">Inicio</a>
+                </li>
+              </ul>
+              <p class="caption"><span class="caption-text">Bloque Específico - Arquitectura, Sistemas y BBDD</span></p>
+              <ul>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema1/">Tema 1 - Arquitectura de Ordenadores</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema2/">Tema 2 - Periféricos y Almacenamiento</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema3/">Tema 3 - Representación de la Información</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema4/">Tema 4 - Sistemas Operativos Generales</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema5/">Tema 5 - Administración de Windows</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema6/">Tema 6 - Administración de Linux</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema7/">Tema 7 - Conceptos de Bases de Datos</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema8/">Tema 8 - Sistemas Gestores de Bases de Datos</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema9/">Tema 9 - Ingeniería del Software</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema10/">Tema 10 - Lenguajes de Programación</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema11/">Tema 11 - Accesibilidad y Usabilidad Web</a>
+                  </li>
+              </ul>
+              <p class="caption"><span class="caption-text">Bloque Específico - Ofimática, Redes y Seguridad</span></p>
+              <ul class="current">
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema12/">Tema 12 - Herramientas Colaborativas M365</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema13/">Tema 13 - Ofimática y Configuración Outlook</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema14/">Tema 14 - Lenguaje SQL y SGBDR</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema15/">Tema 15 - Normativas Hardware y Compra Verde</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema16/">Tema 16 - Seguridad Endpoint y Malware</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema17/">Tema 17 - Seguridad Perimetral y VPN</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema18/">Tema 18 - Arquitectura Web y Protocolos HTTP</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema19/">Tema 19 - Direccionamiento IPv4 e IPv6</a>
+                  </li>
+                  <li class="toctree-l1 current"><a class="reference internal current" href="#">Tema 20 - Redes LAN y Estándares IEEE 802</a>
+    <ul class="current">
+    <li class="toctree-l2"><a class="reference internal" href="#1-conceptos-generales-de-redes-de-area-local-lan">1. CONCEPTOS GENERALES DE REDES DE ÁREA LOCAL (LAN)</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#2-topologias-de-red">2. TOPOLOGÍAS DE RED</a>
+        <ul>
+    <li class="toctree-l3"><a class="reference internal" href="#21-topologia-en-bus">2.1. Topología en Bus</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#22-topologia-en-anillo-ring">2.2. Topología en Anillo (Ring)</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#23-topologia-en-estrella-star">2.3. Topología en Estrella (Star)</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#24-topologia-en-malla-mesh">2.4. Topología en Malla (Mesh)</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#25-topologia-en-arbol-jerarquica">2.5. Topología en Árbol (Jerárquica)</a>
+    </li>
+        </ul>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#3-control-de-acceso-al-medio-mac">3. CONTROL DE ACCESO AL MEDIO (MAC)</a>
+        <ul>
+    <li class="toctree-l3"><a class="reference internal" href="#31-acceso-por-contencion-no-determinista">3.1. Acceso por Contención (No determinista)</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#32-acceso-controlado-determinista">3.2. Acceso Controlado (Determinista)</a>
+    </li>
+        </ul>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#4-estrategias-de-segmentacion-dominios-de-colision-y-broadcast">4. ESTRATEGIAS DE SEGMENTACIÓN (DOMINIOS DE COLISIÓN Y BROADCAST)</a>
+        <ul>
+    <li class="toctree-l3"><a class="reference internal" href="#41-dominios-de-colision">4.1. Dominios de Colisión</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#42-dominios-de-broadcast-difusion">4.2. Dominios de Broadcast (Difusión)</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#43-vlans-redes-de-area-local-virtuales-la-segmentacion-logica">4.3. VLANs (Redes de Área Local Virtuales) - La Segmentación Lógica</a>
+    </li>
+        </ul>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#5-normalizaciones-internacionales-ieee-802">5. NORMALIZACIONES INTERNACIONALES: IEEE 802</a>
+        <ul>
+    <li class="toctree-l3"><a class="reference internal" href="#51-division-de-la-capa-de-enlace-de-datos">5.1. División de la Capa de Enlace de Datos</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#52-estandares-ieee-clave-a-memorizar-para-el-examen">5.2. Estándares IEEE clave a memorizar para el examen</a>
+    </li>
+        </ul>
+    </li>
+    </ul>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema21/">Tema 21 - Redes WLAN y Seguridad 802.11</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema22/">Tema 22 - Criptografía y Certificados Digitales</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema23/">Tema 23 - Interoperabilidad y Red SARA</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema24/">Tema 24 - Esquema Nacional de Seguridad (ENS)</a>
+                  </li>
+              </ul>
+              <p class="caption"><span class="caption-text">Bloque Común - Legislación</span></p>
+              <ul>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema25/">Tema 25 - Estatuto Autonomía y Junta de Extremadura</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema26/">Tema 26 - Ley de Función Pública</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema27/">Tema 27 - Ley 39/2015 (Procedimiento Administrativo)</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema28/">Tema 28 - Ley 40/2015 (Régimen del Sector Público)</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema29/">Tema 29 - Protección de Datos (RGPD y LOPDGDD)</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema30/">Tema 30 - Políticas de Igualdad y PRL</a>
+                  </li>
+              </ul>
+      </div>
+    </div>
+    </nav>
+
+    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap">
+      <nav class="wy-nav-top" role="navigation" aria-label="Mobile navigation menu">
+          <i data-toggle="wy-nav-top" class="fa fa-bars"></i>
+          <a href="..">Temario Operador de Informática C1</a>
+        
+      </nav>
+      <div class="wy-nav-content">
+        <div class="rst-content"><div role="navigation" aria-label="breadcrumbs navigation">
+  <ul class="wy-breadcrumbs">
+    <li><a href=".." class="icon icon-home" aria-label="Docs"></a></li>
+          <li class="breadcrumb-item">Bloque Específico - Ofimática, Redes y Seguridad</li>
+      <li class="breadcrumb-item active">Tema 20 - Redes LAN y Estándares IEEE 802</li>
+    <li class="wy-breadcrumbs-aside">
+    </li>
+  </ul>
+  <hr/>
+</div>
+          <div role="main" class="document" itemscope="itemscope" itemtype="http://schema.org/Article">
+            <div class="section" itemprop="articleBody">
+              
+                <h1 id="tema-20-redes-de-area-local-conceptos-topologias-control-de-acceso-estrategias-de-segmentacion-normalizaciones-internacionales-ieee-802">TEMA 20: REDES DE ÁREA LOCAL: CONCEPTOS. TOPOLOGÍAS. CONTROL DE ACCESO. ESTRATEGIAS DE SEGMENTACIÓN. NORMALIZACIONES INTERNACIONALES: IEEE 802</h1>
+<hr />
+<h2 id="1-conceptos-generales-de-redes-de-area-local-lan">1. CONCEPTOS GENERALES DE REDES DE ÁREA LOCAL (LAN)</h2>
+<p>Una <strong>Red de Área Local (LAN - Local Area Network)</strong> es un grupo de ordenadores y dispositivos periféricos interconectados dentro de un área geográfica físicamente limitada, como una oficina, un edificio o un campus corporativo.</p>
+<p><strong>Características principales de una LAN:</strong></p>
+<ul>
+<li><strong>Propiedad privada:</strong> La infraestructura subyacente (cables, switches) pertenece y es administrada por la propia organización (ej. la Junta de Extremadura), a diferencia de las WAN (Internet), donde se alquila la infraestructura a un ISP (proveedor de servicios).</li>
+<li><strong>Altas velocidades de transmisión:</strong> Debido a las cortas distancias, las LAN operan a velocidades muy superiores a las WAN (1 Gbps, 10 Gbps, e incluso 40/100 Gbps en el núcleo del CPD).</li>
+<li><strong>Baja tasa de errores y latencia:</strong> Las conexiones de cobre (par trenzado) o fibra óptica en distancias cortas son extremadamente estables frente a interferencias electromagnéticas.</li>
+</ul>
+<hr />
+<h2 id="2-topologias-de-red">2. TOPOLOGÍAS DE RED</h2>
+<p>La topología describe la disposición o el "mapa" de la red. Es fundamental distinguir entre:</p>
+<ul>
+<li><strong>Topología Física:</strong> Cómo están interconectados realmente los cables y los dispositivos.</li>
+<li><strong>Topología Lógica:</strong> Cómo viajan realmente las señales eléctricas o los datos a través de los cables, independientemente del diseño físico.</li>
+</ul>
+<h3 id="21-topologia-en-bus">2.1. Topología en Bus</h3>
+<p>Todos los nodos (ordenadores) se conectan a un único cable central continuo (el <em>backbone</em> o segmento principal). El cable tiene terminadores en ambos extremos para evitar que la señal eléctrica rebote.</p>
+<ul>
+<li><em>Problema:</em> Si el cable central se rompe, toda la red cae. Además, al compartir el mismo medio físico, solo un equipo puede transmitir a la vez, causando altas tasas de colisiones. Prácticamente en desuso físico (se usaba con cables coaxiales 10Base2).</li>
+</ul>
+<h3 id="22-topologia-en-anillo-ring">2.2. Topología en Anillo (Ring)</h3>
+<p>Cada dispositivo se conecta exactamente a otros dos, formando un círculo cerrado. Los datos viajan en una sola dirección (unidireccional).</p>
+<ul>
+<li><em>Ventaja:</em> No hay colisiones.</li>
+<li><em>Problema:</em> Si un nodo falla o se apaga, el anillo se rompe y la red cae (salvo que se use doble anillo, como en la tecnología antigua FDDI).</li>
+</ul>
+<h3 id="23-topologia-en-estrella-star">2.3. Topología en Estrella (Star)</h3>
+<p>Es el <strong>estándar absoluto actual</strong> para redes LAN cableadas. Todos los nodos se conectan mediante cables individuales de par trenzado (UTP) a un dispositivo centralizador, que hoy en día es un <strong>Switch (Conmutador)</strong>.</p>
+<ul>
+<li><em>Ventajas:</em> Tolerancia a fallos: si un cable se rompe, solo ese ordenador pierde la conexión; el resto de la red sigue funcionando perfectamente. Permite diagnosticar errores fácilmente.</li>
+<li><em>Inconvenientes:</em> El switch central es un Punto Único de Fallo (SPOF - Single Point of Failure). Si se quema, toda la red se cae (se soluciona introduciendo redundancia).</li>
+</ul>
+<h3 id="24-topologia-en-malla-mesh">2.4. Topología en Malla (Mesh)</h3>
+<p>Cada nodo está conectado directamente a <strong>todos y cada uno</strong> de los demás nodos.</p>
+<ul>
+<li><em>Ventaja:</em> Máxima redundancia y tolerancia a fallos. Si un cable se corta, el tráfico se enruta automáticamente por otro camino.</li>
+<li><em>Inconvenientes:</em> Físicamente inviable e inmensamente caro para redes LAN de puestos de usuario debido a la enorme cantidad de cable necesario (Fórmula de cables: $N*(N-1)/2$). Se reserva exclusivamente para interconectar los routers clave (Core) de la infraestructura.</li>
+</ul>
+<h3 id="25-topologia-en-arbol-jerarquica">2.5. Topología en Árbol (Jerárquica)</h3>
+<p>Es una extensión de la topología en estrella (estrellas conectadas entre sí a través de un switch principal). Es el diseño recomendado por fabricantes como Cisco (Capa de Acceso, Distribución y Núcleo).</p>
+<hr />
+<h2 id="3-control-de-acceso-al-medio-mac">3. CONTROL DE ACCESO AL MEDIO (MAC)</h2>
+<p>Cuando múltiples ordenadores comparten el mismo cable (o el mismo espectro de radiofrecuencia en Wi-Fi), necesitan reglas para decidir "quién puede hablar ahora" sin pisarse. A esto se le llama <strong>Control de Acceso al Medio</strong> (Subcapa MAC de la Capa 2 del modelo OSI).</p>
+<p>Existen dos estrategias principales:</p>
+<h3 id="31-acceso-por-contencion-no-determinista">3.1. Acceso por Contención (No determinista)</h3>
+<p>Los nodos compiten por usar el medio. Si dos hablan a la vez, se produce una <strong>colisión</strong>. El sistema no garantiza cuándo podrá transmitir un equipo.</p>
+<ul>
+<li><strong>CSMA/CD (Carrier Sense Multiple Access with Collision Detection):</strong> El algoritmo clásico de Ethernet.<ol>
+<li><em>Escuchar (Carrier Sense):</em> El PC escucha el cable. Si hay tráfico, espera.</li>
+<li><em>Transmitir:</em> Si hay silencio, transmite.</li>
+<li><em>Detección de Colisión (CD):</em> Si otro PC transmitió exactamente a la vez, el voltaje del cable sube, detectando la colisión. Ambos equipos dejan de transmitir, generan un número aleatorio de milisegundos de espera (<em>Backoff algorithm</em>), y vuelven a intentarlo.</li>
+</ol>
+</li>
+<li><strong>CSMA/CA (Collision Avoidance):</strong> Utilizado en redes inalámbricas (Wi-Fi). Como las radios no pueden escuchar y emitir al mismo tiempo para detectar colisiones, intentan <em>evitarlas</em> avisando antes de transmitir.</li>
+</ul>
+<h3 id="32-acceso-controlado-determinista">3.2. Acceso Controlado (Determinista)</h3>
+<p>Los nodos no compiten. Existe un orden estricto, garantizando que todos tendrán su turno en un tiempo determinado.</p>
+<ul>
+<li><strong>Paso de Testigo (Token Passing):</strong> Se usaba en las redes Token Ring de IBM. Un paquete especial llamado "Token" (Testigo) da vueltas por el anillo. Un PC solo puede transmitir datos si tiene el Token "en la mano". Cero colisiones, pero ineficiente si hay poca carga de red (los equipos deben esperar a que les llegue el token aunque nadie más esté hablando).</li>
+</ul>
+<hr />
+<h2 id="4-estrategias-de-segmentacion-dominios-de-colision-y-broadcast">4. ESTRATEGIAS DE SEGMENTACIÓN (DOMINIOS DE COLISIÓN Y BROADCAST)</h2>
+<p>Conforme las LAN crecen, el rendimiento cae en picado debido a dos problemas físicos que el Operador debe saber diferenciar:</p>
+<h3 id="41-dominios-de-colision">4.1. Dominios de Colisión</h3>
+<p>Es el segmento físico de una red en el que, si dos dispositivos transmiten datos al mismo tiempo, los paquetes chocarán (colisionarán) y se destruirán.</p>
+<ul>
+<li><strong>Hubs (Concentradores):</strong> Dispositivos de Capa 1 (Física). Simplemente repiten la señal eléctrica por todos los puertos. <strong>Toda la red unida por Hubs es un único y enorme Dominio de Colisión</strong>. (Están obsoletos).</li>
+<li><strong>Switches (Conmutadores):</strong> Dispositivos de Capa 2 (Enlace). Aprenden las direcciones MAC de los equipos y crean un "circuito dedicado" entre el emisor y el receptor. <strong>Cada puerto de un Switch crea su propio Dominio de Colisión aislado</strong>. En una red de switches puros operando en Full-Duplex, las colisiones desaparecen (Segmentación Física).</li>
+</ul>
+<h3 id="42-dominios-de-broadcast-difusion">4.2. Dominios de Broadcast (Difusión)</h3>
+<p>Un broadcast es un mensaje dirigido a "todos" (ej. cuando el equipo hace una petición ARP preguntando "Quién tiene esta IP"). Los switches por defecto reenvían los paquetes de broadcast por todos sus puertos. Si hay 1.000 ordenadores en la red, un broadcast interrumpe a los 1.000, generando "Tormentas de Broadcast" que ahogan la red.</p>
+<ul>
+<li><strong>Routers:</strong> Son los únicos dispositivos físicos que, por defecto, <strong>no dejan pasar (bloquean) los mensajes de Broadcast</strong>. Un router segmenta la red en múltiples Dominios de Broadcast (uno por cada puerto).</li>
+</ul>
+<h3 id="43-vlans-redes-de-area-local-virtuales-la-segmentacion-logica">4.3. VLANs (Redes de Área Local Virtuales) - La Segmentación Lógica</h3>
+<p>Dividir físicamente una organización comprando docenas de switches y routers independientes para cada departamento (Recursos Humanos, Informática, Contabilidad) es insostenible. La solución es la segmentación lógica mediante <strong>VLANs (Estándar 802.1Q)</strong>.</p>
+<ul>
+<li><strong>Concepto:</strong> Una VLAN permite crear redes lógicas independientes dentro de un mismo Switch físico.</li>
+<li><strong>Funcionamiento:</strong> Se le dice al Switch que los puertos 1 a 10 pertenecen a la VLAN 10 (RRHH) y los puertos 11 a 20 a la VLAN 20 (Informática).</li>
+<li><strong>Ventajas Críticas:</strong></li>
+<li><em>Reducción del Dominio de Broadcast:</em> Un paquete broadcast enviado por un PC de RRHH solo llegará a los otros 9 PCs de su VLAN. El Switch no dejará que el paquete salte a los puertos de Informática.</li>
+<li><em>Seguridad y Aislamiento:</em> Por diseño, dos VLANs diferentes no pueden comunicarse entre sí a nivel 2. (Es como si estuvieran en switches separados sin ningún cable que los una). Para que RRHH y la VLAN de Informática puedan hablarse, el tráfico debe subir a la Capa 3 a través de un <strong>Router</strong>, quien podrá aplicar reglas de Firewall (Listas de Control de Acceso - ACL) antes de permitir el paso.</li>
+</ul>
+<hr />
+<h2 id="5-normalizaciones-internacionales-ieee-802">5. NORMALIZACIONES INTERNACIONALES: IEEE 802</h2>
+<p>El Instituto de Ingenieros Eléctricos y Electrónicos (IEEE) creó el comité 802 en 1980 para estandarizar las tecnologías de las Redes de Área Local y Metropolitana (LAN y MAN).
+El estándar IEEE 802 abarca las <strong>Capas 1 (Física) y 2 (Enlace de Datos)</strong> del modelo OSI.</p>
+<h3 id="51-division-de-la-capa-de-enlace-de-datos">5.1. División de la Capa de Enlace de Datos</h3>
+<p>El IEEE 802 dividió la Capa 2 de OSI en dos subcapas para independizar el software de red del hardware físico:</p>
+<ol>
+<li><strong>Subcapa MAC (Media Access Control - 802.3, 802.11):</strong> La mitad inferior. Controla cómo se accede al cable físico y cómo se ensamblan las tramas con las direcciones físicas (MAC Address, formadas por 48 bits / 6 bytes hexadecimales). Depende de la tecnología (es distinta para Wi-Fi que para cable).</li>
+<li><strong>Subcapa LLC (Logical Link Control - 802.2):</strong> La mitad superior. Es idéntica para todas las tecnologías LAN. Actúa como intermediaria (buffer) entre la tarjeta de red (MAC) y la Capa 3 (Protocolo IP), añadiendo información sobre qué protocolo de red se está transportando para que el sistema operativo sepa a quién entregar los datos.</li>
+</ol>
+<h3 id="52-estandares-ieee-clave-a-memorizar-para-el-examen">5.2. Estándares IEEE clave a memorizar para el examen</h3>
+<ul>
+<li><strong>IEEE 802.1:</strong> Gestión de red de alto nivel y protocolos de interconexión.</li>
+<li><em>802.1D / 802.1w:</em> Spanning Tree Protocol (STP). Evita bucles infinitos cuando se conectan switches de forma redundante.</li>
+<li><em>802.1Q:</em> <strong>VLANs</strong> (Virtual LAN Tagging). Es el protocolo que "etiqueta" las tramas para saber a qué VLAN pertenecen al cruzar un cable troncal (Trunk).</li>
+<li><em>802.1X:</em> Control de acceso a la red basado en puertos (visto en el Tema 17, NAC).</li>
+<li><strong>IEEE 802.3:</strong> El estándar de las redes <strong>Ethernet</strong> (LAN por cable).</li>
+<li><em>802.3u:</em> Fast Ethernet (100 Mbps).</li>
+<li><em>802.3z / 802.3ab:</em> Gigabit Ethernet (1000 Mbps).</li>
+<li><em>802.3ae:</em> 10 Gigabit Ethernet (por fibra óptica).</li>
+<li><em>802.3af / 802.3at:</em> <strong>PoE (Power over Ethernet)</strong>. Permite enviar corriente eléctrica a través del cable de red UTP para alimentar teléfonos IP o puntos de acceso Wi-Fi.</li>
+<li><strong>IEEE 802.11:</strong> Redes inalámbricas <strong>Wi-Fi</strong> (WLAN). (Se desarrollará en detalle en el Tema 21).</li>
+<li><strong>IEEE 802.15:</strong> Redes de Área Personal Inalámbrica (<strong>WPAN</strong>). Su implementación más famosa es <strong>Bluetooth</strong>.</li>
+<li><strong>IEEE 802.16:</strong> Redes Inalámbricas de Banda Ancha (<strong>WiMAX</strong>).</li>
+</ul>
+              
+            </div>
+          </div><footer>
+    <div class="rst-footer-buttons" role="navigation" aria-label="Footer Navigation">
+        <a href="../Tema19/" class="btn btn-neutral float-left" title="Tema 19 - Direccionamiento IPv4 e IPv6"><span class="icon icon-circle-arrow-left"></span> Previous</a>
+        <a href="../Tema21/" class="btn btn-neutral float-right" title="Tema 21 - Redes WLAN y Seguridad 802.11">Next <span class="icon icon-circle-arrow-right"></span></a>
+    </div>
+
+  <hr/>
+
+  <div role="contentinfo">
+    <!-- Copyright etc -->
+  </div>
+
+  Built with <a href="https://www.mkdocs.org/">MkDocs</a> using a <a href="https://github.com/readthedocs/sphinx_rtd_theme">theme</a> provided by <a href="https://readthedocs.org">Read the Docs</a>.
+</footer>
+          
+        </div>
+      </div>
+
+    </section>
+
+  </div>
+
+  <div class="rst-versions" role="note" aria-label="Versions">
+  <span class="rst-current-version" data-toggle="rst-current-version">
+    
+    
+      <span><a href="../Tema19/" style="color: #fcfcfc">&laquo; Previous</a></span>
+    
+    
+      <span><a href="../Tema21/" style="color: #fcfcfc">Next &raquo;</a></span>
+    
+  </span>
+</div>
+    <script src="../js/jquery-3.6.0.min.js"></script>
+    <script>var base_url = "..";</script>
+    <script src="../js/theme_extra.js"></script>
+    <script src="../js/theme.js"></script>
+      <script src="../search/main.js"></script>
+    <script>
+        jQuery(function () {
+            SphinxRtdTheme.Navigation.enable(true);
+        });
+    </script>
+
+</body>
+</html>

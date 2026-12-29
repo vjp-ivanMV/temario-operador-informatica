@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html class="writer-html5" lang="en" >
+<head>
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+      <link rel="shortcut icon" href="../img/favicon.ico" />
+    <title>Tema 22 - Criptografía y Certificados Digitales - Temario Operador de Informática C1</title>
+    <link rel="stylesheet" href="../css/theme.css" />
+    <link rel="stylesheet" href="../css/theme_extra.css" />
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/styles/github.min.css" />
+    
+      <script>
+        // Current page data
+        var mkdocs_page_name = "Tema 22 - Criptograf\u00eda y Certificados Digitales";
+        var mkdocs_page_input_path = "Tema22.md";
+        var mkdocs_page_url = null;
+      </script>
+    
+    <!--[if lt IE 9]>
+      <script src="../js/html5shiv.min.js"></script>
+    <![endif]-->
+      <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/highlight.min.js"></script>
+      <script>hljs.highlightAll();</script> 
+</head>
+
+<body class="wy-body-for-nav" role="document">
+
+  <div class="wy-grid-for-nav">
+    <nav data-toggle="wy-nav-shift" class="wy-nav-side stickynav">
+    <div class="wy-side-scroll">
+      <div class="wy-side-nav-search">
+          <a href=".." class="icon icon-home"> Temario Operador de Informática C1
+        </a><div role="search">
+  <form id ="rtd-search-form" class="wy-form" action="../search.html" method="get">
+      <input type="text" name="q" placeholder="Search docs" aria-label="Search docs" title="Type search term here" />
+  </form>
+</div>
+      </div>
+
+      <div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="Navigation menu">
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="..">Inicio</a>
+                </li>
+              </ul>
+              <p class="caption"><span class="caption-text">Bloque Específico - Arquitectura, Sistemas y BBDD</span></p>
+              <ul>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema1/">Tema 1 - Arquitectura de Ordenadores</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema2/">Tema 2 - Periféricos y Almacenamiento</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema3/">Tema 3 - Representación de la Información</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema4/">Tema 4 - Sistemas Operativos Generales</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema5/">Tema 5 - Administración de Windows</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema6/">Tema 6 - Administración de Linux</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema7/">Tema 7 - Conceptos de Bases de Datos</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema8/">Tema 8 - Sistemas Gestores de Bases de Datos</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema9/">Tema 9 - Ingeniería del Software</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema10/">Tema 10 - Lenguajes de Programación</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema11/">Tema 11 - Accesibilidad y Usabilidad Web</a>
+                  </li>
+              </ul>
+              <p class="caption"><span class="caption-text">Bloque Específico - Ofimática, Redes y Seguridad</span></p>
+              <ul class="current">
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema12/">Tema 12 - Herramientas Colaborativas M365</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema13/">Tema 13 - Ofimática y Configuración Outlook</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema14/">Tema 14 - Lenguaje SQL y SGBDR</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema15/">Tema 15 - Normativas Hardware y Compra Verde</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema16/">Tema 16 - Seguridad Endpoint y Malware</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema17/">Tema 17 - Seguridad Perimetral y VPN</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema18/">Tema 18 - Arquitectura Web y Protocolos HTTP</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema19/">Tema 19 - Direccionamiento IPv4 e IPv6</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema20/">Tema 20 - Redes LAN y Estándares IEEE 802</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema21/">Tema 21 - Redes WLAN y Seguridad 802.11</a>
+                  </li>
+                  <li class="toctree-l1 current"><a class="reference internal current" href="#">Tema 22 - Criptografía y Certificados Digitales</a>
+    <ul class="current">
+    <li class="toctree-l2"><a class="reference internal" href="#1-criptografia-algoritmos">1. CRIPTOGRAFÍA: ALGORITMOS</a>
+        <ul>
+    <li class="toctree-l3"><a class="reference internal" href="#11-criptografia-simetrica-de-clave-secreta">1.1. Criptografía Simétrica (De clave secreta)</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#12-criptografia-asimetrica-de-clave-publica">1.2. Criptografía Asimétrica (De clave pública)</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#13-funciones-resumen-algoritmos-hash">1.3. Funciones Resumen (Algoritmos Hash)</a>
+    </li>
+        </ul>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#2-certificados-digitales-y-autoridades-de-certificacion">2. CERTIFICADOS DIGITALES Y AUTORIDADES DE CERTIFICACIÓN</a>
+        <ul>
+    <li class="toctree-l3"><a class="reference internal" href="#21-el-certificado-digital-estandar-x509-v3">2.1. El Certificado Digital (Estándar X.509 v3)</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#22-componentes-de-la-pki-public-key-infrastructure">2.2. Componentes de la PKI (Public Key Infrastructure)</a>
+    </li>
+        </ul>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#3-sellado-de-tiempo-time-stamping">3. SELLADO DE TIEMPO (TIME STAMPING)</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#4-firma-electronica">4. FIRMA ELECTRÓNICA</a>
+        <ul>
+    <li class="toctree-l3"><a class="reference internal" href="#41-proceso-tecnico-de-la-firma">4.1. Proceso Técnico de la Firma</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#42-tipos-de-firma-reglamento-europeo-eidas-9102014">4.2. Tipos de Firma (Reglamento europeo eIDAS 910/2014)</a>
+    </li>
+        </ul>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#5-instalacion-y-administracion-de-certificados-electronicos">5. INSTALACIÓN Y ADMINISTRACIÓN DE CERTIFICADOS ELECTRÓNICOS</a>
+        <ul>
+    <li class="toctree-l3"><a class="reference internal" href="#51-formatos-de-archivos-de-certificados">5.1. Formatos de Archivos de Certificados</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#52-almacenes-de-certificados">5.2. Almacenes de Certificados</a>
+    </li>
+        </ul>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#6-el-software-de-la-fnmt-fabrica-nacional-de-moneda-y-timbre">6. EL SOFTWARE DE LA FNMT (FÁBRICA NACIONAL DE MONEDA Y TIMBRE)</a>
+        <ul>
+    <li class="toctree-l3"><a class="reference internal" href="#61-proceso-de-obtencion-certificado-software">6.1. Proceso de obtención (Certificado Software)</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#62-autofirma">6.2. AutoFirma</a>
+    </li>
+        </ul>
+    </li>
+    </ul>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema23/">Tema 23 - Interoperabilidad y Red SARA</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema24/">Tema 24 - Esquema Nacional de Seguridad (ENS)</a>
+                  </li>
+              </ul>
+              <p class="caption"><span class="caption-text">Bloque Común - Legislación</span></p>
+              <ul>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema25/">Tema 25 - Estatuto Autonomía y Junta de Extremadura</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema26/">Tema 26 - Ley de Función Pública</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema27/">Tema 27 - Ley 39/2015 (Procedimiento Administrativo)</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema28/">Tema 28 - Ley 40/2015 (Régimen del Sector Público)</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema29/">Tema 29 - Protección de Datos (RGPD y LOPDGDD)</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema30/">Tema 30 - Políticas de Igualdad y PRL</a>
+                  </li>
+              </ul>
+      </div>
+    </div>
+    </nav>
+
+    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap">
+      <nav class="wy-nav-top" role="navigation" aria-label="Mobile navigation menu">
+          <i data-toggle="wy-nav-top" class="fa fa-bars"></i>
+          <a href="..">Temario Operador de Informática C1</a>
+        
+      </nav>
+      <div class="wy-nav-content">
+        <div class="rst-content"><div role="navigation" aria-label="breadcrumbs navigation">
+  <ul class="wy-breadcrumbs">
+    <li><a href=".." class="icon icon-home" aria-label="Docs"></a></li>
+          <li class="breadcrumb-item">Bloque Específico - Ofimática, Redes y Seguridad</li>
+      <li class="breadcrumb-item active">Tema 22 - Criptografía y Certificados Digitales</li>
+    <li class="wy-breadcrumbs-aside">
+    </li>
+  </ul>
+  <hr/>
+</div>
+          <div role="main" class="document" itemscope="itemscope" itemtype="http://schema.org/Article">
+            <div class="section" itemprop="articleBody">
+              
+                <h1 id="tema-22-criptografia-algoritmos-certificados-digitales-autoridades-de-certificacion-sellado-de-tiempo-firma-electronica-instalacion-y-administracion-de-certificados-electronicos-el-software-de-la-fnmt">TEMA 22: CRIPTOGRAFÍA: ALGORITMOS. CERTIFICADOS DIGITALES. AUTORIDADES DE CERTIFICACIÓN. SELLADO DE TIEMPO. FIRMA ELECTRÓNICA. INSTALACIÓN Y ADMINISTRACIÓN DE CERTIFICADOS ELECTRÓNICOS. EL SOFTWARE DE LA FNMT</h1>
+<hr />
+<h2 id="1-criptografia-algoritmos">1. CRIPTOGRAFÍA: ALGORITMOS</h2>
+<p>La criptografía es la ciencia que aplica métodos matemáticos para proteger la información (cifrado) y verificar su autenticidad. En la Administración Pública, es la base técnica que permite garantizar la Confidencialidad, Integridad, Autenticidad y el No Repudio de los datos.</p>
+<p>Existen tres familias principales de algoritmos criptográficos:</p>
+<h3 id="11-criptografia-simetrica-de-clave-secreta">1.1. Criptografía Simétrica (De clave secreta)</h3>
+<p>Utiliza <strong>una única clave</strong> tanto para cifrar (ocultar) como para descifrar el mensaje. El emisor y el receptor deben conocer y compartir esta clave secreta previamente.</p>
+<ul>
+<li><strong>Ventajas:</strong> Es un proceso matemático muy rápido y consume pocos recursos computacionales. Ideal para cifrar grandes volúmenes de datos (ej. un disco duro entero con BitLocker).</li>
+<li><strong>Inconvenientes:</strong> El "problema de la distribución de claves". Si interceptan la clave mientras se envía al destinatario, el sistema se compromete totalmente.</li>
+<li><strong>Algoritmos principales:</strong></li>
+<li><em>DES / 3DES:</em> Obsoletos y vulnerables.</li>
+<li><em>AES (Advanced Encryption Standard):</em> El estándar actual. Es extremadamente robusto. Utiliza bloques de 128 bits y tamaños de clave de 128, 192 o 256 bits.</li>
+</ul>
+<h3 id="12-criptografia-asimetrica-de-clave-publica">1.2. Criptografía Asimétrica (De clave pública)</h3>
+<p>Utiliza un par de claves matemáticamente vinculadas para cada usuario: una <strong>Clave Pública</strong> (que se comparte con todo el mundo) y una <strong>Clave Privada</strong> (que el usuario guarda celosamente y no comparte nunca).</p>
+<p><strong>Regla de oro matemática:</strong> Lo que se cifra con una de las claves, <em>solo</em> se puede descifrar con la otra.</p>
+<ul>
+<li><strong>Uso 1 (Confidencialidad):</strong> Si quiero enviar un mensaje secreto a Ana, lo cifro con la <em>Clave Pública de Ana</em>. Así, me aseguro de que solo Ana podrá descifrarlo usando su <em>Clave Privada</em>.</li>
+<li><strong>Uso 2 (Autenticidad/Firma):</strong> Si quiero demostrar que un mensaje lo he escrito yo, lo cifro con <em>Mi Clave Privada</em>. Cualquiera podrá descifrarlo usando <em>Mi Clave Pública</em> y sabrá, sin lugar a dudas, que solo yo pude haberlo cifrado.</li>
+<li><strong>Ventajas:</strong> Soluciona el problema de la distribución de claves. Permite la firma electrónica.</li>
+<li><strong>Inconvenientes:</strong> Es matemáticamente muy compleja y lenta, miles de veces más lenta que la simétrica.</li>
+<li><strong>Algoritmos principales:</strong> <em>RSA</em> (el más histórico y usado, basado en la factorización de números primos grandes) y <em>ECC</em> (Criptografía de Curva Elíptica, más moderno y eficiente con claves más cortas).</li>
+</ul>
+<h3 id="13-funciones-resumen-algoritmos-hash">1.3. Funciones Resumen (Algoritmos Hash)</h3>
+<p>No cifran la información (ya que el proceso es irreversible), sino que aplican un algoritmo matemático a un archivo de cualquier tamaño para generar una cadena de caracteres de <strong>longitud fija</strong> llamada <em>Hash</em> (o huella digital).</p>
+<ul>
+<li><strong>Propiedades:</strong> Es unidireccional (no se puede obtener el archivo original a partir del hash) y está libre de colisiones (es estadísticamente imposible que dos archivos diferentes generen el mismo hash). Si se cambia una sola coma del documento original, el hash resultante será completamente distinto. Garantiza la <strong>Integridad</strong>.</li>
+<li><strong>Algoritmos:</strong> <em>MD5</em> y <em>SHA-1</em> (Obsoletos y vulnerables a colisiones). <em>SHA-256</em>, <em>SHA-384</em>, <em>SHA-512</em> (Estándares actuales robustos).</li>
+</ul>
+<hr />
+<h2 id="2-certificados-digitales-y-autoridades-de-certificacion">2. CERTIFICADOS DIGITALES Y AUTORIDADES DE CERTIFICACIÓN</h2>
+<p>El problema de la criptografía asimétrica es el "ataque de intermediario". ¿Cómo sé que la clave pública que me descargo pertenece realmente a la "Junta de Extremadura" y no a un ciberdelincuente que dice serlo? Se soluciona con la Infraestructura de Clave Pública (PKI).</p>
+<h3 id="21-el-certificado-digital-estandar-x509-v3">2.1. El Certificado Digital (Estándar X.509 v3)</h3>
+<p>Es un documento electrónico (un archivo) que <strong>vincula de forma criptográfica y legal una identidad (persona o empresa) con una Clave Pública</strong>. Contiene los datos del titular, su clave pública, la fecha de caducidad y, lo más importante, está <strong>firmado digitalmente por una Autoridad de Certificación</strong>.</p>
+<h3 id="22-componentes-de-la-pki-public-key-infrastructure">2.2. Componentes de la PKI (Public Key Infrastructure)</h3>
+<ul>
+<li><strong>CA (Autoridad de Certificación):</strong> Es una entidad de confianza (Tercero de Confianza) reconocida por el Estado y los navegadores web. Su función es dar fe de que la clave pública pertenece a quien dice ser. Emite y revoca certificados. Ejemplo: FNMT (Fábrica Nacional de Moneda y Timbre).</li>
+<li><strong>RA (Autoridad de Registro):</strong> Es la entidad encargada de la identificación presencial del usuario. Cuando un ciudadano va al ayuntamiento a pedir su certificado, el funcionario actúa como RA comprobando su DNI y enviando la orden a la CA para que genere el certificado.</li>
+<li><strong>VA (Autoridad de Validación):</strong> Sistema que permite comprobar en tiempo real si un certificado es válido o ha sido revocado (anulado por robo o cese). Utiliza dos mecanismos:</li>
+<li><em>CRL (Certificate Revocation List):</em> Una lista negra de certificados revocados que se descarga.</li>
+<li><em>OCSP (Online Certificate Status Protocol):</em> Un protocolo de consulta online en tiempo real (más rápido y eficiente).</li>
+</ul>
+<hr />
+<h2 id="3-sellado-de-tiempo-time-stamping">3. SELLADO DE TIEMPO (TIME STAMPING)</h2>
+<p>En la Administración Electrónica, a menudo es vital demostrar que un documento existía en un momento temporal concreto (ej. entrega de una oferta en una licitación pública antes del plazo de cierre). La fecha del reloj del ordenador del usuario no tiene validez legal porque es fácilmente manipulable.</p>
+<ul>
+<li><strong>TSA (Time Stamping Authority):</strong> Es una Autoridad de Sellado de Tiempo (un tercero de confianza).</li>
+<li><strong>Funcionamiento:</strong> 1. El usuario aplica una función Hash a su documento y envía ese Hash a la TSA.<ol>
+<li>La TSA (cuyo reloj está sincronizado con un patrón oficial, como el del Real Instituto y Observatorio de la Armada) une el Hash del usuario con la fecha y hora exactas.</li>
+<li>La TSA firma digitalmente ese paquete (Hash + Hora) con su propia clave privada y se lo devuelve al usuario. Este paquete es el <strong>Sello de Tiempo</strong>.</li>
+</ol>
+</li>
+<li>Garantiza la <strong>Integridad Temporal</strong> y el <strong>No Repudio</strong>.</li>
+</ul>
+<hr />
+<h2 id="4-firma-electronica">4. FIRMA ELECTRÓNICA</h2>
+<p>La firma electrónica es el equivalente digital de la firma manuscrita, pero con mayores garantías de seguridad técnica.</p>
+<h3 id="41-proceso-tecnico-de-la-firma">4.1. Proceso Técnico de la Firma</h3>
+<p>Nunca se cifra el documento entero (sería ineficiente). El proceso es el siguiente:</p>
+<ol>
+<li>El software de firma (ej. AutoFirma) aplica un algoritmo Hash (ej. SHA-256) al documento original (PDF), obteniendo su huella digital.</li>
+<li>El software <strong>cifra ese Hash usando la Clave Privada del usuario</strong>. Ese hash cifrado es, técnicamente, la firma digital.</li>
+<li>
+<p>Se adjunta la firma y el certificado (con la clave pública) al documento.</p>
+</li>
+<li>
+<p><em>Verificación:</em> El receptor usa la clave pública del remitente para descifrar el hash. Luego, calcula su propio hash del documento. Si ambos hashes coinciden, el documento es auténtico (lo firmó esa persona) e íntegro (no se modificó después de firmarse).</p>
+</li>
+</ol>
+<h3 id="42-tipos-de-firma-reglamento-europeo-eidas-9102014">4.2. Tipos de Firma (Reglamento europeo eIDAS 910/2014)</h3>
+<p>Para el examen, es crucial dominar esta categorización legal:</p>
+<ol>
+<li><strong>Firma Electrónica Simple:</strong> Datos en formato electrónico anejos a otros datos. (Ej. poner el nombre al final de un correo electrónico o firmar con un dedo en la pantalla del repartidor). Bajo nivel de seguridad legal.</li>
+<li><strong>Firma Electrónica Avanzada:</strong> Está vinculada al firmante de manera única, permite su identificación, ha sido creada utilizando datos de creación que el firmante puede utilizar bajo su control exclusivo, y está vinculada a los datos de modo que cualquier modificación posterior sea detectable. (Ej. Firmar un PDF con un certificado software instalado en tu PC).</li>
+<li><strong>Firma Electrónica Cualificada (Reconocida en la antigua ley):</strong> Es una firma avanzada que se crea mediante un <strong>dispositivo cualificado de creación de firmas</strong> (QSCD, como el chip de un DNI electrónico o una tarjeta criptográfica física) y se basa en un <strong>certificado cualificado</strong>. Tiene un valor jurídico <strong>idéntico al de la firma manuscrita</strong> sin necesidad de prueba adicional.</li>
+</ol>
+<hr />
+<h2 id="5-instalacion-y-administracion-de-certificados-electronicos">5. INSTALACIÓN Y ADMINISTRACIÓN DE CERTIFICADOS ELECTRÓNICOS</h2>
+<p>El Operador C1 a menudo debe dar soporte en la instalación de certificados en los equipos de los usuarios.</p>
+<h3 id="51-formatos-de-archivos-de-certificados">5.1. Formatos de Archivos de Certificados</h3>
+<ul>
+<li><strong><code>.p12</code> o <code>.pfx</code> (PKCS#12):</strong> Es el formato que contiene la "joya de la corona". Incluye tanto el certificado (clave pública) como la <strong>Clave Privada</strong>. Para poder importarlo, el sistema siempre exigirá la contraseña con la que se protegió al exportarlo.</li>
+<li><strong><code>.cer</code> o <code>.crt</code> (DER/PEM):</strong> Contiene únicamente la Clave Pública y los datos de identidad. Se usa para compartirlo con otras personas para que puedan enviarnos correos cifrados, o para instalar certificados de Autoridades Raíz.</li>
+</ul>
+<h3 id="52-almacenes-de-certificados">5.2. Almacenes de Certificados</h3>
+<ul>
+<li><strong>Windows (Certmgr.msc):</strong> Es el almacén de certificados gestionado por el sistema operativo. Navegadores como Google Chrome y Microsoft Edge utilizan directamente este almacén. Se divide en categorías: "Personal" (los certificados del propio usuario) y "Entidades de certificación raíz de confianza".</li>
+<li><strong>Mozilla Firefox:</strong> Utiliza su propio almacén de certificados independiente del sistema operativo. Si se instala un <code>.p12</code> en Windows, no aparecerá en Firefox automáticamente, hay que importarlo también desde las opciones de seguridad del propio navegador (aunque en las últimas versiones se puede configurar mediante directivas para que lea el almacén de Windows).</li>
+</ul>
+<hr />
+<h2 id="6-el-software-de-la-fnmt-fabrica-nacional-de-moneda-y-timbre">6. EL SOFTWARE DE LA FNMT (FÁBRICA NACIONAL DE MONEDA Y TIMBRE)</h2>
+<p>La FNMT - Real Casa de la Moneda, a través de su departamento CERES (Certificación Española), es la principal Autoridad de Certificación en España.</p>
+<h3 id="61-proceso-de-obtencion-certificado-software">6.1. Proceso de obtención (Certificado Software)</h3>
+<ol>
+<li><strong>Configuración previa:</strong> Instalación del software generador de claves proporcionado por la FNMT.</li>
+<li><strong>Solicitud vía internet:</strong> El navegador (o el software instalable de la FNMT) genera el par de claves (Pública/Privada) <strong>en el equipo del usuario</strong>. La Clave Privada nunca viaja a la FNMT, se queda en el PC local oculta. Se envía la Clave Pública.</li>
+<li><strong>Acreditación presencial:</strong> El usuario acude con su código de solicitud y DNI a una Oficina de Registro (RA) para identificarse físicamente. (Excepción: se puede acreditar online si ya se dispone de un DNIe o Cl@ve).</li>
+<li><strong>Descarga:</strong> El usuario descarga el certificado y este se une a la Clave Privada que esperaba en su ordenador.</li>
+</ol>
+<h3 id="62-autofirma">6.2. AutoFirma</h3>
+<p>Es una aplicación de escritorio multiplataforma promovida por el Ministerio de Asuntos Económicos y Transformación Digital.</p>
+<ul>
+<li><strong>Problema que soluciona:</strong> Antiguamente, la firma electrónica en portales web de la Administración se realizaba mediante "Applets de Java". Cuando los navegadores modernos bloquearon Java por razones de seguridad, la firma en la web dejó de funcionar.</li>
+<li><strong>Funcionamiento:</strong> Las Sedes Electrónicas ejecutan un script JavaScript que "llama" a la aplicación AutoFirma instalada en el ordenador local del ciudadano. AutoFirma accede al almacén de certificados local (sin que el navegador tenga que procesar la clave privada), realiza el cifrado criptográfico localmente y devuelve la firma generada a la página web.</li>
+</ul>
+              
+            </div>
+          </div><footer>
+    <div class="rst-footer-buttons" role="navigation" aria-label="Footer Navigation">
+        <a href="../Tema21/" class="btn btn-neutral float-left" title="Tema 21 - Redes WLAN y Seguridad 802.11"><span class="icon icon-circle-arrow-left"></span> Previous</a>
+        <a href="../Tema23/" class="btn btn-neutral float-right" title="Tema 23 - Interoperabilidad y Red SARA">Next <span class="icon icon-circle-arrow-right"></span></a>
+    </div>
+
+  <hr/>
+
+  <div role="contentinfo">
+    <!-- Copyright etc -->
+  </div>
+
+  Built with <a href="https://www.mkdocs.org/">MkDocs</a> using a <a href="https://github.com/readthedocs/sphinx_rtd_theme">theme</a> provided by <a href="https://readthedocs.org">Read the Docs</a>.
+</footer>
+          
+        </div>
+      </div>
+
+    </section>
+
+  </div>
+
+  <div class="rst-versions" role="note" aria-label="Versions">
+  <span class="rst-current-version" data-toggle="rst-current-version">
+    
+    
+      <span><a href="../Tema21/" style="color: #fcfcfc">&laquo; Previous</a></span>
+    
+    
+      <span><a href="../Tema23/" style="color: #fcfcfc">Next &raquo;</a></span>
+    
+  </span>
+</div>
+    <script src="../js/jquery-3.6.0.min.js"></script>
+    <script>var base_url = "..";</script>
+    <script src="../js/theme_extra.js"></script>
+    <script src="../js/theme.js"></script>
+      <script src="../search/main.js"></script>
+    <script>
+        jQuery(function () {
+            SphinxRtdTheme.Navigation.enable(true);
+        });
+    </script>
+
+</body>
+</html>

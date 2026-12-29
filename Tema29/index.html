@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+<html class="writer-html5" lang="en" >
+<head>
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+      <link rel="shortcut icon" href="../img/favicon.ico" />
+    <title>Tema 29 - Protección de Datos (RGPD y LOPDGDD) - Temario Operador de Informática C1</title>
+    <link rel="stylesheet" href="../css/theme.css" />
+    <link rel="stylesheet" href="../css/theme_extra.css" />
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/styles/github.min.css" />
+    
+      <script>
+        // Current page data
+        var mkdocs_page_name = "Tema 29 - Protecci\u00f3n de Datos (RGPD y LOPDGDD)";
+        var mkdocs_page_input_path = "Tema29.md";
+        var mkdocs_page_url = null;
+      </script>
+    
+    <!--[if lt IE 9]>
+      <script src="../js/html5shiv.min.js"></script>
+    <![endif]-->
+      <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/highlight.min.js"></script>
+      <script>hljs.highlightAll();</script> 
+</head>
+
+<body class="wy-body-for-nav" role="document">
+
+  <div class="wy-grid-for-nav">
+    <nav data-toggle="wy-nav-shift" class="wy-nav-side stickynav">
+    <div class="wy-side-scroll">
+      <div class="wy-side-nav-search">
+          <a href=".." class="icon icon-home"> Temario Operador de Informática C1
+        </a><div role="search">
+  <form id ="rtd-search-form" class="wy-form" action="../search.html" method="get">
+      <input type="text" name="q" placeholder="Search docs" aria-label="Search docs" title="Type search term here" />
+  </form>
+</div>
+      </div>
+
+      <div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="Navigation menu">
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="..">Inicio</a>
+                </li>
+              </ul>
+              <p class="caption"><span class="caption-text">Bloque Específico - Arquitectura, Sistemas y BBDD</span></p>
+              <ul>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema1/">Tema 1 - Arquitectura de Ordenadores</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema2/">Tema 2 - Periféricos y Almacenamiento</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema3/">Tema 3 - Representación de la Información</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema4/">Tema 4 - Sistemas Operativos Generales</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema5/">Tema 5 - Administración de Windows</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema6/">Tema 6 - Administración de Linux</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema7/">Tema 7 - Conceptos de Bases de Datos</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema8/">Tema 8 - Sistemas Gestores de Bases de Datos</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema9/">Tema 9 - Ingeniería del Software</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema10/">Tema 10 - Lenguajes de Programación</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema11/">Tema 11 - Accesibilidad y Usabilidad Web</a>
+                  </li>
+              </ul>
+              <p class="caption"><span class="caption-text">Bloque Específico - Ofimática, Redes y Seguridad</span></p>
+              <ul>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema12/">Tema 12 - Herramientas Colaborativas M365</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema13/">Tema 13 - Ofimática y Configuración Outlook</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema14/">Tema 14 - Lenguaje SQL y SGBDR</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema15/">Tema 15 - Normativas Hardware y Compra Verde</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema16/">Tema 16 - Seguridad Endpoint y Malware</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema17/">Tema 17 - Seguridad Perimetral y VPN</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema18/">Tema 18 - Arquitectura Web y Protocolos HTTP</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema19/">Tema 19 - Direccionamiento IPv4 e IPv6</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema20/">Tema 20 - Redes LAN y Estándares IEEE 802</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema21/">Tema 21 - Redes WLAN y Seguridad 802.11</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema22/">Tema 22 - Criptografía y Certificados Digitales</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema23/">Tema 23 - Interoperabilidad y Red SARA</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema24/">Tema 24 - Esquema Nacional de Seguridad (ENS)</a>
+                  </li>
+              </ul>
+              <p class="caption"><span class="caption-text">Bloque Común - Legislación</span></p>
+              <ul class="current">
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema25/">Tema 25 - Estatuto Autonomía y Junta de Extremadura</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema26/">Tema 26 - Ley de Función Pública</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema27/">Tema 27 - Ley 39/2015 (Procedimiento Administrativo)</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema28/">Tema 28 - Ley 40/2015 (Régimen del Sector Público)</a>
+                  </li>
+                  <li class="toctree-l1 current"><a class="reference internal current" href="#">Tema 29 - Protección de Datos (RGPD y LOPDGDD)</a>
+    <ul class="current">
+    <li class="toctree-l2"><a class="reference internal" href="#1-disposiciones-generales-titulo-preliminar-arts-1-a-5">1. Disposiciones Generales (Título Preliminar, Arts. 1 a 5)</a>
+        <ul>
+    <li class="toctree-l3"><a class="reference internal" href="#11-objeto-art-1">1.1. Objeto (Art. 1)</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#12-ambito-de-aplicacion-art-2">1.2. Ámbito de aplicación (Art. 2)</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#13-principios-generales-de-actuacion-de-los-poderes-publicos-art-3">1.3. Principios generales de actuación de los poderes públicos (Art. 3)</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#14-definiciones-clave-art-4">1.4. Definiciones clave (Art. 4)</a>
+    </li>
+        </ul>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#2-transversalidad-de-genero-titulo-ii-capitulo-i">2. Transversalidad de Género (Título II, Capítulo I)</a>
+        <ul>
+    <li class="toctree-l3"><a class="reference internal" href="#21-instrumentos-principales-de-la-transversalidad">2.1. Instrumentos principales de la transversalidad</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#22-organos-y-estructuras-de-igualdad-en-extremadura">2.2. Órganos y estructuras de igualdad en Extremadura</a>
+    </li>
+        </ul>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#3-violencia-de-genero-derechos-de-las-mujeres-a-la-atencion-integral-y-efectiva-titulo-iv">3. Violencia de Género: Derechos de las Mujeres a la Atención Integral y Efectiva (Título IV)</a>
+        <ul>
+    <li class="toctree-l3"><a class="reference internal" href="#31-concepto-y-formas-de-violencia-de-genero-en-la-ley-82011">3.1. Concepto y formas de violencia de género en la Ley 8/2011</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#32-red-extremena-de-atencion-a-victimas-de-violencia-de-genero">3.2. Red Extremeña de Atención a Víctimas de Violencia de Género</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#33-catalogo-de-derechos-a-la-atencion-integral-y-efectiva">3.3. Catálogo de Derechos a la Atención Integral y Efectiva</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#34-acreditacion-de-la-situacion-de-violencia-de-genero">3.4. Acreditación de la situación de violencia de género</a>
+    </li>
+        </ul>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#4-puntos-trampa-de-examen">4. Puntos Trampa de Examen</a>
+    </li>
+    </ul>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema30/">Tema 30 - Políticas de Igualdad y PRL</a>
+                  </li>
+              </ul>
+      </div>
+    </div>
+    </nav>
+
+    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap">
+      <nav class="wy-nav-top" role="navigation" aria-label="Mobile navigation menu">
+          <i data-toggle="wy-nav-top" class="fa fa-bars"></i>
+          <a href="..">Temario Operador de Informática C1</a>
+        
+      </nav>
+      <div class="wy-nav-content">
+        <div class="rst-content"><div role="navigation" aria-label="breadcrumbs navigation">
+  <ul class="wy-breadcrumbs">
+    <li><a href=".." class="icon icon-home" aria-label="Docs"></a></li>
+          <li class="breadcrumb-item">Bloque Común - Legislación</li>
+      <li class="breadcrumb-item active">Tema 29 - Protección de Datos (RGPD y LOPDGDD)</li>
+    <li class="wy-breadcrumbs-aside">
+    </li>
+  </ul>
+  <hr/>
+</div>
+          <div role="main" class="document" itemscope="itemscope" itemtype="http://schema.org/Article">
+            <div class="section" itemprop="articleBody">
+              
+                <h1 id="tema-29-ley-de-igualdad-entre-mujeres-y-hombres-y-contra-la-violencia-de-genero-en-extremadura-ley-82011">Tema 29. Ley de Igualdad entre Mujeres y Hombres y contra la Violencia de Género en Extremadura (Ley 8/2011)</h1>
+<hr />
+<h2 id="1-disposiciones-generales-titulo-preliminar-arts-1-a-5">1. Disposiciones Generales (Título Preliminar, Arts. 1 a 5)</h2>
+<p>La norma de referencia es la <strong>Ley 8/2011, de 23 de marzo, de Igualdad entre Mujeres y Hombres y contra la Violencia de Género en Extremadura</strong>.</p>
+<h3 id="11-objeto-art-1">1.1. Objeto (Art. 1)</h3>
+<p>La ley tiene por objeto:</p>
+<ol>
+<li>Hacer efectivo el <strong>derecho de igualdad de trato y de oportunidades</strong> entre mujeres y hombres en la Comunidad Autónoma de Extremadura.</li>
+<li>Prevenir, combatir y erradicar la <strong>violencia de género</strong>, así como garantizar la <strong>atención integral y efectiva</strong> a las mujeres que la sufren (y a sus hijas e hijos o personas dependientes).</li>
+</ol>
+<h3 id="12-ambito-de-aplicacion-art-2">1.2. Ámbito de aplicación (Art. 2)</h3>
+<p>Se aplica en todo el <strong>territorio de la Comunidad Autónoma de Extremadura</strong> a:</p>
+<ul>
+<li>La <strong>Administración de la Comunidad Autónoma de Extremadura</strong>, sus organismos autónomos, empresas públicas y demás entidades del sector público autonómico.</li>
+<li>Las <strong>Entidades Locales</strong> de Extremadura (Diputaciones y Ayuntamientos) y sus organismos dependientes.</li>
+<li>La <strong>Universidad de Extremadura</strong>.</li>
+<li>Las <strong>personas físicas y jurídicas</strong>, públicas o privadas, en los términos previstos en la ley (empresas, entidades subvencionadas, contratistas de la Administración, etc.).</li>
+</ul>
+<h3 id="13-principios-generales-de-actuacion-de-los-poderes-publicos-art-3">1.3. Principios generales de actuación de los poderes públicos (Art. 3)</h3>
+<p>Entre los principios rectores destacan:</p>
+<ul>
+<li><strong>Igualdad de trato y de oportunidades</strong> entre mujeres y hombres.</li>
+<li><strong>Transversalidad de la perspectiva de género</strong> en todas las políticas públicas.</li>
+<li><strong>Representación equilibrada</strong> en órganos de decisión y participación.</li>
+<li><strong>Acción positiva</strong> para corregir situaciones patentes de desigualdad.</li>
+<li><strong>Eliminación de roles y estereotipos</strong> en función del sexo.</li>
+<li><strong>Corresponsabilidad</strong> entre mujeres y hombres en el ámbito doméstico, familiar y laboral.</li>
+<li><strong>Prevención y erradicación de la violencia de género</strong> como vulneración de los derechos humanos.</li>
+<li><strong>Lenguaje no sexista</strong> e imagen igualitaria en la comunicación institucional.</li>
+<li><strong>Colaboración y coordinación</strong> entre Administraciones Públicas.</li>
+</ul>
+<h3 id="14-definiciones-clave-art-4">1.4. Definiciones clave (Art. 4)</h3>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Concepto</th>
+<th style="text-align: left;">Definición legal (Ley 8/2011)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><strong>Discriminación directa por razón de sexo</strong></td>
+<td style="text-align: left;">Situación en que se encuentra una persona que sea, haya sido o pudiera ser tratada, en atención a su sexo, de manera menos favorable que otra en situación comparable. <em>(Incluye todo trato desfavorable relacionado con el <strong>embarazo o la maternidad</strong>)</em>.</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Discriminación indirecta por razón de sexo</strong></td>
+<td style="text-align: left;">Situación en que una disposición, criterio o práctica <strong>aparentemente neutros</strong> pone a personas de un sexo en desventaja particular con respecto a personas del otro, salvo que pueda justificarse objetivamente con una finalidad legítima y medios adecuados y necesarios.</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Acoso sexual</strong></td>
+<td style="text-align: left;">Cualquier comportamiento, verbal o físico, de <strong>naturaleza sexual</strong> que tenga el propósito o produzca el efecto de atentar contra la dignidad de una persona, en particular cuando se crea un entorno intimidatorio, degradante u ofensivo.</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Acoso por razón de sexo</strong></td>
+<td style="text-align: left;">Cualquier comportamiento realizado en <strong>función del sexo de una persona</strong>, con el propósito o el efecto de atentar contra su dignidad y de crear un entorno intimidatorio, degradante u ofensivo.</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Representación equilibrada</strong></td>
+<td style="text-align: left;">Presencia de mujeres y hombres de forma que, en el conjunto a que se refiera, las personas de cada sexo <strong>no superen el 60% ni sean menos del 40%</strong>.</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Acciones positivas</strong></td>
+<td style="text-align: left;">Medidas específicas y temporales en favor de las mujeres para corregir situaciones patentes de desigualdad de hecho respecto de los hombres (deben ser razonables y proporcionadas).</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Discriminación múltiple</strong></td>
+<td style="text-align: left;">Situación en la que concurren en una misma mujer varias causas de discriminación (sexo junto con discapacidad, edad, origen étnico, medio rural, etc.).</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2 id="2-transversalidad-de-genero-titulo-ii-capitulo-i">2. Transversalidad de Género (Título II, Capítulo I)</h2>
+<p>La <strong>transversalidad de género</strong> (<em>gender mainstreaming</em>) consiste en <strong>integrar la perspectiva de género</strong> en el diseño, planificación, ejecución, seguimiento y evaluación de <strong>todas las políticas públicas</strong>, normas, programas y presupuestos de los poderes públicos extremeños.</p>
+<h3 id="21-instrumentos-principales-de-la-transversalidad">2.1. Instrumentos principales de la transversalidad</h3>
+<ol>
+<li><strong>Plan Estratégico para la Igualdad entre Mujeres y Hombres:</strong> Instrumento de planificación general aprobado por la Junta de Extremadura que fija los objetivos, medidas y plazos de las políticas de igualdad.</li>
+<li><strong>Informe de Evaluación de Impacto de Género:</strong></li>
+<li>Todos los <strong>proyectos de ley</strong>, disposiciones de carácter general (reglamentos) y planes de especial relevancia económica, social, cultural y artística que se sometan a la aprobación del Consejo de Gobierno deben incorporar preceptivamente un <strong>informe sobre su impacto por razón de género</strong>.</li>
+<li>Evalúa los resultados previstos de la norma sobre mujeres y hombres para evitar efectos discriminatorios.</li>
+<li><strong>Presupuestos con perspectiva de género:</strong> El Proyecto de Ley de Presupuestos Generales de la Comunidad Autónoma de Extremadura debe ir acompañado de un <strong>Informe de Impacto de Género</strong> que analice cómo el gasto público contribuye a la igualdad real.</li>
+<li><strong>Estadísticas y estudios con perspectiva de género:</strong></li>
+<li>Obligación de incluir sistemáticamente la <strong>variable sexo</strong> en todas las estadísticas, encuestas y recogidas de datos realizadas por los poderes públicos de Extremadura.</li>
+<li>Uso de indicadores que permitan detectar desigualdades y situaciones de discriminación múltiple.</li>
+<li><strong>Lenguaje e imagen no sexistas:</strong></li>
+<li>Las Administraciones Públicas de Extremadura deben hacer un <strong>uso no sexista del lenguaje</strong> en todos sus documentos administrativos, formularios, comunicaciones, convocatorias y contenidos digitales, evitando imágenes estereotipadas o vejatorias.</li>
+<li><strong>Cláusulas de igualdad en contratación pública y subvenciones:</strong></li>
+<li>Los órganos de contratación pueden incluir criterios de desempate o condiciones especiales de ejecución vinculados a la igualdad de oportunidades.</li>
+<li>Se valoran los planes de igualdad y las medidas de conciliación en la concesión de ayudas y subvenciones públicas.</li>
+</ol>
+<h3 id="22-organos-y-estructuras-de-igualdad-en-extremadura">2.2. Órganos y estructuras de igualdad en Extremadura</h3>
+<ul>
+<li><strong>Instituto de la Mujer de Extremadura (IMEX):</strong> Organismo autónomo encargado de impulsar, coordinar y ejecutar las políticas de igualdad y de prevención y atención frente a la violencia de género.</li>
+<li><strong>Unidades de Igualdad:</strong> Creadas en cada una de las <strong>Consejerías</strong> de la Junta de Extremadura para asesorar, impulsar y hacer seguimiento de la transversalidad de género dentro de su departamento.</li>
+<li><strong>Comisión Interdepartamental para la Igualdad:</strong> Órgano colegiado de coordinación entre las distintas Consejerías.</li>
+<li><strong>Observatorio de la Igualdad en Extremadura:</strong> Órgano de estudio, análisis y difusión de datos sobre la situación de mujeres y hombres.</li>
+</ul>
+<hr />
+<h2 id="3-violencia-de-genero-derechos-de-las-mujeres-a-la-atencion-integral-y-efectiva-titulo-iv">3. Violencia de Género: Derechos de las Mujeres a la Atención Integral y Efectiva (Título IV)</h2>
+<h3 id="31-concepto-y-formas-de-violencia-de-genero-en-la-ley-82011">3.1. Concepto y formas de violencia de género en la Ley 8/2011</h3>
+<p>A diferencia de la ley estatal (LO 1/2004, centrada en pareja o expareja), la <strong>Ley 8/2011 de Extremadura</strong> adopta un <strong>concepto amplio</strong> de violencia de género: comprende todo acto de violencia física o psicológica ejercido sobre las mujeres por el hecho de serlo, <strong>exista o no relación afectiva o de pareja</strong> con el agresor.</p>
+<p>Incluye, entre otras formas:</p>
+<ul>
+<li>Violencia física, psicológica, sexual y económica en el ámbito de la pareja o expareja.</li>
+<li><strong>Agresiones y abusos sexuales</strong> fuera del ámbito de la pareja.</li>
+<li><strong>Acoso sexual y acoso por razón de sexo</strong> en el ámbito laboral.</li>
+<li><strong>Trata de mujeres y niñas</strong> con fines de explotación sexual.</li>
+<li><strong>Mutilación genital femenina</strong>, matrimonios forzados y violencia ejercida a través de las TIC (ciberviolencia).</li>
+</ul>
+<h3 id="32-red-extremena-de-atencion-a-victimas-de-violencia-de-genero">3.2. Red Extremeña de Atención a Víctimas de Violencia de Género</h3>
+<p>La Junta de Extremadura articula la atención a través de una red pública coordinada que integra:</p>
+<ul>
+<li><strong>Oficinas de Igualdad y Violencia de Género</strong> (despliegue comarcal y local).</li>
+<li><strong>Puntos de Atención Psicológica (PAP)</strong>.</li>
+<li><strong>Dispositivos de acogida y emergencia:</strong> Casas de la Mujer, pisos tutelados y centros de emergencia 24 horas.</li>
+<li><strong>Teléfono de atención e información</strong> y coordinación con el <strong>112</strong>.</li>
+</ul>
+<h3 id="33-catalogo-de-derechos-a-la-atencion-integral-y-efectiva">3.3. Catálogo de Derechos a la Atención Integral y Efectiva</h3>
+<p>Las mujeres que sufran violencia de género en Extremadura (con independencia de su origen, religión o situación administrativa) tienen garantizados los siguientes derechos:</p>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Área de derecho</th>
+<th style="text-align: left;">Contenido principal garantizado</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><strong>1. Derecho a la información</strong></td>
+<td style="text-align: left;">Información clara, accesible y comprensible sobre sus derechos, recursos disponibles y medidas de protección (adaptada a discapacidad e idioma).</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>2. Asistencia social integral</strong></td>
+<td style="text-align: left;">Atención personalizada y multidisciplinar orientada a la recuperación integral y autonomía personal (acompañamiento social, emergencia, acogida y seguimiento).</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>3. Atención psicológica</strong></td>
+<td style="text-align: left;">Asistencia psicológica gratuita y especializada para las mujeres víctimas y también para sus <strong>hijas e hijos menores</strong> o personas dependientes a su cargo.</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>4. Asesoramiento jurídico y defensa gratuita</strong></td>
+<td style="text-align: left;">Orientación jurídica especializada previa a la denuncia y derecho a la <strong>asistencia jurídica gratuita</strong> en los términos previstos en la legislación vigente, con defensa y representación especializadas.</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>5. Atención sanitaria</strong></td>
+<td style="text-align: left;">Detección precoz en el Servicio Extremeño de Salud (SES), atención médica especializada, protocolos de actuación sanitaria y emisión de partes de lesiones e informes médicos.</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>6. Derechos laborales y de empleo público</strong></td>
+<td style="text-align: left;">Reducción o reordenación del tiempo de trabajo, <strong>movilidad geográfica</strong>, cambio de centro de trabajo, suspensión con reserva de puesto, nulidad del despido por esta causa y <strong>excedencia por razón de violencia de género</strong> (en el empleo público autonómico, con reserva de puesto y cómputo de antigüedad).</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>7. Ayudas económicas y sociales</strong></td>
+<td style="text-align: left;">Ayudas económicas de pago único o periódicas para mujeres con insuficiencia de recursos y especiales dificultades para obtener empleo, compatibles con otras prestaciones según normativa.</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>8. Acceso prioritario a vivienda</strong></td>
+<td style="text-align: left;">Prioridad y cupos de reserva en el acceso a <strong>viviendas protegidas</strong> y residencias públicas, así como ayudas al alquiler.</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>9. Escolarización inmediata</strong></td>
+<td style="text-align: left;">Derecho a la <strong>escolarización inmediata</strong> y prioritaria de las hijas e hijos menores que se vean afectados por un cambio de residencia derivado de la situación de violencia de género.</td>
+</tr>
+</tbody>
+</table>
+<h3 id="34-acreditacion-de-la-situacion-de-violencia-de-genero">3.4. Acreditación de la situación de violencia de género</h3>
+<p>Para acceder a los derechos y prestaciones, la situación de violencia de género puede acreditarse mediante:</p>
+<ul>
+<li><strong>Sentencia condenatoria</strong> por un delito de violencia de género.</li>
+<li><strong>Orden de protección</strong> o cualquier otra resolución judicial que acuerde una medida cautelar a favor de la víctima.</li>
+<li><strong>Informe del Ministerio Fiscal</strong> que indique la existencia de indicios de que la demandante es víctima de violencia de género.</li>
+<li><strong>Informes de los servicios sociales, servicios especializados o servicios de acogida</strong> de la Administración Pública (permitiendo el acceso a derechos asistenciales y administrativos incluso sin denuncia previa, conforme a la normativa vigente).</li>
+</ul>
+<hr />
+<h2 id="4-puntos-trampa-de-examen">4. Puntos Trampa de Examen</h2>
+<ul>
+<li><strong>Fecha y número de la ley:</strong> <strong>Ley 8/2011, de 23 de marzo</strong> <em>(no confundir con la estatal Ley Orgánica 3/2007 de Igualdad ni con la LO 1/2004 contra la Violencia de Género)</em>.</li>
+<li><strong>Representación equilibrada:</strong> Horquilla exacta <strong>40% – 60%</strong> (ningún sexo puede superar el 60% ni ser inferior al 40%).</li>
+<li><strong>Embarazo y maternidad:</strong> Todo trato desfavorable relacionado con el embarazo o la maternidad es <strong>discriminación DIRECTA</strong> por razón de sexo (nunca indirecta).</li>
+<li><strong>Concepto de violencia de género en Extremadura:</strong> Es <strong>más amplio</strong> que el de la ley estatal; incluye violencia sexual, trata, acoso sexual laboral o mutilación genital, <strong>sin exigir que exista relación de pareja o expareja</strong>.</li>
+<li><strong>Informe de Impacto de Género:</strong> Es <strong>preceptivo</strong> (obligatorio) en todos los proyectos de ley, reglamentos y presupuestos que apruebe la Junta de Extremadura.</li>
+<li><strong>Variable sexo en estadísticas:</strong> Obligatoria en todas las estadísticas y estudios de los poderes públicos extremeños.</li>
+</ul>
+              
+            </div>
+          </div><footer>
+    <div class="rst-footer-buttons" role="navigation" aria-label="Footer Navigation">
+        <a href="../Tema28/" class="btn btn-neutral float-left" title="Tema 28 - Ley 40/2015 (Régimen del Sector Público)"><span class="icon icon-circle-arrow-left"></span> Previous</a>
+        <a href="../Tema30/" class="btn btn-neutral float-right" title="Tema 30 - Políticas de Igualdad y PRL">Next <span class="icon icon-circle-arrow-right"></span></a>
+    </div>
+
+  <hr/>
+
+  <div role="contentinfo">
+    <!-- Copyright etc -->
+  </div>
+
+  Built with <a href="https://www.mkdocs.org/">MkDocs</a> using a <a href="https://github.com/readthedocs/sphinx_rtd_theme">theme</a> provided by <a href="https://readthedocs.org">Read the Docs</a>.
+</footer>
+          
+        </div>
+      </div>
+
+    </section>
+
+  </div>
+
+  <div class="rst-versions" role="note" aria-label="Versions">
+  <span class="rst-current-version" data-toggle="rst-current-version">
+    
+    
+      <span><a href="../Tema28/" style="color: #fcfcfc">&laquo; Previous</a></span>
+    
+    
+      <span><a href="../Tema30/" style="color: #fcfcfc">Next &raquo;</a></span>
+    
+  </span>
+</div>
+    <script src="../js/jquery-3.6.0.min.js"></script>
+    <script>var base_url = "..";</script>
+    <script src="../js/theme_extra.js"></script>
+    <script src="../js/theme.js"></script>
+      <script src="../search/main.js"></script>
+    <script>
+        jQuery(function () {
+            SphinxRtdTheme.Navigation.enable(true);
+        });
+    </script>
+
+</body>
+</html>

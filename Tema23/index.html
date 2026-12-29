@@ -1,0 +1,419 @@
+<!DOCTYPE html>
+<html class="writer-html5" lang="en" >
+<head>
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+      <link rel="shortcut icon" href="../img/favicon.ico" />
+    <title>Tema 23 - Interoperabilidad y Red SARA - Temario Operador de Informática C1</title>
+    <link rel="stylesheet" href="../css/theme.css" />
+    <link rel="stylesheet" href="../css/theme_extra.css" />
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/styles/github.min.css" />
+    
+      <script>
+        // Current page data
+        var mkdocs_page_name = "Tema 23 - Interoperabilidad y Red SARA";
+        var mkdocs_page_input_path = "Tema23.md";
+        var mkdocs_page_url = null;
+      </script>
+    
+    <!--[if lt IE 9]>
+      <script src="../js/html5shiv.min.js"></script>
+    <![endif]-->
+      <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/highlight.min.js"></script>
+      <script>hljs.highlightAll();</script> 
+</head>
+
+<body class="wy-body-for-nav" role="document">
+
+  <div class="wy-grid-for-nav">
+    <nav data-toggle="wy-nav-shift" class="wy-nav-side stickynav">
+    <div class="wy-side-scroll">
+      <div class="wy-side-nav-search">
+          <a href=".." class="icon icon-home"> Temario Operador de Informática C1
+        </a><div role="search">
+  <form id ="rtd-search-form" class="wy-form" action="../search.html" method="get">
+      <input type="text" name="q" placeholder="Search docs" aria-label="Search docs" title="Type search term here" />
+  </form>
+</div>
+      </div>
+
+      <div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="Navigation menu">
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="..">Inicio</a>
+                </li>
+              </ul>
+              <p class="caption"><span class="caption-text">Bloque Específico - Arquitectura, Sistemas y BBDD</span></p>
+              <ul>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema1/">Tema 1 - Arquitectura de Ordenadores</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema2/">Tema 2 - Periféricos y Almacenamiento</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema3/">Tema 3 - Representación de la Información</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema4/">Tema 4 - Sistemas Operativos Generales</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema5/">Tema 5 - Administración de Windows</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema6/">Tema 6 - Administración de Linux</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema7/">Tema 7 - Conceptos de Bases de Datos</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema8/">Tema 8 - Sistemas Gestores de Bases de Datos</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema9/">Tema 9 - Ingeniería del Software</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema10/">Tema 10 - Lenguajes de Programación</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema11/">Tema 11 - Accesibilidad y Usabilidad Web</a>
+                  </li>
+              </ul>
+              <p class="caption"><span class="caption-text">Bloque Específico - Ofimática, Redes y Seguridad</span></p>
+              <ul class="current">
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema12/">Tema 12 - Herramientas Colaborativas M365</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema13/">Tema 13 - Ofimática y Configuración Outlook</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema14/">Tema 14 - Lenguaje SQL y SGBDR</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema15/">Tema 15 - Normativas Hardware y Compra Verde</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema16/">Tema 16 - Seguridad Endpoint y Malware</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema17/">Tema 17 - Seguridad Perimetral y VPN</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema18/">Tema 18 - Arquitectura Web y Protocolos HTTP</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema19/">Tema 19 - Direccionamiento IPv4 e IPv6</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema20/">Tema 20 - Redes LAN y Estándares IEEE 802</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema21/">Tema 21 - Redes WLAN y Seguridad 802.11</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema22/">Tema 22 - Criptografía y Certificados Digitales</a>
+                  </li>
+                  <li class="toctree-l1 current"><a class="reference internal current" href="#">Tema 23 - Interoperabilidad y Red SARA</a>
+    <ul class="current">
+    <li class="toctree-l2"><a class="reference internal" href="#1-concepto-y-marco-normativo-de-la-interoperabilidad">1. Concepto y Marco Normativo de la Interoperabilidad</a>
+        <ul>
+    <li class="toctree-l3"><a class="reference internal" href="#11-marco-legal-principal">1.1. Marco legal principal</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#12-dimensiones-de-la-interoperabilidad-eni">1.2. Dimensiones de la interoperabilidad (ENI)</a>
+    </li>
+        </ul>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#2-esquema-nacional-de-interoperabilidad-rd-42010">2. Esquema Nacional de Interoperabilidad (RD 4/2010)</a>
+        <ul>
+    <li class="toctree-l3"><a class="reference internal" href="#21-principios-especificos-de-la-interoperabilidad-art-4">2.1. Principios específicos de la interoperabilidad (Art. 4)</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#22-estandares-abiertos-y-reutilizacion">2.2. Estándares abiertos y reutilización</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#23-normas-tecnicas-de-interoperabilidad-nti">2.3. Normas Técnicas de Interoperabilidad (NTI)</a>
+    </li>
+        </ul>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#3-infraestructuras-y-servicios-comunes-de-administracion-electronica">3. Infraestructuras y Servicios Comunes de Administración Electrónica</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#4-plataformas-de-interoperabilidad-existentes">4. Plataformas de Interoperabilidad Existentes</a>
+        <ul>
+    <li class="toctree-l3"><a class="reference internal" href="#41-plataforma-de-intermediacion-de-datos-pid-red-estatal">4.1. Plataforma de Intermediación de Datos (PID) — Red Estatal</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#42-nodos-autonomicos-de-interoperabilidad">4.2. Nodos Autonómicos de Interoperabilidad</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#43-interoperabilidad-europea">4.3. Interoperabilidad Europea</a>
+    </li>
+        </ul>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#5-la-red-sara-sistemas-de-aplicaciones-y-redes-para-las-administraciones">5. La Red SARA (Sistemas de Aplicaciones y Redes para las Administraciones)</a>
+        <ul>
+    <li class="toctree-l3"><a class="reference internal" href="#51-caracteristicas-principales">5.1. Características principales</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#52-servicios-que-presta-la-red-sara">5.2. Servicios que presta la Red SARA</a>
+    </li>
+        </ul>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#6-puntos-trampa-de-examen">6. Puntos Trampa de Examen</a>
+    </li>
+    </ul>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema24/">Tema 24 - Esquema Nacional de Seguridad (ENS)</a>
+                  </li>
+              </ul>
+              <p class="caption"><span class="caption-text">Bloque Común - Legislación</span></p>
+              <ul>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema25/">Tema 25 - Estatuto Autonomía y Junta de Extremadura</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema26/">Tema 26 - Ley de Función Pública</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema27/">Tema 27 - Ley 39/2015 (Procedimiento Administrativo)</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema28/">Tema 28 - Ley 40/2015 (Régimen del Sector Público)</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema29/">Tema 29 - Protección de Datos (RGPD y LOPDGDD)</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema30/">Tema 30 - Políticas de Igualdad y PRL</a>
+                  </li>
+              </ul>
+      </div>
+    </div>
+    </nav>
+
+    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap">
+      <nav class="wy-nav-top" role="navigation" aria-label="Mobile navigation menu">
+          <i data-toggle="wy-nav-top" class="fa fa-bars"></i>
+          <a href="..">Temario Operador de Informática C1</a>
+        
+      </nav>
+      <div class="wy-nav-content">
+        <div class="rst-content"><div role="navigation" aria-label="breadcrumbs navigation">
+  <ul class="wy-breadcrumbs">
+    <li><a href=".." class="icon icon-home" aria-label="Docs"></a></li>
+          <li class="breadcrumb-item">Bloque Específico - Ofimática, Redes y Seguridad</li>
+      <li class="breadcrumb-item active">Tema 23 - Interoperabilidad y Red SARA</li>
+    <li class="wy-breadcrumbs-aside">
+    </li>
+  </ul>
+  <hr/>
+</div>
+          <div role="main" class="document" itemscope="itemscope" itemtype="http://schema.org/Article">
+            <div class="section" itemprop="articleBody">
+              
+                <h1 id="tema-23-interoperabilidad-entre-administraciones-publicas-infraestructura-y-servicios-comunes-eni-plataformas-de-interoperabilidad-red-sara">Tema 23. Interoperabilidad entre Administraciones Públicas: Infraestructura y servicios comunes. ENI. Plataformas de Interoperabilidad. Red SARA</h1>
+<hr />
+<h2 id="1-concepto-y-marco-normativo-de-la-interoperabilidad">1. Concepto y Marco Normativo de la Interoperabilidad</h2>
+<p>La <strong>interoperabilidad</strong> es la capacidad de los sistemas de información —y de los procedimientos a los que estos dan soporte— de compartir datos y posibilitar el intercambio de información y conocimiento entre ellos.</p>
+<h3 id="11-marco-legal-principal">1.1. Marco legal principal</h3>
+<ul>
+<li><strong>Ley 40/2015 (LRJSP):</strong> En su artículo 156 regula el <strong>Esquema Nacional de Interoperabilidad (ENI)</strong> y el <strong>Esquema Nacional de Seguridad (ENS)</strong>, y en los artículos 157 y 158 impulsa la reutilización de sistemas y aplicaciones de propiedad de la Administración.</li>
+<li><strong>Real Decreto 4/2010, de 8 de enero:</strong> Aprueba el <strong>Esquema Nacional de Interoperabilidad (ENI)</strong> en el ámbito de la Administración Electrónica.</li>
+<li><strong>Real Decreto 203/2021, de 30 de marzo:</strong> Aprueba el Reglamento de actuación y funcionamiento del sector público por medios electrónicos (desarrolla las Leyes 39/2015 y 40/2015).</li>
+</ul>
+<h3 id="12-dimensiones-de-la-interoperabilidad-eni">1.2. Dimensiones de la interoperabilidad (ENI)</h3>
+<p>El ENI contempla la interoperabilidad como una cualidad integral desde <strong>cuatro dimensiones</strong>:</p>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Dimensión</th>
+<th style="text-align: left;">Qué abarca</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><strong>Organizativa</strong></td>
+<td style="text-align: left;">Capacidad de las entidades y sus procesos para colaborar y alinear sus objetivos administrativos (ej. inventarios de procedimientos, acuerdos de intercambio).</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Semántica</strong></td>
+<td style="text-align: left;">Garantiza que la información intercambiada pueda ser interpretada de forma automática y con el mismo significado por cualquier aplicación (ej. modelos de datos comunes, metadatos, vocabularios).</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Técnica</strong></td>
+<td style="text-align: left;">Relación entre sistemas y servicios de tecnologías de la información: interfaces, protocolos de comunicación, formatos de datos y redes (ej. Red SARA, estándares abiertos).</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>En el tiempo</strong></td>
+<td style="text-align: left;">Preservación y acceso a los documentos y expedientes electrónicos a lo largo de su ciclo de vida (independientemente de la obsolescencia tecnológica).</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2 id="2-esquema-nacional-de-interoperabilidad-rd-42010">2. Esquema Nacional de Interoperabilidad (RD 4/2010)</h2>
+<h3 id="21-principios-especificos-de-la-interoperabilidad-art-4">2.1. Principios específicos de la interoperabilidad (Art. 4)</h3>
+<ol>
+<li><strong>La interoperabilidad como cualidad integral:</strong> Debe estar presente desde la concepción de los servicios y sistemas (<em>interoperabilidad por diseño</em>).</li>
+<li><strong>Carácter multidimensional de la interoperabilidad:</strong> Abarca las dimensiones organizativa, semántica y técnica (además de su perspectiva temporal).</li>
+<li><strong>Enfoque de soluciones multilaterales:</strong> Priorizar soluciones compartidas y reutilizables frente a acuerdos bilaterales aislados, favoreciendo la economía de escala.</li>
+</ol>
+<h3 id="22-estandares-abiertos-y-reutilizacion">2.2. Estándares abiertos y reutilización</h3>
+<ul>
+<li><strong>Estándares abiertos:</strong> Las AAPP deben utilizar estándares abiertos (y, de forma complementaria, estándares de uso generalizado por la ciudadanía) para garantizar la independencia tecnológica y el acceso sin restricciones.</li>
+<li><strong>Licencias y reutilización (Art. 16 y 17):</strong> Las aplicaciones declaradas de <strong>fuentes abiertas</strong> deben licenciarse preferentemente bajo la <strong>EUPL</strong> (<em>European Union Public Licence</em>) u otras licencias libres equivalentes, publicándose en el <strong>CTT</strong> (<em>Centro de Transferencia de Tecnología</em>).</li>
+</ul>
+<h3 id="23-normas-tecnicas-de-interoperabilidad-nti">2.3. Normas Técnicas de Interoperabilidad (NTI)</h3>
+<p>El ENI se desarrolla mediante <strong>Normas Técnicas de Interoperabilidad (NTI)</strong> de obligado cumplimiento para todas las Administraciones Públicas. Las más preguntadas en examen son:</p>
+<ul>
+<li><strong>Catálogo de estándares:</strong> Define los formatos permitidos (ej. PDF/A, ODF, OOXML, XML, PNG, etc.).</li>
+<li><strong>Documento electrónico</strong> y <strong>Expediente electrónico:</strong> Estructura, componentes (contenido, firma electrónica y metadatos mínimos obligatorios) e índice electrónico.</li>
+<li><strong>Digitalización de documentos:</strong> Requisitos para crear copias electrónicas auténticas a partir de papel (resolución mínima de <strong>200 ppp</strong>, formatos admitidos, metadatos).</li>
+<li><strong>Política de firma y sello electrónicos y de certificados de la Administración:</strong> Formatos de firma admitidos (<strong>XAdES</strong>, <strong>CAdES</strong>, <strong>PAdES</strong>).</li>
+<li><strong>Modelo de Datos para el Intercambio de Asientos entre Entidades Registrales (SICRES 3.0):</strong> Base técnica del sistema SIR.</li>
+<li><strong>Protocolos de intermediación de datos.</strong></li>
+<li><strong>Relación de modelos de datos</strong> y <strong>Política de gestión de documentos electrónicos</strong>.</li>
+<li><strong>Reutilización de recursos de información</strong> (datos abiertos).</li>
+</ul>
+<hr />
+<h2 id="3-infraestructuras-y-servicios-comunes-de-administracion-electronica">3. Infraestructuras y Servicios Comunes de Administración Electrónica</h2>
+<p>Para evitar que cada Administración desarrolle sus propias herramientas desde cero, la Administración General del Estado (a través de la Secretaría General de Administración Digital / Agencia Estatal de Administración Digital) ofrece un catálogo de <strong>servicios comunes</strong> reutilizables:</p>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Servicio / Plataforma</th>
+<th style="text-align: left;">Función principal</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><strong>Cl@ve</strong></td>
+<td style="text-align: left;">Plataforma común de <strong>identificación, autenticación y firma electrónica</strong> para ciudadanos (Cl@ve PIN / Móvil, Cl@ve Permanente, DNIe y certificados electrónicos).</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>@firma</strong></td>
+<td style="text-align: left;">Plataforma de <strong>validación de certificados y firmas electrónicas</strong> de cualquier prestador de servicios de confianza reconocido.</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>VALIDe</strong></td>
+<td style="text-align: left;">Servicio web de validación de firmas y certificados, y generación de firmas electrónicas.</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Port@firmas</strong></td>
+<td style="text-align: left;">Herramienta para el flujo de trabajo de firma electrónica de documentos por parte de los empleados públicos y cargos de la Administración.</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>SIR</strong> (<em>Sistema de Interconexión de Registros</em>)</td>
+<td style="text-align: left;">Permite el intercambio electrónico de asientos registrales y documentación adjunta entre todas las oficinas de registro de las AAPP, evitando el envío en papel. Usa la NTI <strong>SICRES 3.0</strong>.</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>ORVE</strong> (<em>Oficina de Registro Virtual</em>)</td>
+<td style="text-align: left;">Aplicación en la nube que permite a las entidades (especialmente ayuntamientos) digitalizar y enviar registros a través de SIR sin desplegar infraestructura propia.</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>DIR3</strong> (<em>Directorio Común</em>)</td>
+<td style="text-align: left;">Inventario unificado y codificado de <strong>Unidades Orgánicas y Oficinas</strong> de todas las AAPP (imprescindible para SIR, FACe y notificaciones).</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>SIA</strong> (<em>Sistema de Información Administrativa</em>)</td>
+<td style="text-align: left;">Inventario de procedimientos administrativos y servicios prestados por las AAPP.</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>DEHú</strong> (<em>Dirección Electrónica Habilitada única</em>)</td>
+<td style="text-align: left;">Punto centralizado donde ciudadanos y empresas pueden consultar y comparecer a sus <strong>notificaciones y comunicaciones electrónicas</strong> de las distintas AAPP.</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Notific@</strong></td>
+<td style="text-align: left;">Servicio común que gestiona el envío masivo de notificaciones y comunicaciones hacia DEHú, Carpeta Ciudadana y correo postal.</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>FACe</strong></td>
+<td style="text-align: left;">Punto General de Entrada de <strong>Facturas Electrónicas</strong> de la Administración General del Estado (y entidades adheridas).</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Carpeta Ciudadana</strong></td>
+<td style="text-align: left;">Punto de acceso personalizado para que el ciudadano consulte sus expedientes, citas, notificaciones, registros y datos en poder de las AAPP.</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>GEISER</strong></td>
+<td style="text-align: left;">Solución integral de registro electrónico de entrada/salida en la nube.</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>INSIDE</strong></td>
+<td style="text-align: left;">Sistema para la gestión de documentos y expedientes electrónicos en formato ENI.</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>ARCHIVE</strong></td>
+<td style="text-align: left;">Servicio de archivo electrónico definitivo a largo plazo.</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2 id="4-plataformas-de-interoperabilidad-existentes">4. Plataformas de Interoperabilidad Existentes</h2>
+<p>El objetivo de las plataformas de interoperabilidad es hacer efectivo el derecho del ciudadano a <strong>no aportar datos y documentos que ya obren en poder de las Administraciones Públicas</strong> (Art. 28 de la Ley 39/2015).</p>
+<h3 id="41-plataforma-de-intermediacion-de-datos-pid-red-estatal">4.1. Plataforma de Intermediación de Datos (PID) — Red Estatal</h3>
+<ul>
+<li>Gestionada por la Administración General del Estado y desplegada sobre la <strong>Red SARA</strong>.</li>
+<li>Actúa como <strong>nodo central de intermediación</strong> entre:</li>
+<li><strong>Organismos Cesionarios (requirentes):</strong> AAPP que necesitan consultar un dato para tramitar un procedimiento.</li>
+<li><strong>Organismos Cedentes (emisores):</strong> Organismos titulares del dato (Dirección General de la Policía para DNI, INE para empadronamiento, AEAT para datos tributarios, TGSS para Seguridad Social, Ministerio de Educación para títulos, etc.).</li>
+<li><strong>Servicios destacados en la PID:</strong></li>
+<li><strong>SVDI:</strong> Servicio de Verificación de Datos de Identidad.</li>
+<li><strong>SVDR:</strong> Servicio de Verificación de Datos de Residencia.</li>
+<li>Utiliza el protocolo estándar <strong>SCSP</strong> (<em>Sustitución de Certificados en Soporte Papel</em>).</li>
+</ul>
+<h3 id="42-nodos-autonomicos-de-interoperabilidad">4.2. Nodos Autonómicos de Interoperabilidad</h3>
+<p>Las Comunidades Autónomas disponen de sus propios nodos conectados a la PID estatal a través de Red SARA para dar servicio a sus consejerías y entidades locales.</p>
+<ul>
+<li>En <strong>Extremadura</strong>, el sistema autonómico de interoperabilidad es la <strong>Plataforma de Intermediación de Datos de la Junta de Extremadura (PIDEx / Nodo de Interoperabilidad de Extremadura)</strong>, integrada con la PID estatal.</li>
+</ul>
+<h3 id="43-interoperabilidad-europea">4.3. Interoperabilidad Europea</h3>
+<ul>
+<li><strong>TESTA</strong> (<em>Trans European Services for Telematics between Administrations</em>): Red privada transeuropea que interconecta las redes nacionales (como Red SARA en España) con las instituciones de la Unión Europea.</li>
+<li><strong>eIDAS</strong> (Reglamento UE 910/2014 y su reforma eIDAS 2): Marco europeo para el reconocimiento transfronterizo de identidades electrónicas y servicios de confianza (firma, sello, sellado de tiempo).</li>
+<li><strong>Marco Europeo de Interoperabilidad (EIF):</strong> Referente estratégico europeo en el que se inspira el ENI español.</li>
+</ul>
+<hr />
+<h2 id="5-la-red-sara-sistemas-de-aplicaciones-y-redes-para-las-administraciones">5. La Red SARA (Sistemas de Aplicaciones y Redes para las Administraciones)</h2>
+<p>La <strong>Red SARA</strong> es el conjunto de infraestructuras de comunicaciones y servicios básicos que conecta las redes de las distintas <strong>Administraciones Públicas españolas</strong> (Administración General del Estado, Comunidades Autónomas y Entidades Locales) y las enlaza con la <strong>red europea TESTA</strong>.</p>
+<h3 id="51-caracteristicas-principales">5.1. Características principales</h3>
+<ul>
+<li><strong>Red privada y segura:</strong> Independiente de Internet pública, cifrada y con alta disponibilidad y calidad de servicio (QoS).</li>
+<li><strong>Interconexión jerárquica y controlada:</strong> Las redes de cada Administración no se conectan directamente entre sí, sino a través de puntos de presencia seguros.</li>
+<li><strong>Áreas de Conexión (AC):</strong> Son los puntos de entrada a la Red SARA donde se conectan los distintos organismos (ministerios, comunidades autónomas, diputaciones, ayuntamientos) mediante dispositivos de interconexión y seguridad gestionados (<strong>PDI</strong> — <em>Punto de Interconexión</em> / cortafuegos perimetrales).</li>
+<li><strong>Interconexión con la UE:</strong> A través de la pasarela hacia la red <strong>TESTA</strong>.</li>
+</ul>
+<h3 id="52-servicios-que-presta-la-red-sara">5.2. Servicios que presta la Red SARA</h3>
+<ol>
+<li><strong>Conectividad y transporte de red:</strong> Interconexión IP segura entre organismos, acceso a Internet corporativo y acceso a la red europea TESTA.</li>
+<li><strong>Servicios horizontales básicos:</strong> DNS interno de las AAPP, sincronización horaria segura (<strong>NTP</strong>), correo electrónico seguro entre administraciones y directorio.</li>
+<li><strong>Alojamiento y acceso a servicios comunes:</strong> Es la autopista sobre la que corren <strong>SIR</strong>, <strong>PID</strong>, <strong>@firma</strong>, <strong>Cl@ve</strong>, <strong>DIR3</strong>, <strong>DEHú</strong>, <strong>FACe</strong>, etc.</li>
+</ol>
+<hr />
+<h2 id="6-puntos-trampa-de-examen">6. Puntos Trampa de Examen</h2>
+<ul>
+<li><strong>Norma que aprueba el ENI:</strong> <strong>Real Decreto 4/2010</strong>, de 8 de enero (no confundir con el ENS, que es el <strong>Real Decreto 311/2022</strong>).</li>
+<li><strong>Dimensiones del ENI:</strong> Organizativa, semántica y técnica (y su perspectiva en el tiempo). <em>No confundir con las dimensiones de seguridad del ENS</em> (disponibilidad, autenticidad, integridad, confidencialidad y trazabilidad).</li>
+<li><strong>SIR vs. DIR3 vs. SIA:</strong></li>
+<li><strong>SIR</strong> intercambia asientos registrales (usa <strong>SICRES 3.0</strong>).</li>
+<li><strong>DIR3</strong> codifica <strong>unidades orgánicas y oficinas</strong>.</li>
+<li><strong>SIA</strong> cataloga <strong>procedimientos administrativos</strong>.</li>
+<li><strong>SVDI y SVDR:</strong> Son servicios de la <strong>PID</strong> para verificar <strong>Identidad</strong> (DNI) y <strong>Residencia</strong> (empadronamiento), evitando pedir fotocopias al ciudadano.</li>
+<li><strong>Red SARA vs. Red TESTA:</strong> <strong>SARA</strong> es la red estatal española que une AGE, CCAA y Entidades Locales; <strong>TESTA</strong> es la red europea a la que se conecta SARA.</li>
+<li><strong>Resolución mínima en la NTI de Digitalización:</strong> <strong>200 ppp</strong> (píxeles por pulgada).</li>
+<li><strong>Licencia preferente para software de fuentes abiertas en el ENI:</strong> <strong>EUPL</strong> (<em>European Union Public Licence</em>).</li>
+</ul>
+              
+            </div>
+          </div><footer>
+    <div class="rst-footer-buttons" role="navigation" aria-label="Footer Navigation">
+        <a href="../Tema22/" class="btn btn-neutral float-left" title="Tema 22 - Criptografía y Certificados Digitales"><span class="icon icon-circle-arrow-left"></span> Previous</a>
+        <a href="../Tema24/" class="btn btn-neutral float-right" title="Tema 24 - Esquema Nacional de Seguridad (ENS)">Next <span class="icon icon-circle-arrow-right"></span></a>
+    </div>
+
+  <hr/>
+
+  <div role="contentinfo">
+    <!-- Copyright etc -->
+  </div>
+
+  Built with <a href="https://www.mkdocs.org/">MkDocs</a> using a <a href="https://github.com/readthedocs/sphinx_rtd_theme">theme</a> provided by <a href="https://readthedocs.org">Read the Docs</a>.
+</footer>
+          
+        </div>
+      </div>
+
+    </section>
+
+  </div>
+
+  <div class="rst-versions" role="note" aria-label="Versions">
+  <span class="rst-current-version" data-toggle="rst-current-version">
+    
+    
+      <span><a href="../Tema22/" style="color: #fcfcfc">&laquo; Previous</a></span>
+    
+    
+      <span><a href="../Tema24/" style="color: #fcfcfc">Next &raquo;</a></span>
+    
+  </span>
+</div>
+    <script src="../js/jquery-3.6.0.min.js"></script>
+    <script>var base_url = "..";</script>
+    <script src="../js/theme_extra.js"></script>
+    <script src="../js/theme.js"></script>
+      <script src="../search/main.js"></script>
+    <script>
+        jQuery(function () {
+            SphinxRtdTheme.Navigation.enable(true);
+        });
+    </script>
+
+</body>
+</html>

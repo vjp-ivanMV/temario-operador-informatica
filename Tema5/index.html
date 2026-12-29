@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html class="writer-html5" lang="en" >
+<head>
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+      <link rel="shortcut icon" href="../img/favicon.ico" />
+    <title>Tema 5 - Administración de Windows - Temario Operador de Informática C1</title>
+    <link rel="stylesheet" href="../css/theme.css" />
+    <link rel="stylesheet" href="../css/theme_extra.css" />
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/styles/github.min.css" />
+    
+      <script>
+        // Current page data
+        var mkdocs_page_name = "Tema 5 - Administraci\u00f3n de Windows";
+        var mkdocs_page_input_path = "Tema5.md";
+        var mkdocs_page_url = null;
+      </script>
+    
+    <!--[if lt IE 9]>
+      <script src="../js/html5shiv.min.js"></script>
+    <![endif]-->
+      <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/highlight.min.js"></script>
+      <script>hljs.highlightAll();</script> 
+</head>
+
+<body class="wy-body-for-nav" role="document">
+
+  <div class="wy-grid-for-nav">
+    <nav data-toggle="wy-nav-shift" class="wy-nav-side stickynav">
+    <div class="wy-side-scroll">
+      <div class="wy-side-nav-search">
+          <a href=".." class="icon icon-home"> Temario Operador de Informática C1
+        </a><div role="search">
+  <form id ="rtd-search-form" class="wy-form" action="../search.html" method="get">
+      <input type="text" name="q" placeholder="Search docs" aria-label="Search docs" title="Type search term here" />
+  </form>
+</div>
+      </div>
+
+      <div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="Navigation menu">
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="..">Inicio</a>
+                </li>
+              </ul>
+              <p class="caption"><span class="caption-text">Bloque Específico - Arquitectura, Sistemas y BBDD</span></p>
+              <ul class="current">
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema1/">Tema 1 - Arquitectura de Ordenadores</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema2/">Tema 2 - Periféricos y Almacenamiento</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema3/">Tema 3 - Representación de la Información</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema4/">Tema 4 - Sistemas Operativos Generales</a>
+                  </li>
+                  <li class="toctree-l1 current"><a class="reference internal current" href="#">Tema 5 - Administración de Windows</a>
+    <ul class="current">
+    <li class="toctree-l2"><a class="reference internal" href="#1-sistemas-operativos-conceptos-generales">1. SISTEMAS OPERATIVOS: CONCEPTOS GENERALES</a>
+        <ul>
+    <li class="toctree-l3"><a class="reference internal" href="#11-objetivos-principales-de-un-so">1.1. Objetivos Principales de un SO</a>
+    </li>
+        </ul>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#2-componentes-funcionales-y-estructura">2. COMPONENTES FUNCIONALES Y ESTRUCTURA</a>
+        <ul>
+    <li class="toctree-l3"><a class="reference internal" href="#21-el-nucleo-kernel">2.1. El Núcleo (Kernel)</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#22-otros-componentes-funcionales">2.2. Otros Componentes Funcionales</a>
+    </li>
+        </ul>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#3-gestion-de-procesos">3. GESTIÓN DE PROCESOS</a>
+        <ul>
+    <li class="toctree-l3"><a class="reference internal" href="#31-el-bloque-de-control-de-proceso-pcb">3.1. El Bloque de Control de Proceso (PCB)</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#32-estados-de-un-proceso">3.2. Estados de un Proceso</a>
+    </li>
+        </ul>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#4-algoritmos-de-planificacion-de-procesos-scheduling">4. ALGORITMOS DE PLANIFICACIÓN DE PROCESOS (SCHEDULING)</a>
+        <ul>
+    <li class="toctree-l3"><a class="reference internal" href="#41-principales-algoritmos-de-planificacion">4.1. Principales Algoritmos de Planificación</a>
+    </li>
+        </ul>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#5-multiprogramacion-multitarea-y-concurrencia">5. MULTIPROGRAMACIÓN, MULTITAREA Y CONCURRENCIA</a>
+        <ul>
+    <li class="toctree-l3"><a class="reference internal" href="#51-multiprogramacion-multiprogramming">5.1. Multiprogramación (Multiprogramming)</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#52-multitarea-multitasking-time-sharing">5.2. Multitarea (Multitasking / Time-Sharing)</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#53-concurrencia-concurrency">5.3. Concurrencia (Concurrency)</a>
+    </li>
+        </ul>
+    </li>
+    </ul>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema6/">Tema 6 - Administración de Linux</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema7/">Tema 7 - Conceptos de Bases de Datos</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema8/">Tema 8 - Sistemas Gestores de Bases de Datos</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema9/">Tema 9 - Ingeniería del Software</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema10/">Tema 10 - Lenguajes de Programación</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema11/">Tema 11 - Accesibilidad y Usabilidad Web</a>
+                  </li>
+              </ul>
+              <p class="caption"><span class="caption-text">Bloque Específico - Ofimática, Redes y Seguridad</span></p>
+              <ul>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema12/">Tema 12 - Herramientas Colaborativas M365</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema13/">Tema 13 - Ofimática y Configuración Outlook</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema14/">Tema 14 - Lenguaje SQL y SGBDR</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema15/">Tema 15 - Normativas Hardware y Compra Verde</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema16/">Tema 16 - Seguridad Endpoint y Malware</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema17/">Tema 17 - Seguridad Perimetral y VPN</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema18/">Tema 18 - Arquitectura Web y Protocolos HTTP</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema19/">Tema 19 - Direccionamiento IPv4 e IPv6</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema20/">Tema 20 - Redes LAN y Estándares IEEE 802</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema21/">Tema 21 - Redes WLAN y Seguridad 802.11</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema22/">Tema 22 - Criptografía y Certificados Digitales</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema23/">Tema 23 - Interoperabilidad y Red SARA</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema24/">Tema 24 - Esquema Nacional de Seguridad (ENS)</a>
+                  </li>
+              </ul>
+              <p class="caption"><span class="caption-text">Bloque Común - Legislación</span></p>
+              <ul>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema25/">Tema 25 - Estatuto Autonomía y Junta de Extremadura</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema26/">Tema 26 - Ley de Función Pública</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema27/">Tema 27 - Ley 39/2015 (Procedimiento Administrativo)</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema28/">Tema 28 - Ley 40/2015 (Régimen del Sector Público)</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema29/">Tema 29 - Protección de Datos (RGPD y LOPDGDD)</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema30/">Tema 30 - Políticas de Igualdad y PRL</a>
+                  </li>
+              </ul>
+      </div>
+    </div>
+    </nav>
+
+    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap">
+      <nav class="wy-nav-top" role="navigation" aria-label="Mobile navigation menu">
+          <i data-toggle="wy-nav-top" class="fa fa-bars"></i>
+          <a href="..">Temario Operador de Informática C1</a>
+        
+      </nav>
+      <div class="wy-nav-content">
+        <div class="rst-content"><div role="navigation" aria-label="breadcrumbs navigation">
+  <ul class="wy-breadcrumbs">
+    <li><a href=".." class="icon icon-home" aria-label="Docs"></a></li>
+          <li class="breadcrumb-item">Bloque Específico - Arquitectura, Sistemas y BBDD</li>
+      <li class="breadcrumb-item active">Tema 5 - Administración de Windows</li>
+    <li class="wy-breadcrumbs-aside">
+    </li>
+  </ul>
+  <hr/>
+</div>
+          <div role="main" class="document" itemscope="itemscope" itemtype="http://schema.org/Article">
+            <div class="section" itemprop="articleBody">
+              
+                <h1 id="tema-5-sistemas-operativos-conceptos-generales-componentes-funcionales-y-estructura-gestion-de-procesos-algoritmos-de-planificacion-de-procesos-concurrencia-multitarea-multiprogramacion">TEMA 5: SISTEMAS OPERATIVOS. CONCEPTOS GENERALES. COMPONENTES FUNCIONALES Y ESTRUCTURA. GESTIÓN DE PROCESOS. ALGORITMOS DE PLANIFICACIÓN DE PROCESOS. CONCURRENCIA. MULTITAREA. MULTIPROGRAMACIÓN</h1>
+<hr />
+<h2 id="1-sistemas-operativos-conceptos-generales">1. SISTEMAS OPERATIVOS: CONCEPTOS GENERALES</h2>
+<p>Un <strong>Sistema Operativo (SO)</strong> es el software base o de sistema que actúa como intermediario (interfaz) entre el hardware del ordenador y los programas de usuario. Su propósito principal es proporcionar un entorno en el cual el usuario pueda ejecutar programas de manera cómoda y eficiente, ocultando la complejidad del hardware subyacente.</p>
+<h3 id="11-objetivos-principales-de-un-so">1.1. Objetivos Principales de un SO</h3>
+<ol>
+<li><strong>Abstracción (Máquina Extendida/Virtual):</strong> Oculta al programador y al usuario los detalles de bajo nivel del hardware (como el funcionamiento exacto de un disco duro o la gestión de la memoria física), ofreciendo un conjunto de instrucciones y llamadas al sistema (System Calls) mucho más sencillas y seguras de utilizar.</li>
+<li><strong>Gestión de Recursos:</strong> Actúa como un árbitro que asigna de forma justa y eficiente los recursos limitados del sistema (tiempo de CPU, espacio en memoria RAM, acceso a periféricos de E/S y almacenamiento) a los diferentes programas y usuarios que compiten por ellos.</li>
+<li><strong>Seguridad y Protección:</strong> Garantiza que un programa defectuoso o malintencionado no pueda interferir con otros programas en ejecución, ni acceder a áreas de memoria que no le corresponden, ni dañar el propio sistema operativo.</li>
+</ol>
+<hr />
+<h2 id="2-componentes-funcionales-y-estructura">2. COMPONENTES FUNCIONALES Y ESTRUCTURA</h2>
+<p>Un sistema operativo moderno no es un bloque monolítico, sino que está compuesto por varios módulos o componentes lógicos que trabajan de forma conjunta.</p>
+<h3 id="21-el-nucleo-kernel">2.1. El Núcleo (Kernel)</h3>
+<p>Es el componente central y más crítico del sistema operativo. Es la parte del software que se carga primero en la memoria RAM durante el arranque y permanece allí hasta que el equipo se apaga. Tiene <strong>control total y absoluto</strong> sobre todo lo que ocurre en el sistema.</p>
+<p><strong>Tipos de diseño de Kernel:</strong></p>
+<ul>
+<li><strong>Kernel Monolítico:</strong> Todo el sistema operativo (gestión de memoria, sistema de archivos, drivers de dispositivos) se ejecuta en el mismo espacio de memoria (modo núcleo). Es muy rápido, pero si un componente falla (ej. un driver gráfico), todo el sistema puede colapsar (Kernel Panic / BSoD). <em>Ejemplos: Linux, MS-DOS.</em></li>
+<li><strong>Microkernel:</strong> Solo las funciones más elementales (comunicación entre procesos, gestión básica de memoria) se ejecutan en modo núcleo. El resto de servicios (sistemas de archivos, drivers) se ejecutan como procesos normales en "modo usuario". Es más seguro y estable (si un driver falla, solo se reinicia ese proceso), pero la comunicación constante entre el modo usuario y el modo núcleo añade sobrecarga (overhead) y lentitud. <em>Ejemplo: QNX.</em></li>
+<li><strong>Kernel Híbrido:</strong> Un compromiso entre ambos. Mantiene muchos servicios en el espacio del núcleo para ganar velocidad, pero estructurados de forma modular. <em>Ejemplos: Windows NT (el corazón de Windows 10/11) y macOS (XNU/Darwin).</em></li>
+</ul>
+<h3 id="22-otros-componentes-funcionales">2.2. Otros Componentes Funcionales</h3>
+<ul>
+<li><strong>Gestor de Memoria Principal:</strong> Administra la RAM. Decide qué procesos se cargan en memoria, rastrea qué partes de la memoria están en uso y cuáles están libres, y gestiona la <strong>memoria virtual</strong> (haciendo creer a los programas que hay más memoria disponible de la que físicamente existe, usando el disco duro como apoyo - <em>Paginación/Swapping</em>).</li>
+<li><strong>Gestor de Entrada/Salida (E/S):</strong> Oculta las peculiaridades de cada dispositivo de hardware a través de los <strong>Controladores de Dispositivo (Drivers)</strong>. Proporciona una interfaz estándar para que los programas lean o escriban datos sin saber si están usando un disco SATA, un SSD NVMe o un pendrive USB.</li>
+<li><strong>Sistema de Archivos (File System):</strong> Organiza el almacenamiento secundario en estructuras lógicas comprensibles para el ser humano (archivos y directorios/carpetas). Gestiona los permisos de acceso y el espacio libre. <em>(Ejemplos: NTFS en Windows, ext4/XFS en Linux).</em></li>
+<li><strong>Intérprete de Comandos (Shell):</strong> Es la interfaz de usuario. Puede ser de línea de comandos (CLI, como Bash en Linux o PowerShell en Windows) o una Interfaz Gráfica de Usuario (GUI, como el Explorador de Windows o el entorno GNOME en Linux).</li>
+</ul>
+<hr />
+<h2 id="3-gestion-de-procesos">3. GESTIÓN DE PROCESOS</h2>
+<p>Un <strong>proceso</strong> se define formalmente como <strong>un programa en ejecución</strong>.</p>
+<p>Es vital entender la diferencia:</p>
+<ul>
+<li>Un <strong>programa</strong> es una entidad pasiva (un archivo ejecutable almacenado en el disco duro, compuesto por código e instrucciones).</li>
+<li>Un <strong>proceso</strong> es una entidad activa. Ocurre cuando el programa se carga en la memoria RAM y comienza a ejecutarse. Un proceso requiere recursos: tiempo de CPU, memoria, archivos abiertos y dispositivos de E/S.</li>
+</ul>
+<h3 id="31-el-bloque-de-control-de-proceso-pcb">3.1. El Bloque de Control de Proceso (PCB)</h3>
+<p>El sistema operativo necesita mantener un seguimiento de todos los procesos. Para ello, crea una estructura de datos en la memoria llamada <strong>PCB (Process Control Block)</strong> por cada proceso activo. El PCB contiene información crítica:</p>
+<ul>
+<li><strong>Identificador del proceso (PID):</strong> Un número único.</li>
+<li><strong>Estado del proceso:</strong> (Nuevo, Preparado, En ejecución, Bloqueado, Terminado).</li>
+<li><strong>Contador de Programa (Program Counter):</strong> Indica la dirección de memoria de la <em>siguiente</em> instrucción que debe ejecutar ese proceso.</li>
+<li><strong>Registros de la CPU:</strong> Donde se guardan los datos temporales con los que está operando el proceso al ser interrumpido.</li>
+<li><strong>Información de gestión de memoria y E/S:</strong> Cuánta RAM usa y qué archivos tiene abiertos.</li>
+</ul>
+<h3 id="32-estados-de-un-proceso">3.2. Estados de un Proceso</h3>
+<p>Durante su ciclo de vida, un proceso transita por cinco estados fundamentales:</p>
+<ol>
+<li><strong>Nuevo (New):</strong> El proceso está siendo creado (se está reservando memoria y creando su PCB).</li>
+<li><strong>Preparado (Ready):</strong> El proceso está cargado en la memoria RAM y tiene todo lo que necesita para ejecutarse, <em>excepto la CPU</em>. Está esperando en una "cola de preparados" a que el planificador del SO le asigne su turno.</li>
+<li><strong>En Ejecución (Running):</strong> Las instrucciones del proceso están siendo ejecutadas físicamente por la CPU en este preciso instante. (En un procesador de un solo núcleo, solo puede haber <em>un</em> proceso en estado Running a la vez).</li>
+<li><strong>Bloqueado o En Espera (Blocked / Waiting):</strong> El proceso no puede continuar su ejecución porque está esperando que ocurra un evento externo. Por ejemplo: esperando a que el usuario pulse una tecla, o esperando a que el disco duro termine de leer un archivo. Mientras está bloqueado, el SO le quita la CPU y se la da a otro proceso de la cola de Preparados.</li>
+<li><strong>Terminado (Terminated):</strong> El proceso ha finalizado su ejecución (con éxito o por un error). El SO libera su memoria y destruye su PCB.</li>
+</ol>
+<hr />
+<h2 id="4-algoritmos-de-planificacion-de-procesos-scheduling">4. ALGORITMOS DE PLANIFICACIÓN DE PROCESOS (SCHEDULING)</h2>
+<p>El <strong>Planificador (Scheduler)</strong> es la parte del SO (específicamente del Kernel) encargada de decidir qué proceso de la cola de "Preparados" debe pasar al estado "En Ejecución" para usar la CPU.</p>
+<p>Existen dos filosofías principales de planificación:</p>
+<ul>
+<li><strong>No Apropiativa (Non-Preemptive):</strong> Una vez que el SO le da la CPU a un proceso, este no la suelta hasta que termina voluntariamente o se bloquea por una operación de E/S.</li>
+<li><strong>Apropiativa (Preemptive):</strong> El SO puede interrumpir a la fuerza a un proceso que se está ejecutando (por ejemplo, si se le acaba su tiempo asignado o si llega un proceso más urgente) y devolverlo a la cola de Preparados. Esto es imprescindible en los sistemas modernos.</li>
+</ul>
+<h3 id="41-principales-algoritmos-de-planificacion">4.1. Principales Algoritmos de Planificación</h3>
+<ol>
+<li>
+<p><strong>FCFS (First-Come, First-Served) / FIFO (First-In, First-Out):</strong></p>
+<ul>
+<li><em>Funcionamiento:</em> El primer proceso en llegar a la cola de Preparados es el primero en usar la CPU. Es <strong>no apropiativo</strong>.</li>
+<li><em>Problema:</em> Sufre el "Efecto Convoy". Si un proceso muy largo llega el primero, todos los procesos cortos que llegan después tienen que esperar muchísimo tiempo, reduciendo drásticamente la interactividad del sistema.</li>
+</ul>
+</li>
+<li>
+<p><strong>SJF (Shortest Job First - El Trabajo Más Corto Primero):</strong></p>
+<ul>
+<li><em>Funcionamiento:</em> El planificador evalúa a todos los procesos en la cola de Preparados y le da la CPU al que se estima que necesitará <em>menos</em> tiempo para terminar su ráfaga de CPU.</li>
+<li><em>Ventaja:</em> Es matemáticamente el algoritmo óptimo para minimizar el tiempo de espera promedio de todos los procesos.</li>
+<li><em>Problema:</em> Causa <strong>Inanición (Starvation)</strong>. Si no paran de llegar procesos cortos, un proceso largo podría quedarse esperando eternamente en la cola sin llegar a ejecutarse nunca.</li>
+</ul>
+</li>
+<li>
+<p><strong>Round Robin (RR - Turno Rotatorio):</strong></p>
+<ul>
+<li><em>Funcionamiento:</em> Es el algoritmo <strong>apropiativo</strong> estándar para sistemas de tiempo compartido (como Windows o Linux). El SO asigna a cada proceso un intervalo de tiempo de CPU muy pequeño y fijo, llamado <strong>Quantum</strong> (o Cuanto), que suele durar unos pocos milisegundos (ej. 10 a 100 ms).</li>
+<li>Si el proceso no ha terminado cuando se agota su quantum, el SO genera una interrupción de reloj, le quita la CPU a la fuerza (esto se llama <strong>Cambio de Contexto</strong>) y lo manda al final de la cola de Preparados. Luego le da la CPU al siguiente proceso de la cola durante otro quantum.</li>
+<li><em>Ventaja:</em> Garantiza que todos los procesos avancen y proporciona una excelente respuesta interactiva al usuario.</li>
+</ul>
+</li>
+<li>
+<p><strong>Planificación por Prioridades:</strong></p>
+<ul>
+<li><em>Funcionamiento:</em> A cada proceso se le asigna un número que representa su prioridad. El SO siempre elige de la cola de Preparados al proceso con la prioridad más alta. Puede ser apropiativo o no apropiativo.</li>
+<li><em>Problema:</em> También sufre de Inanición para los procesos de baja prioridad. Para solucionarlo, los SO modernos usan una técnica llamada <strong>Envejecimiento (Aging)</strong>: si un proceso lleva mucho tiempo esperando en la cola, el SO le va subiendo artificialmente su prioridad poco a poco, hasta que se asegura de que sea atendido.</li>
+</ul>
+</li>
+</ol>
+<hr />
+<h2 id="5-multiprogramacion-multitarea-y-concurrencia">5. MULTIPROGRAMACIÓN, MULTITAREA Y CONCURRENCIA</h2>
+<p>Aunque a menudo se usan como sinónimos en el lenguaje coloquial, estos conceptos representan diferentes niveles de evolución en el diseño de los Sistemas Operativos.</p>
+<h3 id="51-multiprogramacion-multiprogramming">5.1. Multiprogramación (Multiprogramming)</h3>
+<p>Es el concepto base. Nació en la época de los grandes <em>mainframes</em> para solucionar un problema económico: la CPU era muy cara y pasaba la mayor parte del tiempo inactiva esperando a que los lentísimos dispositivos de Entrada/Salida terminaran sus tareas.</p>
+<ul>
+<li><strong>Definición:</strong> Es la capacidad del SO de mantener <strong>varios programas cargados en la memoria principal al mismo tiempo</strong>.</li>
+<li><strong>Funcionamiento:</strong> La CPU ejecuta el Programa A. Si el Programa A necesita leer un dato del disco duro (una operación muy lenta que lo hace pasar a estado Bloqueado), el SO, en lugar de dejar la CPU inactiva esperando, le quita la CPU al Programa A y se la da al Programa B. El objetivo puro de la multiprogramación es <strong>maximizar el uso de la CPU</strong> para que nunca esté ociosa.</li>
+</ul>
+<h3 id="52-multitarea-multitasking-time-sharing">5.2. Multitarea (Multitasking / Time-Sharing)</h3>
+<p>Es una extensión lógica de la multiprogramación, pero enfocada en la experiencia del usuario, no solo en la eficiencia de la máquina.</p>
+<ul>
+<li><strong>Definición:</strong> Es la capacidad del sistema de ejecutar aparentemente varios procesos "al mismo tiempo", permitiendo que los usuarios interactúen con ellos.</li>
+<li><strong>Funcionamiento:</strong> Utiliza un algoritmo de planificación <strong>Round Robin</strong>. La CPU cambia de un proceso a otro a una velocidad extrema (cada pocos milisegundos, al agotar el <em>quantum</em>). Este cambio de contexto es tan rápido que el ojo humano no lo percibe, creando la <strong>ilusión de paralelismo</strong>.</li>
+<li><em>Nota:</em> En un procesador clásico de un solo núcleo, la multitarea es una ilusión; los programas no se ejecutan físicamente a la vez, sino que se alternan muy rápidamente.</li>
+</ul>
+<h3 id="53-concurrencia-concurrency">5.3. Concurrencia (Concurrency)</h3>
+<p>La concurrencia es un concepto más abstracto y amplio de la ingeniería de software.</p>
+<ul>
+<li><strong>Definición:</strong> Ocurre cuando dos o más procesos (o hilos/threads dentro de un mismo proceso) avanzan en su ejecución durante el mismo intervalo de tiempo, y <strong>comparten los mismos recursos del sistema</strong> (memoria, archivos, variables).</li>
+<li><strong>El Problema de la Concurrencia:</strong> Dado que varios procesos interactúan, si dos procesos intentan modificar el mismo dato en la memoria RAM exactamente al mismo instante, se produce una condición de carrera (Race Condition), corrompiendo la información.</li>
+<li><strong>Solución:</strong> Los sistemas operativos proporcionan mecanismos de <strong>Sincronización</strong> (como Semáforos, Mutex o Monitores) para asegurar la "exclusión mutua". Esto garantiza que si el Proceso A está usando un recurso crítico compartido, el Proceso B tenga que esperar a que A termine antes de poder tocarlo.</li>
+</ul>
+              
+            </div>
+          </div><footer>
+    <div class="rst-footer-buttons" role="navigation" aria-label="Footer Navigation">
+        <a href="../Tema4/" class="btn btn-neutral float-left" title="Tema 4 - Sistemas Operativos Generales"><span class="icon icon-circle-arrow-left"></span> Previous</a>
+        <a href="../Tema6/" class="btn btn-neutral float-right" title="Tema 6 - Administración de Linux">Next <span class="icon icon-circle-arrow-right"></span></a>
+    </div>
+
+  <hr/>
+
+  <div role="contentinfo">
+    <!-- Copyright etc -->
+  </div>
+
+  Built with <a href="https://www.mkdocs.org/">MkDocs</a> using a <a href="https://github.com/readthedocs/sphinx_rtd_theme">theme</a> provided by <a href="https://readthedocs.org">Read the Docs</a>.
+</footer>
+          
+        </div>
+      </div>
+
+    </section>
+
+  </div>
+
+  <div class="rst-versions" role="note" aria-label="Versions">
+  <span class="rst-current-version" data-toggle="rst-current-version">
+    
+    
+      <span><a href="../Tema4/" style="color: #fcfcfc">&laquo; Previous</a></span>
+    
+    
+      <span><a href="../Tema6/" style="color: #fcfcfc">Next &raquo;</a></span>
+    
+  </span>
+</div>
+    <script src="../js/jquery-3.6.0.min.js"></script>
+    <script>var base_url = "..";</script>
+    <script src="../js/theme_extra.js"></script>
+    <script src="../js/theme.js"></script>
+      <script src="../search/main.js"></script>
+    <script>
+        jQuery(function () {
+            SphinxRtdTheme.Navigation.enable(true);
+        });
+    </script>
+
+</body>
+</html>

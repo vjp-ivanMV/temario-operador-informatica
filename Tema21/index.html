@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html class="writer-html5" lang="en" >
+<head>
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+      <link rel="shortcut icon" href="../img/favicon.ico" />
+    <title>Tema 21 - Redes WLAN y Seguridad 802.11 - Temario Operador de Informática C1</title>
+    <link rel="stylesheet" href="../css/theme.css" />
+    <link rel="stylesheet" href="../css/theme_extra.css" />
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/styles/github.min.css" />
+    
+      <script>
+        // Current page data
+        var mkdocs_page_name = "Tema 21 - Redes WLAN y Seguridad 802.11";
+        var mkdocs_page_input_path = "Tema21.md";
+        var mkdocs_page_url = null;
+      </script>
+    
+    <!--[if lt IE 9]>
+      <script src="../js/html5shiv.min.js"></script>
+    <![endif]-->
+      <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/highlight.min.js"></script>
+      <script>hljs.highlightAll();</script> 
+</head>
+
+<body class="wy-body-for-nav" role="document">
+
+  <div class="wy-grid-for-nav">
+    <nav data-toggle="wy-nav-shift" class="wy-nav-side stickynav">
+    <div class="wy-side-scroll">
+      <div class="wy-side-nav-search">
+          <a href=".." class="icon icon-home"> Temario Operador de Informática C1
+        </a><div role="search">
+  <form id ="rtd-search-form" class="wy-form" action="../search.html" method="get">
+      <input type="text" name="q" placeholder="Search docs" aria-label="Search docs" title="Type search term here" />
+  </form>
+</div>
+      </div>
+
+      <div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="Navigation menu">
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="..">Inicio</a>
+                </li>
+              </ul>
+              <p class="caption"><span class="caption-text">Bloque Específico - Arquitectura, Sistemas y BBDD</span></p>
+              <ul>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema1/">Tema 1 - Arquitectura de Ordenadores</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema2/">Tema 2 - Periféricos y Almacenamiento</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema3/">Tema 3 - Representación de la Información</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema4/">Tema 4 - Sistemas Operativos Generales</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema5/">Tema 5 - Administración de Windows</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema6/">Tema 6 - Administración de Linux</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema7/">Tema 7 - Conceptos de Bases de Datos</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema8/">Tema 8 - Sistemas Gestores de Bases de Datos</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema9/">Tema 9 - Ingeniería del Software</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema10/">Tema 10 - Lenguajes de Programación</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema11/">Tema 11 - Accesibilidad y Usabilidad Web</a>
+                  </li>
+              </ul>
+              <p class="caption"><span class="caption-text">Bloque Específico - Ofimática, Redes y Seguridad</span></p>
+              <ul class="current">
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema12/">Tema 12 - Herramientas Colaborativas M365</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema13/">Tema 13 - Ofimática y Configuración Outlook</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema14/">Tema 14 - Lenguaje SQL y SGBDR</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema15/">Tema 15 - Normativas Hardware y Compra Verde</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema16/">Tema 16 - Seguridad Endpoint y Malware</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema17/">Tema 17 - Seguridad Perimetral y VPN</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema18/">Tema 18 - Arquitectura Web y Protocolos HTTP</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema19/">Tema 19 - Direccionamiento IPv4 e IPv6</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema20/">Tema 20 - Redes LAN y Estándares IEEE 802</a>
+                  </li>
+                  <li class="toctree-l1 current"><a class="reference internal current" href="#">Tema 21 - Redes WLAN y Seguridad 802.11</a>
+    <ul class="current">
+    <li class="toctree-l2"><a class="reference internal" href="#1-introduccion-y-tecnicas-de-transmision">1. INTRODUCCIÓN Y TÉCNICAS DE TRANSMISIÓN</a>
+        <ul>
+    <li class="toctree-l3"><a class="reference internal" href="#11-tecnicas-de-transmision-de-espectro-ensanchado">1.1. Técnicas de Transmisión de Espectro Ensanchado</a>
+    </li>
+        </ul>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#2-evolucion-de-los-estandares-ieee-80211">2. EVOLUCIÓN DE LOS ESTÁNDARES IEEE 802.11</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#3-dispositivos-de-interconexion">3. DISPOSITIVOS DE INTERCONEXIÓN</a>
+        <ul>
+    <li class="toctree-l3"><a class="reference internal" href="#31-estaciones-inalambricas-sta">3.1. Estaciones Inalámbricas (STA)</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#32-puntos-de-acceso-ap-access-point">3.2. Puntos de Acceso (AP - Access Point)</a>
+    </li>
+        </ul>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#4-topologias-80211">4. TOPOLOGÍAS 802.11</a>
+        <ul>
+    <li class="toctree-l3"><a class="reference internal" href="#41-ibss-independent-basic-service-set-modo-ad-hoc">4.1. IBSS (Independent Basic Service Set) / Modo Ad-Hoc</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#42-bss-basic-service-set-modo-infraestructura">4.2. BSS (Basic Service Set) / Modo Infraestructura</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#43-ess-extended-service-set">4.3. ESS (Extended Service Set)</a>
+    </li>
+        </ul>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#5-seguridad-en-redes-inalambricas">5. SEGURIDAD EN REDES INALÁMBRICAS</a>
+        <ul>
+    <li class="toctree-l3"><a class="reference internal" href="#51-wep-y-wpa-obsolescencia">5.1. WEP y WPA (Obsolescencia)</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#52-wpa2-el-estandar-dominante">5.2. WPA2 (El estándar dominante)</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#53-wpa3-el-futuro">5.3. WPA3 (El futuro)</a>
+    </li>
+        </ul>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#6-autenticacion-8021x-modo-enterprise">6. AUTENTICACIÓN 802.1X (MODO ENTERPRISE)</a>
+        <ul>
+    <li class="toctree-l3"><a class="reference internal" href="#61-componentes-de-la-arquitectura-8021x">6.1. Componentes de la Arquitectura 802.1X</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#62-protocolo-eap-extensible-authentication-protocol">6.2. Protocolo EAP (Extensible Authentication Protocol)</a>
+    </li>
+        </ul>
+    </li>
+    </ul>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema22/">Tema 22 - Criptografía y Certificados Digitales</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema23/">Tema 23 - Interoperabilidad y Red SARA</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema24/">Tema 24 - Esquema Nacional de Seguridad (ENS)</a>
+                  </li>
+              </ul>
+              <p class="caption"><span class="caption-text">Bloque Común - Legislación</span></p>
+              <ul>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema25/">Tema 25 - Estatuto Autonomía y Junta de Extremadura</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema26/">Tema 26 - Ley de Función Pública</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema27/">Tema 27 - Ley 39/2015 (Procedimiento Administrativo)</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema28/">Tema 28 - Ley 40/2015 (Régimen del Sector Público)</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema29/">Tema 29 - Protección de Datos (RGPD y LOPDGDD)</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema30/">Tema 30 - Políticas de Igualdad y PRL</a>
+                  </li>
+              </ul>
+      </div>
+    </div>
+    </nav>
+
+    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap">
+      <nav class="wy-nav-top" role="navigation" aria-label="Mobile navigation menu">
+          <i data-toggle="wy-nav-top" class="fa fa-bars"></i>
+          <a href="..">Temario Operador de Informática C1</a>
+        
+      </nav>
+      <div class="wy-nav-content">
+        <div class="rst-content"><div role="navigation" aria-label="breadcrumbs navigation">
+  <ul class="wy-breadcrumbs">
+    <li><a href=".." class="icon icon-home" aria-label="Docs"></a></li>
+          <li class="breadcrumb-item">Bloque Específico - Ofimática, Redes y Seguridad</li>
+      <li class="breadcrumb-item active">Tema 21 - Redes WLAN y Seguridad 802.11</li>
+    <li class="wy-breadcrumbs-aside">
+    </li>
+  </ul>
+  <hr/>
+</div>
+          <div role="main" class="document" itemscope="itemscope" itemtype="http://schema.org/Article">
+            <div class="section" itemprop="articleBody">
+              
+                <h1 id="tema-21-redes-inalambricas-ieee-80211-estandares-tecnicas-de-transmision-dispositivos-de-interconexion-topologias-seguridad-autenticacion-8021x">TEMA 21: REDES INALÁMBRICAS IEEE 802.11: ESTÁNDARES. TÉCNICAS DE TRANSMISIÓN. DISPOSITIVOS DE INTERCONEXIÓN. TOPOLOGÍAS. SEGURIDAD, AUTENTICACIÓN 802.1X</h1>
+<hr />
+<h2 id="1-introduccion-y-tecnicas-de-transmision">1. INTRODUCCIÓN Y TÉCNICAS DE TRANSMISIÓN</h2>
+<p>Las redes inalámbricas de área local (WLAN) utilizan ondas de radiofrecuencia (RF) o infrarrojos para transmitir datos por el aire, eliminando la necesidad de cableado físico. El estándar <strong>IEEE 802.11</strong>, comercialmente conocido como <strong>Wi-Fi</strong>, opera en las bandas de frecuencia ISM (Industrial, Scientific, and Medical) que no requieren licencia: principalmente <strong>2.4 GHz</strong>, <strong>5 GHz</strong> y, más recientemente, <strong>6 GHz</strong>.</p>
+<h3 id="11-tecnicas-de-transmision-de-espectro-ensanchado">1.1. Técnicas de Transmisión de Espectro Ensanchado</h3>
+<p>Para evitar interferencias y solapamientos en frecuencias públicas, 802.11 utiliza técnicas complejas de modulación a nivel de la Capa Física (Capa 1 del modelo OSI):</p>
+<ul>
+<li><strong>DSSS (Direct Sequence Spread Spectrum):</strong> Usado en los primeros estándares (802.11b). Multiplica los datos por un código de "ruido" de banda ancha (código Barker). Es muy resistente a las interferencias, pero ineficiente en cuanto a velocidad.</li>
+<li><strong>OFDM (Orthogonal Frequency-Division Multiplexing):</strong> Es la tecnología base desde 802.11a/g hasta la actualidad. Divide el canal de transmisión de radio en múltiples subportadoras más pequeñas y estrechas que transmiten datos simultáneamente en frecuencias "ortogonales" (matemáticamente perpendiculares) para que no interfieran entre sí.</li>
+<li><strong>MIMO (Multiple Input, Multiple Output):</strong> Introducido en 802.11n. Utiliza múltiples antenas tanto en el emisor (AP) como en el receptor (Cliente) para aprovechar un fenómeno físico llamado <em>propagación multitrayecto</em> (los rebotes de las ondas en las paredes). Permite enviar flujos de datos espaciales paralelos, multiplicando el ancho de banda.</li>
+<li><strong>MU-MIMO (Multi-User MIMO):</strong> Introducido en 802.11ac Wave 2. Permite al Punto de Acceso transmitir flujos de datos a <em>múltiples clientes de forma simultánea</em> (en lugar de tener que atenderlos uno a uno en microsegundos), mejorando drásticamente el rendimiento en redes muy congestionadas.</li>
+</ul>
+<hr />
+<h2 id="2-evolucion-de-los-estandares-ieee-80211">2. EVOLUCIÓN DE LOS ESTÁNDARES IEEE 802.11</h2>
+<p>Para el examen, es imprescindible dominar las características de cada enmienda del estándar y su nomenclatura comercial.</p>
+<ul>
+<li><strong>802.11b (Wi-Fi 1 - 1999):</strong> Opera solo en la banda de <strong>2.4 GHz</strong>. Velocidad teórica máxima de <strong>11 Mbps</strong>. Modulación DSSS.</li>
+<li><strong>802.11a (Wi-Fi 2 - 1999):</strong> Opera en la banda de <strong>5 GHz</strong>. Velocidad teórica de <strong>54 Mbps</strong>. Fue el primero en usar modulación OFDM. Al usar 5 GHz, tiene menor alcance físico que la norma 'b' pero no sufre las interferencias de microondas o Bluetooth.</li>
+<li><strong>802.11g (Wi-Fi 3 - 2003):</strong> Opera en <strong>2.4 GHz</strong>. Velocidad de <strong>54 Mbps</strong>. Introduce OFDM en 2.4 GHz. Es retrocompatible con 802.11b.</li>
+<li><strong>802.11n (Wi-Fi 4 - 2009):</strong> Opera simultáneamente en <strong>2.4 GHz y 5 GHz</strong>. Velocidad de hasta <strong>600 Mbps</strong>. Hito tecnológico: introduce <strong>MIMO</strong> y la agregación de tramas (MAC).</li>
+<li><strong>802.11ac (Wi-Fi 5 - 2013):</strong> Opera <strong>exclusivamente en 5 GHz</strong>. Alcanza velocidades Gigabit (hasta <strong>6.9 Gbps</strong> teóricos). Introduce modulación 256-QAM, canales más anchos (hasta 160 MHz) y <strong>MU-MIMO</strong> (solo en enlace descendente, AP a Cliente).</li>
+<li><strong>802.11ax (Wi-Fi 6 / 6E - 2019/2020):</strong> Opera en 2.4 GHz, 5 GHz y añade la nueva banda de <strong>6 GHz (Wi-Fi 6E)</strong> para evitar el ruido espectral. Introduce <strong>OFDMA</strong> (asignación dinámica de subportadoras para reducir la latencia en IoT) y modulación 1024-QAM.</li>
+</ul>
+<hr />
+<h2 id="3-dispositivos-de-interconexion">3. DISPOSITIVOS DE INTERCONEXIÓN</h2>
+<p>El hardware que compone una infraestructura WLAN se divide en:</p>
+<h3 id="31-estaciones-inalambricas-sta">3.1. Estaciones Inalámbricas (STA)</h3>
+<p>Cualquier dispositivo que contenga una tarjeta de interfaz de red inalámbrica (NIC/WNIC), como portátiles, smartphones o escáneres PDA.</p>
+<h3 id="32-puntos-de-acceso-ap-access-point">3.2. Puntos de Acceso (AP - Access Point)</h3>
+<p>Es el puente (bridge) de Capa 2 entre la red cableada (Ethernet 802.3) y la red inalámbrica (802.11). Transforma las tramas de radiofrecuencia en tramas eléctricas para el switch.</p>
+<ul>
+<li><strong>APs Autónomos (Fat AP):</strong> Cada AP opera de manera independiente. Toda la configuración (SSID, contraseñas, canales, potencia de radio) se realiza localmente en el propio dispositivo. Útiles en despliegues muy pequeños, pero inmanejables en un edificio administrativo con decenas de equipos.</li>
+<li><strong>APs Ligeros (Lightweight APs / Thin APs):</strong> No tienen inteligencia propia de red. Delegan todo el procesamiento de seguridad y gestión en un equipo central llamado <strong>WLC (Wireless LAN Controller)</strong> mediante el protocolo CAPWAP o LWAPP. El WLC gestiona automáticamente el canal y la potencia de todos los APs del edificio para minimizar las interferencias y gestionar el balanceo de carga.</li>
+</ul>
+<hr />
+<h2 id="4-topologias-80211">4. TOPOLOGÍAS 802.11</h2>
+<p>El estándar define cómo se organizan las estaciones (STA) para comunicarse.</p>
+<h3 id="41-ibss-independent-basic-service-set-modo-ad-hoc">4.1. IBSS (Independent Basic Service Set) / Modo Ad-Hoc</h3>
+<p>Las estaciones se conectan directamente entre sí sin la intervención de ningún Punto de Acceso (AP) ni router central (Topología Peer-to-Peer). Es útil para transferencias rápidas y temporales de archivos, pero no escala.</p>
+<h3 id="42-bss-basic-service-set-modo-infraestructura">4.2. BSS (Basic Service Set) / Modo Infraestructura</h3>
+<p>Es la célula fundamental de las redes Wi-Fi. Compuesta por <strong>un Punto de Acceso (AP)</strong> y todas las estaciones asociadas a él.</p>
+<ul>
+<li>El AP actúa como coordinador central. Todo el tráfico, incluso si el PC-A quiere enviar un archivo al PC-B (estando ambos conectados a la misma red Wi-Fi), debe pasar obligatoriamente a través del AP.</li>
+<li><strong>BSSID (Basic Service Set Identifier):</strong> Es la dirección MAC real de la antena del Punto de Acceso que da servicio a esa red.</li>
+</ul>
+<h3 id="43-ess-extended-service-set">4.3. ESS (Extended Service Set)</h3>
+<p>Diseñado para cubrir grandes áreas (ej. una facultad o un hospital). Consiste en <strong>dos o más BSS conectados entre sí a través de un Sistema de Distribución (DS)</strong>, que habitualmente es la red LAN cableada Ethernet de la organización.</p>
+<ul>
+<li>Todos los Puntos de Acceso emiten el mismo nombre de red o <strong>SSID (Service Set Identifier)</strong>, como por ejemplo "WIFI_JUNTA".</li>
+<li><strong>Roaming (Itinerancia):</strong> Permite que un usuario camine por el edificio con su portátil y su conexión "salte" automáticamente de un Punto de Acceso a otro sin perder la conectividad ni tener que volver a autenticarse.</li>
+</ul>
+<hr />
+<h2 id="5-seguridad-en-redes-inalambricas">5. SEGURIDAD EN REDES INALÁMBRICAS</h2>
+<p>El medio inalámbrico es inherentemente inseguro (cualquiera con una antena dentro del rango puede "escuchar" los paquetes en el aire). El estándar 802.11 define protocolos criptográficos para proporcionar a las WLAN un nivel de privacidad equivalente a las redes cableadas.</p>
+<h3 id="51-wep-y-wpa-obsolescencia">5.1. WEP y WPA (Obsolescencia)</h3>
+<ul>
+<li><strong>WEP (Wired Equivalent Privacy):</strong> Algoritmo original del estándar (1999). Utiliza cifrado de flujo RC4. Es vulnerable a ataques de inyección de paquetes porque su vector de inicialización (IV) es muy corto (24 bits) y se reutiliza, permitiendo descifrar la clave en minutos. (Deprecado y prohibido en entornos corporativos).</li>
+<li><strong>WPA (Wi-Fi Protected Access):</strong> Medida transitoria introducida por la Wi-Fi Alliance. Utiliza TKIP, que rota dinámicamente las claves de cifrado, pero mantiene la base matemática de RC4 para ser compatible con hardware antiguo. También vulnerable.</li>
+</ul>
+<h3 id="52-wpa2-el-estandar-dominante">5.2. WPA2 (El estándar dominante)</h3>
+<p>Establecido en la enmienda 802.11i. Implementa el algoritmo de cifrado <strong>AES (Advanced Encryption Standard)</strong> operando en modo <strong>CCMP</strong>, ofreciendo una confidencialidad criptográfica robusta.</p>
+<p>La vulnerabilidad principal de WPA2-Personal (PSK) reside en la captura del <em>4-way handshake</em> (el apretón de manos de 4 vías) durante el proceso de asociación inicial de un cliente. En las auditorías de seguridad física, es una práctica estándar forzar la desautenticación de dispositivos legítimos inyectando tramas de gestión (Deauth frames) para capturar este intercambio o interceptar el PMKID. El uso de herramientas compactas de análisis de radiofrecuencia y módulos de inyección (como las placas <em>WiFi Marauder</em> integradas en herramientas multipropósito para redteaming) permite automatizar esta captura sobre el terreno para su posterior descifrado <em>offline</em> mediante ataques de diccionario o fuerza bruta.</p>
+<h3 id="53-wpa3-el-futuro">5.3. WPA3 (El futuro)</h3>
+<p>Es el estándar de seguridad actual, diseñado para mitigar las debilidades de WPA2 frente a ataques de fuerza bruta offline.</p>
+<ul>
+<li><strong>SAE (Simultaneous Authentication of Equals):</strong> Sustituye al PSK tradicional. Protege contra ataques de diccionario bloqueando el descifrado offline (incluso si la clave es "123456", el atacante no puede extraerla capturando el tráfico pasivo).</li>
+<li><strong>Perfect Forward Secrecy (Secreto Perfecto Hacia Adelante):</strong> Si un atacante descubre hoy la contraseña del Wi-Fi, no podrá utilizarla para descifrar paquetes de datos que hubiera capturado e interceptado en el pasado.</li>
+<li>Utiliza cifrado GCMP de 192 bits en su variante empresarial (WPA3-Enterprise), certificado para uso gubernamental.</li>
+</ul>
+<hr />
+<h2 id="6-autenticacion-8021x-modo-enterprise">6. AUTENTICACIÓN 802.1X (MODO ENTERPRISE)</h2>
+<p>En redes corporativas grandes, compartir una única contraseña de Wi-Fi (WPA2-Personal/PSK) es un grave riesgo de seguridad. Si un empleado es despedido, habría que cambiar la contraseña de todos los equipos del edificio. Para solucionar esto se utiliza el estándar de control de acceso a redes basado en puertos <strong>IEEE 802.1X</strong> (WPA2/WPA3 Enterprise).</p>
+<h3 id="61-componentes-de-la-arquitectura-8021x">6.1. Componentes de la Arquitectura 802.1X</h3>
+<ol>
+<li><strong>Suplicante (Supplicant):</strong> El software cliente en el dispositivo del usuario (ej. Windows 11) que solicita acceso a la red.</li>
+<li><strong>Autenticador (Authenticator):</strong> El dispositivo de red de acceso, generalmente el Punto de Acceso Wi-Fi (o el switch en redes de cable). Actúa como un "portero de discoteca": bloquea todo el tráfico de datos del cliente hasta que verifique su identidad. No procesa las contraseñas, solo las reenvía.</li>
+<li><strong>Servidor de Autenticación (Authentication Server):</strong> El servidor central (habitualmente un <strong>Servidor RADIUS</strong>, como Cisco ISE o FreeRADIUS) conectado al Directorio Activo (AD). Es el único que valida la base de datos de credenciales.</li>
+</ol>
+<h3 id="62-protocolo-eap-extensible-authentication-protocol">6.2. Protocolo EAP (Extensible Authentication Protocol)</h3>
+<p>Es el marco de encapsulación que transporta los métodos de autenticación a través de la red (EAP no es un método de cifrado en sí, es el "sobre" en el que viajan las credenciales).</p>
+<ul>
+<li><strong>PEAP (Protected EAP):</strong> El método más común en AAPP. El servidor RADIUS presenta un certificado digital al cliente para demostrar que es legítimo. A continuación, se crea un túnel cifrado TLS. Dentro de ese túnel seguro, el usuario envía su Nombre de Usuario y Contraseña estándar del Directorio Activo (MSCHAPv2).</li>
+<li><strong>EAP-TLS:</strong> Es el método más seguro existente. No utiliza contraseñas. Requiere el uso de infraestructura de clave pública (PKI). Tanto el servidor RADIUS como el dispositivo del usuario deben presentar <strong>certificados digitales</strong> (instalados previamente vía MDM o GPO). Impide por completo que usuarios no corporativos conecten sus móviles personales a la red de la Administración, ya que carecen del certificado de máquina.</li>
+</ul>
+              
+            </div>
+          </div><footer>
+    <div class="rst-footer-buttons" role="navigation" aria-label="Footer Navigation">
+        <a href="../Tema20/" class="btn btn-neutral float-left" title="Tema 20 - Redes LAN y Estándares IEEE 802"><span class="icon icon-circle-arrow-left"></span> Previous</a>
+        <a href="../Tema22/" class="btn btn-neutral float-right" title="Tema 22 - Criptografía y Certificados Digitales">Next <span class="icon icon-circle-arrow-right"></span></a>
+    </div>
+
+  <hr/>
+
+  <div role="contentinfo">
+    <!-- Copyright etc -->
+  </div>
+
+  Built with <a href="https://www.mkdocs.org/">MkDocs</a> using a <a href="https://github.com/readthedocs/sphinx_rtd_theme">theme</a> provided by <a href="https://readthedocs.org">Read the Docs</a>.
+</footer>
+          
+        </div>
+      </div>
+
+    </section>
+
+  </div>
+
+  <div class="rst-versions" role="note" aria-label="Versions">
+  <span class="rst-current-version" data-toggle="rst-current-version">
+    
+    
+      <span><a href="../Tema20/" style="color: #fcfcfc">&laquo; Previous</a></span>
+    
+    
+      <span><a href="../Tema22/" style="color: #fcfcfc">Next &raquo;</a></span>
+    
+  </span>
+</div>
+    <script src="../js/jquery-3.6.0.min.js"></script>
+    <script>var base_url = "..";</script>
+    <script src="../js/theme_extra.js"></script>
+    <script src="../js/theme.js"></script>
+      <script src="../search/main.js"></script>
+    <script>
+        jQuery(function () {
+            SphinxRtdTheme.Navigation.enable(true);
+        });
+    </script>
+
+</body>
+</html>

@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html class="writer-html5" lang="en" >
+<head>
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+      <link rel="shortcut icon" href="../img/favicon.ico" />
+    <title>Tema 14 - Lenguaje SQL y SGBDR - Temario Operador de Informática C1</title>
+    <link rel="stylesheet" href="../css/theme.css" />
+    <link rel="stylesheet" href="../css/theme_extra.css" />
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/styles/github.min.css" />
+    
+      <script>
+        // Current page data
+        var mkdocs_page_name = "Tema 14 - Lenguaje SQL y SGBDR";
+        var mkdocs_page_input_path = "Tema14.md";
+        var mkdocs_page_url = null;
+      </script>
+    
+    <!--[if lt IE 9]>
+      <script src="../js/html5shiv.min.js"></script>
+    <![endif]-->
+      <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/highlight.min.js"></script>
+      <script>hljs.highlightAll();</script> 
+</head>
+
+<body class="wy-body-for-nav" role="document">
+
+  <div class="wy-grid-for-nav">
+    <nav data-toggle="wy-nav-shift" class="wy-nav-side stickynav">
+    <div class="wy-side-scroll">
+      <div class="wy-side-nav-search">
+          <a href=".." class="icon icon-home"> Temario Operador de Informática C1
+        </a><div role="search">
+  <form id ="rtd-search-form" class="wy-form" action="../search.html" method="get">
+      <input type="text" name="q" placeholder="Search docs" aria-label="Search docs" title="Type search term here" />
+  </form>
+</div>
+      </div>
+
+      <div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="Navigation menu">
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="..">Inicio</a>
+                </li>
+              </ul>
+              <p class="caption"><span class="caption-text">Bloque Específico - Arquitectura, Sistemas y BBDD</span></p>
+              <ul>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema1/">Tema 1 - Arquitectura de Ordenadores</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema2/">Tema 2 - Periféricos y Almacenamiento</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema3/">Tema 3 - Representación de la Información</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema4/">Tema 4 - Sistemas Operativos Generales</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema5/">Tema 5 - Administración de Windows</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema6/">Tema 6 - Administración de Linux</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema7/">Tema 7 - Conceptos de Bases de Datos</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema8/">Tema 8 - Sistemas Gestores de Bases de Datos</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema9/">Tema 9 - Ingeniería del Software</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema10/">Tema 10 - Lenguajes de Programación</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema11/">Tema 11 - Accesibilidad y Usabilidad Web</a>
+                  </li>
+              </ul>
+              <p class="caption"><span class="caption-text">Bloque Específico - Ofimática, Redes y Seguridad</span></p>
+              <ul class="current">
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema12/">Tema 12 - Herramientas Colaborativas M365</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema13/">Tema 13 - Ofimática y Configuración Outlook</a>
+                  </li>
+                  <li class="toctree-l1 current"><a class="reference internal current" href="#">Tema 14 - Lenguaje SQL y SGBDR</a>
+    <ul class="current">
+    <li class="toctree-l2"><a class="reference internal" href="#1-introduccion-al-estandar-ansi-sql">1. INTRODUCCIÓN AL ESTÁNDAR ANSI SQL</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#2-categorias-del-lenguaje-sql">2. CATEGORÍAS DEL LENGUAJE SQL</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#3-lenguaje-de-definicion-de-datos-ddl">3. LENGUAJE DE DEFINICIÓN DE DATOS (DDL)</a>
+        <ul>
+    <li class="toctree-l3"><a class="reference internal" href="#31-create-crear">3.1. CREATE (Crear)</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#32-alter-modificar">3.2. ALTER (Modificar)</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#33-drop-eliminar">3.3. DROP (Eliminar)</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#34-truncate-vaciar">3.4. TRUNCATE (Vaciar)</a>
+    </li>
+        </ul>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#4-lenguaje-de-manipulacion-de-datos-dml">4. LENGUAJE DE MANIPULACIÓN DE DATOS (DML)</a>
+        <ul>
+    <li class="toctree-l3"><a class="reference internal" href="#41-insert-insertar">4.1. INSERT (Insertar)</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#42-update-actualizar">4.2. UPDATE (Actualizar)</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#43-delete-borrar">4.3. DELETE (Borrar)</a>
+    </li>
+        </ul>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#5-lenguaje-de-consulta-de-datos-dql">5. LENGUAJE DE CONSULTA DE DATOS (DQL)</a>
+        <ul>
+    <li class="toctree-l3"><a class="reference internal" href="#51-estructura-basica-de-select">5.1. Estructura Básica de SELECT</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#52-filtrado-y-ordenacion">5.2. Filtrado y Ordenación</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#53-funciones-de-agregacion">5.3. Funciones de Agregación</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#54-agrupacion-group-by-y-having">5.4. Agrupación (GROUP BY y HAVING)</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#55-orden-logico-de-ejecucion-de-una-consulta-dql">5.5. Orden Lógico de Ejecución de una Consulta DQL</a>
+    </li>
+        </ul>
+    </li>
+    </ul>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema15/">Tema 15 - Normativas Hardware y Compra Verde</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema16/">Tema 16 - Seguridad Endpoint y Malware</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema17/">Tema 17 - Seguridad Perimetral y VPN</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema18/">Tema 18 - Arquitectura Web y Protocolos HTTP</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema19/">Tema 19 - Direccionamiento IPv4 e IPv6</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema20/">Tema 20 - Redes LAN y Estándares IEEE 802</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema21/">Tema 21 - Redes WLAN y Seguridad 802.11</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema22/">Tema 22 - Criptografía y Certificados Digitales</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema23/">Tema 23 - Interoperabilidad y Red SARA</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema24/">Tema 24 - Esquema Nacional de Seguridad (ENS)</a>
+                  </li>
+              </ul>
+              <p class="caption"><span class="caption-text">Bloque Común - Legislación</span></p>
+              <ul>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema25/">Tema 25 - Estatuto Autonomía y Junta de Extremadura</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema26/">Tema 26 - Ley de Función Pública</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema27/">Tema 27 - Ley 39/2015 (Procedimiento Administrativo)</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema28/">Tema 28 - Ley 40/2015 (Régimen del Sector Público)</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema29/">Tema 29 - Protección de Datos (RGPD y LOPDGDD)</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema30/">Tema 30 - Políticas de Igualdad y PRL</a>
+                  </li>
+              </ul>
+      </div>
+    </div>
+    </nav>
+
+    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap">
+      <nav class="wy-nav-top" role="navigation" aria-label="Mobile navigation menu">
+          <i data-toggle="wy-nav-top" class="fa fa-bars"></i>
+          <a href="..">Temario Operador de Informática C1</a>
+        
+      </nav>
+      <div class="wy-nav-content">
+        <div class="rst-content"><div role="navigation" aria-label="breadcrumbs navigation">
+  <ul class="wy-breadcrumbs">
+    <li><a href=".." class="icon icon-home" aria-label="Docs"></a></li>
+          <li class="breadcrumb-item">Bloque Específico - Ofimática, Redes y Seguridad</li>
+      <li class="breadcrumb-item active">Tema 14 - Lenguaje SQL y SGBDR</li>
+    <li class="wy-breadcrumbs-aside">
+    </li>
+  </ul>
+  <hr/>
+</div>
+          <div role="main" class="document" itemscope="itemscope" itemtype="http://schema.org/Article">
+            <div class="section" itemprop="articleBody">
+              
+                <h1 id="tema-14-lenguaje-de-interrogacion-de-bases-de-datos-estandar-ansi-sql-lenguaje-de-definicion-de-datos-ddl-lenguaje-de-manipulacion-de-datos-dml-lenguaje-de-consulta-de-datos-dql">TEMA 14: LENGUAJE DE INTERROGACIÓN DE BASES DE DATOS. ESTÁNDAR ANSI SQL. LENGUAJE DE DEFINICIÓN DE DATOS (DDL), LENGUAJE DE MANIPULACIÓN DE DATOS (DML), LENGUAJE DE CONSULTA DE DATOS (DQL)</h1>
+<hr />
+<h2 id="1-introduccion-al-estandar-ansi-sql">1. INTRODUCCIÓN AL ESTÁNDAR ANSI SQL</h2>
+<p><strong>SQL (Structured Query Language - Lenguaje de Consulta Estructurado)</strong> es un lenguaje de programación declarativo diseñado para administrar y recuperar información de Sistemas de Gestión de Bases de Datos Relacionales (SGBDR).</p>
+<ul>
+<li><strong>Lenguaje Declarativo:</strong> A diferencia de lenguajes procedimentales como C o Java (donde el programador detalla <em>cómo</em> hacer algo paso a paso), en SQL el usuario declara <em>qué</em> datos quiere obtener, y es el motor de la base de datos el que decide la forma más eficiente de extraerlos (plan de ejecución).</li>
+<li><strong>Estándar ANSI/ISO:</strong> Para evitar que cada fabricante creara un lenguaje distinto, el Instituto Nacional Estadounidense de Estándares (ANSI) y la ISO estandarizaron SQL en 1986. Aunque fabricantes como Oracle (PL/SQL) o Microsoft (T-SQL) añaden sus propias extensiones y funciones propietarias, el "núcleo" de las sentencias que veremos a continuación funciona en cualquier base de datos.</li>
+</ul>
+<hr />
+<h2 id="2-categorias-del-lenguaje-sql">2. CATEGORÍAS DEL LENGUAJE SQL</h2>
+<p>Para organizar sus cientos de comandos, SQL se divide lógicamente en varios subconjuntos según la función que realizan. Aunque el temario oficial destaca tres (DDL, DML y DQL), como Operador de Informática debes conocer las cinco categorías principales para tener una visión completa:</p>
+<ol>
+<li><strong>DDL (Data Definition Language):</strong> Define y modifica la <em>estructura</em> de la base de datos (tablas, índices, vistas).</li>
+<li><strong>DML (Data Manipulation Language):</strong> Modifica los <em>datos</em> (filas) que hay dentro de las estructuras.</li>
+<li><strong>DQL (Data Query Language):</strong> Consulta y recupera los <em>datos</em>. (A veces se agrupa dentro del DML, pero el temario lo separa explícitamente).</li>
+<li><strong>DCL (Data Control Language):</strong> Gestiona la seguridad, permisos y accesos (<code>GRANT</code>, <code>REVOKE</code>).</li>
+<li><strong>TCL (Transaction Control Language):</strong> Gestiona las transacciones (<code>COMMIT</code>, <code>ROLLBACK</code>).</li>
+</ol>
+<hr />
+<h2 id="3-lenguaje-de-definicion-de-datos-ddl">3. LENGUAJE DE DEFINICIÓN DE DATOS (DDL)</h2>
+<p>El DDL se utiliza para crear, alterar o destruir los objetos físicos o lógicos de la base de datos. <strong>Precaución:</strong> Los comandos DDL suelen tener un efecto inmediato (autocommit) y no se pueden deshacer con un <em>Rollback</em> en la mayoría de los motores.</p>
+<h3 id="31-create-crear">3.1. CREATE (Crear)</h3>
+<p>Se utiliza para construir nuevos objetos (tablas, bases de datos, vistas, usuarios). Al crear una tabla, es obligatorio definir el nombre de las columnas y su tipo de dato (entero, cadena de texto, fecha).</p>
+<pre><code class="language-sql">CREATE TABLE Empleados (
+    ID_Empleado INT PRIMARY KEY,
+    Nombre VARCHAR(50) NOT NULL,
+    Consejeria VARCHAR(100),
+    Fecha_Alta DATE,
+    Salario DECIMAL(8,2)
+);
+</code></pre>
+<h3 id="32-alter-modificar">3.2. ALTER (Modificar)</h3>
+<p>Permite modificar la estructura de un objeto ya existente sin borrar sus datos. Se usa habitualmente para añadir, renombrar o eliminar columnas de una tabla.</p>
+<pre><code class="language-sql">-- Añadir una nueva columna
+ALTER TABLE Empleados ADD Email VARCHAR(100);
+
+-- Eliminar una columna existente
+ALTER TABLE Empleados DROP COLUMN Fecha_Alta;
+</code></pre>
+<h3 id="33-drop-eliminar">3.3. DROP (Eliminar)</h3>
+<p>Destruye completamente un objeto de la base de datos. Si se hace un <code>DROP TABLE</code>, se elimina la estructura de la tabla y todos los datos que contiene de forma irreversible.</p>
+<pre><code class="language-sql">DROP TABLE Empleados;
+</code></pre>
+<h3 id="34-truncate-vaciar">3.4. TRUNCATE (Vaciar)</h3>
+<p>A nivel técnico, es un comando DDL (aunque su efecto parece DML). Borra <strong>todas las filas</strong> de una tabla de forma instantánea liberando el espacio, pero <strong>mantiene la estructura</strong> de la tabla intacta (sus columnas siguen existiendo, pero vacías). Es muchísimo más rápido que usar <code>DELETE</code> sin condiciones.</p>
+<pre><code class="language-sql">TRUNCATE TABLE Empleados;
+</code></pre>
+<hr />
+<h2 id="4-lenguaje-de-manipulacion-de-datos-dml">4. LENGUAJE DE MANIPULACIÓN DE DATOS (DML)</h2>
+<p>El DML interactúa con el contenido (los registros o tuplas). A diferencia del DDL, las operaciones DML suelen ser transaccionales, lo que significa que el operador puede arrepentirse y ejecutar un <code>ROLLBACK</code> antes de confirmar los cambios con un <code>COMMIT</code>.</p>
+<h3 id="41-insert-insertar">4.1. INSERT (Insertar)</h3>
+<p>Añade una o varias filas nuevas a una tabla.</p>
+<pre><code class="language-sql">-- Inserción especificando las columnas (Práctica recomendada)
+INSERT INTO Empleados (ID_Empleado, Nombre, Consejeria, Salario) 
+VALUES (1, 'Ana García', 'Educación', 1800.50);
+
+-- Inserción omitiendo las columnas (Deben enviarse los valores en el orden exacto de la tabla)
+INSERT INTO Empleados 
+VALUES (2, 'Carlos Ruiz', 'Sanidad', '2023-01-15', 2100.00, 'carlos@junta.es');
+</code></pre>
+<h3 id="42-update-actualizar">4.2. UPDATE (Actualizar)</h3>
+<p>Modifica los datos de filas que ya existen en la tabla.
+<strong>¡Regla de Oro!</strong> Un <code>UPDATE</code> siempre debe llevar la cláusula <code>WHERE</code>. Si se omite, se actualizarán <em>todas</em> las filas de la tabla.</p>
+<pre><code class="language-sql">-- Subir el salario a un empleado concreto usando su clave primaria (Seguro)
+UPDATE Empleados 
+SET Salario = 2000.00 
+WHERE ID_Empleado = 1;
+
+-- Actualización masiva (Ej. Subir un 5% el sueldo a todos los de Sanidad)
+UPDATE Empleados 
+SET Salario = Salario * 1.05 
+WHERE Consejeria = 'Sanidad';
+</code></pre>
+<h3 id="43-delete-borrar">4.3. DELETE (Borrar)</h3>
+<p>Elimina una o más filas de una tabla.
+Igual que el <code>UPDATE</code>, el <code>DELETE</code> requiere máxima precaución y el uso obligatorio de <code>WHERE</code> para no vaciar la tabla por accidente.</p>
+<pre><code class="language-sql">-- Despedir (borrar) al empleado con ID 2
+DELETE FROM Empleados 
+WHERE ID_Empleado = 2;
+</code></pre>
+<hr />
+<h2 id="5-lenguaje-de-consulta-de-datos-dql">5. LENGUAJE DE CONSULTA DE DATOS (DQL)</h2>
+<p>Es el subconjunto más utilizado de SQL. Sirve exclusivamente para recuperar datos, cruzarlos y presentarlos. Su único comando es <strong><code>SELECT</code></strong>. Las consultas no modifican nunca la base de datos subyacente.</p>
+<h3 id="51-estructura-basica-de-select">5.1. Estructura Básica de SELECT</h3>
+<ul>
+<li><code>SELECT</code>: Indica las columnas (campos) que queremos mostrar. El comodín <code>*</code> indica "todas las columnas".</li>
+<li><code>FROM</code>: Indica la tabla (o tablas) de donde provienen los datos.</li>
+</ul>
+<pre><code class="language-sql">-- Extraer el nombre y el salario de todos los empleados
+SELECT Nombre, Salario FROM Empleados;
+</code></pre>
+<h3 id="52-filtrado-y-ordenacion">5.2. Filtrado y Ordenación</h3>
+<ul>
+<li><code>WHERE</code>: Filtra los resultados cumpliendo condiciones lógicas (usando operadores como <code>=</code>, <code>&lt;</code>, <code>&gt;</code>, <code>&lt;=</code>, <code>&gt;=</code>, <code>&lt;&gt;</code>, <code>LIKE</code>, <code>IN</code>, <code>BETWEEN</code>).</li>
+<li><code>ORDER BY</code>: Ordena el conjunto de resultados (de forma Ascendente <code>ASC</code> o Descendente <code>DESC</code>).</li>
+</ul>
+<pre><code class="language-sql">SELECT Nombre, Consejeria, Salario 
+FROM Empleados 
+WHERE Salario &gt; 1500 AND Consejeria = 'Educación'
+ORDER BY Salario DESC;
+</code></pre>
+<h3 id="53-funciones-de-agregacion">5.3. Funciones de Agregación</h3>
+<p>Permiten realizar cálculos matemáticos sobre un conjunto de filas para devolver un único valor de resumen.</p>
+<ul>
+<li><code>COUNT()</code>: Cuenta el número de filas.</li>
+<li><code>SUM()</code>: Suma los valores numéricos de una columna.</li>
+<li><code>AVG()</code>: Calcula la media (promedio) aritmética.</li>
+<li><code>MAX()</code> y <code>MIN()</code>: Devuelven el valor máximo o mínimo.</li>
+</ul>
+<pre><code class="language-sql">-- Saber cuánto gasta la Junta en salarios en total
+SELECT SUM(Salario) FROM Empleados;
+</code></pre>
+<h3 id="54-agrupacion-group-by-y-having">5.4. Agrupación (GROUP BY y HAVING)</h3>
+<p>Cuando se usan funciones de agregación junto con columnas normales, es obligatorio usar <code>GROUP BY</code> para decirle al motor cómo agrupar los resultados. <code>HAVING</code> actúa exactamente igual que el <code>WHERE</code>, pero se usa para <strong>filtrar resultados después de haberlos agrupado</strong>.</p>
+<pre><code class="language-sql">-- Calcular el salario medio POR Consejería, pero mostrar solo aquellas 
+-- donde la media supera los 2000 euros.
+SELECT Consejeria, AVG(Salario) AS Salario_Medio
+FROM Empleados
+GROUP BY Consejeria
+HAVING AVG(Salario) &gt; 2000;
+</code></pre>
+<h3 id="55-orden-logico-de-ejecucion-de-una-consulta-dql">5.5. Orden Lógico de Ejecución de una Consulta DQL</h3>
+<p>Pregunta clásica de examen: El motor de base de datos no procesa la consulta en el orden en que se escribe de arriba a abajo. El orden interno lógico es:</p>
+<ol>
+<li><strong>FROM</strong> (Ubica la tabla de origen).</li>
+<li><strong>WHERE</strong> (Filtra las filas base).</li>
+<li><strong>GROUP BY</strong> (Agrupa las filas restantes).</li>
+<li><strong>HAVING</strong> (Filtra los grupos creados).</li>
+<li><strong>SELECT</strong> (Proyecta/elige las columnas finales a mostrar).</li>
+<li><strong>ORDER BY</strong> (Ordena el resultado final para la presentación al usuario).</li>
+</ol>
+              
+            </div>
+          </div><footer>
+    <div class="rst-footer-buttons" role="navigation" aria-label="Footer Navigation">
+        <a href="../Tema13/" class="btn btn-neutral float-left" title="Tema 13 - Ofimática y Configuración Outlook"><span class="icon icon-circle-arrow-left"></span> Previous</a>
+        <a href="../Tema15/" class="btn btn-neutral float-right" title="Tema 15 - Normativas Hardware y Compra Verde">Next <span class="icon icon-circle-arrow-right"></span></a>
+    </div>
+
+  <hr/>
+
+  <div role="contentinfo">
+    <!-- Copyright etc -->
+  </div>
+
+  Built with <a href="https://www.mkdocs.org/">MkDocs</a> using a <a href="https://github.com/readthedocs/sphinx_rtd_theme">theme</a> provided by <a href="https://readthedocs.org">Read the Docs</a>.
+</footer>
+          
+        </div>
+      </div>
+
+    </section>
+
+  </div>
+
+  <div class="rst-versions" role="note" aria-label="Versions">
+  <span class="rst-current-version" data-toggle="rst-current-version">
+    
+    
+      <span><a href="../Tema13/" style="color: #fcfcfc">&laquo; Previous</a></span>
+    
+    
+      <span><a href="../Tema15/" style="color: #fcfcfc">Next &raquo;</a></span>
+    
+  </span>
+</div>
+    <script src="../js/jquery-3.6.0.min.js"></script>
+    <script>var base_url = "..";</script>
+    <script src="../js/theme_extra.js"></script>
+    <script src="../js/theme.js"></script>
+      <script src="../search/main.js"></script>
+    <script>
+        jQuery(function () {
+            SphinxRtdTheme.Navigation.enable(true);
+        });
+    </script>
+
+</body>
+</html>

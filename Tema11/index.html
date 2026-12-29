@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html class="writer-html5" lang="en" >
+<head>
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+      <link rel="shortcut icon" href="../img/favicon.ico" />
+    <title>Tema 11 - Accesibilidad y Usabilidad Web - Temario Operador de Informática C1</title>
+    <link rel="stylesheet" href="../css/theme.css" />
+    <link rel="stylesheet" href="../css/theme_extra.css" />
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/styles/github.min.css" />
+    
+      <script>
+        // Current page data
+        var mkdocs_page_name = "Tema 11 - Accesibilidad y Usabilidad Web";
+        var mkdocs_page_input_path = "Tema11.md";
+        var mkdocs_page_url = null;
+      </script>
+    
+    <!--[if lt IE 9]>
+      <script src="../js/html5shiv.min.js"></script>
+    <![endif]-->
+      <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/highlight.min.js"></script>
+      <script>hljs.highlightAll();</script> 
+</head>
+
+<body class="wy-body-for-nav" role="document">
+
+  <div class="wy-grid-for-nav">
+    <nav data-toggle="wy-nav-shift" class="wy-nav-side stickynav">
+    <div class="wy-side-scroll">
+      <div class="wy-side-nav-search">
+          <a href=".." class="icon icon-home"> Temario Operador de Informática C1
+        </a><div role="search">
+  <form id ="rtd-search-form" class="wy-form" action="../search.html" method="get">
+      <input type="text" name="q" placeholder="Search docs" aria-label="Search docs" title="Type search term here" />
+  </form>
+</div>
+      </div>
+
+      <div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="Navigation menu">
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="..">Inicio</a>
+                </li>
+              </ul>
+              <p class="caption"><span class="caption-text">Bloque Específico - Arquitectura, Sistemas y BBDD</span></p>
+              <ul class="current">
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema1/">Tema 1 - Arquitectura de Ordenadores</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema2/">Tema 2 - Periféricos y Almacenamiento</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema3/">Tema 3 - Representación de la Información</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema4/">Tema 4 - Sistemas Operativos Generales</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema5/">Tema 5 - Administración de Windows</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema6/">Tema 6 - Administración de Linux</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema7/">Tema 7 - Conceptos de Bases de Datos</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema8/">Tema 8 - Sistemas Gestores de Bases de Datos</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema9/">Tema 9 - Ingeniería del Software</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema10/">Tema 10 - Lenguajes de Programación</a>
+                  </li>
+                  <li class="toctree-l1 current"><a class="reference internal current" href="#">Tema 11 - Accesibilidad y Usabilidad Web</a>
+    <ul class="current">
+    <li class="toctree-l2"><a class="reference internal" href="#1-introduccion-a-la-virtualizacion">1. INTRODUCCIÓN A LA VIRTUALIZACIÓN</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#2-modelos-de-virtualizacion-en-el-puesto-de-trabajo">2. MODELOS DE VIRTUALIZACIÓN EN EL PUESTO DE TRABAJO</a>
+        <ul>
+    <li class="toctree-l3"><a class="reference internal" href="#21-pc-virtual-virtual-machine-vm-local">2.1. PC Virtual (Virtual Machine - VM Local)</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#22-escritorio-virtual-vdi-virtual-desktop-infrastructure">2.2. Escritorio Virtual (VDI - Virtual Desktop Infrastructure)</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#23-virtualizacion-de-aplicaciones-app-virtualization">2.3. Virtualización de Aplicaciones (App Virtualization)</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#24-workspace-virtual-espacio-de-trabajo-digital">2.4. Workspace Virtual (Espacio de Trabajo Digital)</a>
+    </li>
+        </ul>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#3-virtualizacion-de-escritorio-remoto-rds-remote-desktop-services">3. VIRTUALIZACIÓN DE ESCRITORIO REMOTO (RDS - Remote Desktop Services)</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#4-modos-de-despliegue-on-premise-cloud-e-hibridos">4. MODOS DE DESPLIEGUE: ON-PREMISE, CLOUD E HÍBRIDOS</a>
+        <ul>
+    <li class="toctree-l3"><a class="reference internal" href="#41-despliegue-on-premise-local-tradicional">4.1. Despliegue On-Premise (Local / Tradicional)</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#42-despliegue-cloud-computacion-en-la-nube">4.2. Despliegue Cloud (Computación en la Nube)</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#43-despliegue-hibrido-hybrid-cloud">4.3. Despliegue Híbrido (Hybrid Cloud)</a>
+    </li>
+        </ul>
+    </li>
+    </ul>
+                  </li>
+              </ul>
+              <p class="caption"><span class="caption-text">Bloque Específico - Ofimática, Redes y Seguridad</span></p>
+              <ul>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema12/">Tema 12 - Herramientas Colaborativas M365</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema13/">Tema 13 - Ofimática y Configuración Outlook</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema14/">Tema 14 - Lenguaje SQL y SGBDR</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema15/">Tema 15 - Normativas Hardware y Compra Verde</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema16/">Tema 16 - Seguridad Endpoint y Malware</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema17/">Tema 17 - Seguridad Perimetral y VPN</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema18/">Tema 18 - Arquitectura Web y Protocolos HTTP</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema19/">Tema 19 - Direccionamiento IPv4 e IPv6</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema20/">Tema 20 - Redes LAN y Estándares IEEE 802</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema21/">Tema 21 - Redes WLAN y Seguridad 802.11</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema22/">Tema 22 - Criptografía y Certificados Digitales</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema23/">Tema 23 - Interoperabilidad y Red SARA</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema24/">Tema 24 - Esquema Nacional de Seguridad (ENS)</a>
+                  </li>
+              </ul>
+              <p class="caption"><span class="caption-text">Bloque Común - Legislación</span></p>
+              <ul>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema25/">Tema 25 - Estatuto Autonomía y Junta de Extremadura</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema26/">Tema 26 - Ley de Función Pública</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema27/">Tema 27 - Ley 39/2015 (Procedimiento Administrativo)</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema28/">Tema 28 - Ley 40/2015 (Régimen del Sector Público)</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema29/">Tema 29 - Protección de Datos (RGPD y LOPDGDD)</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema30/">Tema 30 - Políticas de Igualdad y PRL</a>
+                  </li>
+              </ul>
+      </div>
+    </div>
+    </nav>
+
+    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap">
+      <nav class="wy-nav-top" role="navigation" aria-label="Mobile navigation menu">
+          <i data-toggle="wy-nav-top" class="fa fa-bars"></i>
+          <a href="..">Temario Operador de Informática C1</a>
+        
+      </nav>
+      <div class="wy-nav-content">
+        <div class="rst-content"><div role="navigation" aria-label="breadcrumbs navigation">
+  <ul class="wy-breadcrumbs">
+    <li><a href=".." class="icon icon-home" aria-label="Docs"></a></li>
+          <li class="breadcrumb-item">Bloque Específico - Arquitectura, Sistemas y BBDD</li>
+      <li class="breadcrumb-item active">Tema 11 - Accesibilidad y Usabilidad Web</li>
+    <li class="wy-breadcrumbs-aside">
+    </li>
+  </ul>
+  <hr/>
+</div>
+          <div role="main" class="document" itemscope="itemscope" itemtype="http://schema.org/Article">
+            <div class="section" itemprop="articleBody">
+              
+                <h1 id="tema-11-virtualizacion-de-sistemas-para-la-gestion-virtualizacion-escritorio-remoto-modelos-virtualizacion-pc-virtual-escritorio-virtual-virtualizacion-de-aplicaciones-workspace-virtual-modos-de-despliegue-on-premise-cloud-e-hibridos">TEMA 11: VIRTUALIZACIÓN DE SISTEMAS PARA LA GESTIÓN: VIRTUALIZACIÓN ESCRITORIO REMOTO. MODELOS VIRTUALIZACIÓN: PC VIRTUAL, ESCRITORIO VIRTUAL, VIRTUALIZACIÓN DE APLICACIONES, WORKSPACE VIRTUAL. MODOS DE DESPLIEGUE ON-PREMISE, CLOUD E HÍBRIDOS</h1>
+<hr />
+<h2 id="1-introduccion-a-la-virtualizacion">1. INTRODUCCIÓN A LA VIRTUALIZACIÓN</h2>
+<p>La virtualización es una tecnología fundamental en la gestión de infraestructuras IT modernas. Consiste en crear una representación basada en software (lógica) de algo físico, como servidores, redes, sistemas de almacenamiento o aplicaciones.</p>
+<ul>
+<li><strong>Hipervisor (Hypervisor o VMM):</strong> Es el software esencial que hace posible la virtualización. Actúa como una capa intermedia que separa el sistema operativo y las aplicaciones del hardware físico, asignando recursos (CPU, RAM, disco) de forma dinámica a cada entorno virtual.</li>
+<li><em>Hipervisor Tipo 1 (Bare Metal):</em> Se instala directamente sobre el hardware físico del servidor (sin un SO anfitrión previo). Ofrece el máximo rendimiento y seguridad. Ejemplos: VMware ESXi, Microsoft Hyper-V Server, Proxmox KVM.</li>
+<li><em>Hipervisor Tipo 2 (Hosted):</em> Se instala sobre un sistema operativo anfitrión convencional (Windows, Linux, macOS). Es más lento y se usa principalmente para pruebas y desarrollo en puestos de usuario. Ejemplos: Oracle VirtualBox, VMware Workstation.</li>
+</ul>
+<p>La virtualización aporta enormes ventajas a la Administración Pública: consolidación de servidores (ahorro de energía y espacio), aislamiento de seguridad, rápida recuperación ante desastres (clonación de snapshots) y flexibilidad para despliegues masivos.</p>
+<hr />
+<h2 id="2-modelos-de-virtualizacion-en-el-puesto-de-trabajo">2. MODELOS DE VIRTUALIZACIÓN EN EL PUESTO DE TRABAJO</h2>
+<p>Mientras que la virtualización de servidores es invisible para el usuario final, la virtualización orientada a la gestión del puesto de trabajo (Client Virtualization) busca desacoplar el entorno del usuario del dispositivo físico que está utilizando.</p>
+<h3 id="21-pc-virtual-virtual-machine-vm-local">2.1. PC Virtual (Virtual Machine - VM Local)</h3>
+<p>Es el modelo más básico de virtualización en el puesto cliente.</p>
+<ul>
+<li><strong>Concepto:</strong> Consiste en ejecutar un sistema operativo completo (Guest OS) dentro de otro sistema operativo (Host OS) en el mismo ordenador físico del empleado, utilizando un Hipervisor Tipo 2.</li>
+<li><strong>Características:</strong></li>
+<li>El procesamiento (CPU/RAM) recae totalmente sobre el hardware local del empleado.</li>
+<li>Aislamiento: Lo que ocurre en el PC Virtual no afecta al PC físico.</li>
+<li><strong>Casos de uso:</strong> Ejecutar una aplicación antigua (Legacy) que solo funciona en Windows XP dentro de un equipo moderno con Windows 11; o permitir a los desarrolladores probar software en un entorno Linux sin formatear su máquina principal.</li>
+</ul>
+<h3 id="22-escritorio-virtual-vdi-virtual-desktop-infrastructure">2.2. Escritorio Virtual (VDI - Virtual Desktop Infrastructure)</h3>
+<p>Es el estándar corporativo para la gestión centralizada de puestos de trabajo.</p>
+<ul>
+<li><strong>Concepto:</strong> El sistema operativo de escritorio del usuario (ej. Windows 11), junto con sus aplicaciones y datos, no se ejecuta en el PC de su mesa, sino como una Máquina Virtual alojada en los servidores del Centro de Proceso de Datos (CPD) de la Administración.</li>
+<li><strong>Funcionamiento:</strong></li>
+<li>El usuario accede a su escritorio desde cualquier dispositivo (un Thin Client básico, un portátil corporativo, o incluso su ordenador personal desde casa) a través de un protocolo de conexión remota (como RDP, PCoIP o HDX).</li>
+<li>Toda la carga de procesamiento (cálculos, memoria, almacenamiento) se realiza en el servidor. El dispositivo cliente solo envía pulsaciones de teclado/ratón y recibe los píxeles de la pantalla.</li>
+<li><strong>Ventajas:</strong></li>
+<li><em>Seguridad Extrema:</em> Los datos nunca abandonan el CPD. Si roban el portátil del usuario, no hay información confidencial que extraer.</li>
+<li><em>Mantenimiento Centralizado:</em> El equipo de IT parchea o actualiza una única "imagen maestra" (Golden Image) en el servidor, y al día siguiente, miles de usuarios arrancan con el sistema actualizado.</li>
+</ul>
+<h3 id="23-virtualizacion-de-aplicaciones-app-virtualization">2.3. Virtualización de Aplicaciones (App Virtualization)</h3>
+<p>Este modelo no virtualiza el sistema operativo completo, sino únicamente aplicaciones individuales.</p>
+<ul>
+<li><strong>Concepto:</strong> La aplicación se encapsula en una "burbuja" junto con todas las librerías, registros y dependencias que necesita para funcionar, aislarla del sistema operativo subyacente y de otras aplicaciones.</li>
+<li><strong>Modelos de ejecución:</strong></li>
+<li><em>Streaming (Streaming App):</em> La aplicación reside en un servidor y se descarga y ejecuta temporalmente en la memoria del PC cliente bajo demanda. (Ej. Microsoft App-V).</li>
+<li><em>Publicación de Aplicaciones (RemoteApp / Citrix Virtual Apps):</em> La aplicación se ejecuta al 100% en los servidores del CPD. El usuario ve una ventana integrada en su propio escritorio que parece local, pero en realidad es una proyección remota de esa única aplicación (no de todo un escritorio VDI).</li>
+<li><strong>Ventajas:</strong> Evita conflictos de versiones (ej. tener Java 6 y Java 8 funcionando a la vez en el mismo PC para distintas plataformas de la Administración) y facilita la actualización de software crítico sin intervención manual en cada equipo.</li>
+</ul>
+<h3 id="24-workspace-virtual-espacio-de-trabajo-digital">2.4. Workspace Virtual (Espacio de Trabajo Digital)</h3>
+<p>Es la evolución moderna de la virtualización, orientada a la experiencia del usuario y al teletrabajo.</p>
+<ul>
+<li><strong>Concepto:</strong> Es un portal unificado (generalmente accesible vía web o mediante un agente ligero) que agrupa todos los recursos que un empleado necesita: escritorios VDI, aplicaciones virtualizadas, aplicaciones web SaaS (Software as a Service, como Office 365) y acceso a archivos compartidos.</li>
+<li><strong>Características clave:</strong></li>
+<li><em>Single Sign-On (SSO):</em> El usuario se autentica una sola vez (a menudo con doble factor de autenticación, MFA) y tiene acceso seguro a todo su ecosistema laboral.</li>
+<li>Independencia total del dispositivo (BYOD - Bring Your Own Device).</li>
+</ul>
+<hr />
+<h2 id="3-virtualizacion-de-escritorio-remoto-rds-remote-desktop-services">3. VIRTUALIZACIÓN DE ESCRITORIO REMOTO (RDS - Remote Desktop Services)</h2>
+<p>A menudo confundido con VDI, el modelo de Servicios de Escritorio Remoto (tradicionalmente conocido como <em>Terminal Services</em> en entornos Microsoft) es una arquitectura diferente y más antigua.</p>
+<ul>
+<li><strong>Concepto RDS:</strong> Múltiples usuarios se conectan simultáneamente al <strong>mismo</strong> sistema operativo de servidor físico o virtual (ej. Windows Server 2022). Todos comparten el mismo kernel, los mismos recursos de hardware y la misma instalación de las aplicaciones. A cada usuario se le asigna una "sesión" aislada.</li>
+<li><strong>Diferencia clave con VDI:</strong></li>
+<li>En VDI: 100 usuarios = 100 Máquinas Virtuales (cada una con su propio Windows 11 aislado).</li>
+<li>En RDS: 100 usuarios = 1 Servidor Windows Server que gestiona 100 sesiones concurrentes.</li>
+<li><strong>Ventajas RDS:</strong> Menor consumo de recursos de servidor (mayor densidad de usuarios) y licencias más económicas.</li>
+<li><strong>Desventajas RDS:</strong> Menor aislamiento (si un usuario logra colgar el servidor con un proceso defectuoso, afecta a todos los demás) y problemas de compatibilidad (algunas aplicaciones no soportan ejecutarse en modo multisesión en un SO de servidor).</li>
+</ul>
+<hr />
+<h2 id="4-modos-de-despliegue-on-premise-cloud-e-hibridos">4. MODOS DE DESPLIEGUE: ON-PREMISE, CLOUD E HÍBRIDOS</h2>
+<p>La ubicación física y la propiedad de la infraestructura de virtualización (y de los servicios IT en general) definen el modelo de despliegue de la organización.</p>
+<h3 id="41-despliegue-on-premise-local-tradicional">4.1. Despliegue On-Premise (Local / Tradicional)</h3>
+<p>Es el modelo clásico e históricamente predominante en la Administración Pública por motivos estrictos de soberanía de datos.</p>
+<ul>
+<li><strong>Concepto:</strong> Todo el hardware (servidores físicos, cabinas de almacenamiento SAN/NAS, switches, firewalls) y el software de virtualización están ubicados físicamente en las instalaciones de la organización (el Centro de Proceso de Datos de la Junta).</li>
+<li><strong>Gestión:</strong> La propia organización (o una empresa subcontratada) es 100% responsable de la compra, mantenimiento físico, refrigeración, seguridad perimetral, licencias y actualizaciones.</li>
+<li><strong>Ventajas:</strong> Control absoluto y total soberanía sobre los datos confidenciales; latencia mínima (si los usuarios están en el mismo edificio).</li>
+<li><strong>Desventajas:</strong> Requiere una enorme inversión inicial de capital (CAPEX) para comprar el hardware; escasa agilidad para crecer rápidamente (si se necesita más potencia, hay que licitar y comprar más servidores físicos).</li>
+</ul>
+<h3 id="42-despliegue-cloud-computacion-en-la-nube">4.2. Despliegue Cloud (Computación en la Nube)</h3>
+<p>En este modelo, la infraestructura IT se externaliza a proveedores de nube pública (como Amazon Web Services AWS, Microsoft Azure o Google Cloud GCP).</p>
+<ul>
+<li><strong>Concepto:</strong> La Administración no posee los servidores físicos. Contrata "capacidad de cómputo y almacenamiento" como un servicio a través de Internet, ejecutando sus máquinas virtuales y aplicaciones en los enormes centros de datos del proveedor.</li>
+<li><strong>Modelos de Servicio Cloud:</strong></li>
+<li><strong>IaaS (Infrastructure as a Service):</strong> El proveedor ofrece el hardware virtualizado (servidores, redes, almacenamiento). La Administración instala y gestiona el SO y las aplicaciones.</li>
+<li><strong>PaaS (Platform as a Service):</strong> El proveedor gestiona el hardware y el sistema operativo. La Administración solo se enfoca en desplegar sus bases de datos o aplicaciones.</li>
+<li><strong>SaaS (Software as a Service):</strong> El proveedor gestiona todo. La Administración solo consume el software final (Ej. Microsoft 365, Webex).</li>
+<li><strong>Ventajas:</strong> Pago por uso (OPEX, gasto operativo), escalabilidad infinita y casi instantánea (Elasticidad) y alta disponibilidad global.</li>
+<li><strong>Desventajas:</strong> Dependencia de la conexión a Internet, pérdida de control físico sobre el hardware y retos complejos de cumplimiento normativo (GDPR, Esquema Nacional de Seguridad) si los datos se alojan fuera de la UE.</li>
+</ul>
+<h3 id="43-despliegue-hibrido-hybrid-cloud">4.3. Despliegue Híbrido (Hybrid Cloud)</h3>
+<p>Es la tendencia actual y el modelo hacia el que transita gran parte del sector público.</p>
+<ul>
+<li><strong>Concepto:</strong> Combina la infraestructura On-Premise local con recursos en la Nube Pública, permitiendo que datos y aplicaciones se compartan entre ambos entornos de forma transparente y segura (mediante conexiones VPN o enlaces dedicados como Azure ExpressRoute).</li>
+<li><strong>Casos de uso estratégicos:</strong></li>
+<li><em>Clasificación de datos:</em> Alojar la base de datos de ciudadanos (crítica y confidencial) en los servidores On-Premise blindados, pero alojar el portal web público y los servidores front-end en la Nube para absorber picos masivos de tráfico.</li>
+<li><em>Desbordamiento (Cloud Bursting):</em> Trabajar 100% On-Premise durante el año, pero alquilar servidores en la nube temporalmente durante la campaña de la Renta o periodos de matriculación masiva.</li>
+<li><em>Disaster Recovery (DRaaS):</em> Mantener copias de seguridad replicadas en la nube para levantar la infraestructura allí si el CPD local sufre un desastre físico.</li>
+</ul>
+              
+            </div>
+          </div><footer>
+    <div class="rst-footer-buttons" role="navigation" aria-label="Footer Navigation">
+        <a href="../Tema10/" class="btn btn-neutral float-left" title="Tema 10 - Lenguajes de Programación"><span class="icon icon-circle-arrow-left"></span> Previous</a>
+        <a href="../Tema12/" class="btn btn-neutral float-right" title="Tema 12 - Herramientas Colaborativas M365">Next <span class="icon icon-circle-arrow-right"></span></a>
+    </div>
+
+  <hr/>
+
+  <div role="contentinfo">
+    <!-- Copyright etc -->
+  </div>
+
+  Built with <a href="https://www.mkdocs.org/">MkDocs</a> using a <a href="https://github.com/readthedocs/sphinx_rtd_theme">theme</a> provided by <a href="https://readthedocs.org">Read the Docs</a>.
+</footer>
+          
+        </div>
+      </div>
+
+    </section>
+
+  </div>
+
+  <div class="rst-versions" role="note" aria-label="Versions">
+  <span class="rst-current-version" data-toggle="rst-current-version">
+    
+    
+      <span><a href="../Tema10/" style="color: #fcfcfc">&laquo; Previous</a></span>
+    
+    
+      <span><a href="../Tema12/" style="color: #fcfcfc">Next &raquo;</a></span>
+    
+  </span>
+</div>
+    <script src="../js/jquery-3.6.0.min.js"></script>
+    <script>var base_url = "..";</script>
+    <script src="../js/theme_extra.js"></script>
+    <script src="../js/theme.js"></script>
+      <script src="../search/main.js"></script>
+    <script>
+        jQuery(function () {
+            SphinxRtdTheme.Navigation.enable(true);
+        });
+    </script>
+
+</body>
+</html>

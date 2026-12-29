@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html class="writer-html5" lang="en" >
+<head>
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+      <link rel="shortcut icon" href="../img/favicon.ico" />
+    <title>Tema 6 - Administración de Linux - Temario Operador de Informática C1</title>
+    <link rel="stylesheet" href="../css/theme.css" />
+    <link rel="stylesheet" href="../css/theme_extra.css" />
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/styles/github.min.css" />
+    
+      <script>
+        // Current page data
+        var mkdocs_page_name = "Tema 6 - Administraci\u00f3n de Linux";
+        var mkdocs_page_input_path = "Tema6.md";
+        var mkdocs_page_url = null;
+      </script>
+    
+    <!--[if lt IE 9]>
+      <script src="../js/html5shiv.min.js"></script>
+    <![endif]-->
+      <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/highlight.min.js"></script>
+      <script>hljs.highlightAll();</script> 
+</head>
+
+<body class="wy-body-for-nav" role="document">
+
+  <div class="wy-grid-for-nav">
+    <nav data-toggle="wy-nav-shift" class="wy-nav-side stickynav">
+    <div class="wy-side-scroll">
+      <div class="wy-side-nav-search">
+          <a href=".." class="icon icon-home"> Temario Operador de Informática C1
+        </a><div role="search">
+  <form id ="rtd-search-form" class="wy-form" action="../search.html" method="get">
+      <input type="text" name="q" placeholder="Search docs" aria-label="Search docs" title="Type search term here" />
+  </form>
+</div>
+      </div>
+
+      <div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="Navigation menu">
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="..">Inicio</a>
+                </li>
+              </ul>
+              <p class="caption"><span class="caption-text">Bloque Específico - Arquitectura, Sistemas y BBDD</span></p>
+              <ul class="current">
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema1/">Tema 1 - Arquitectura de Ordenadores</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema2/">Tema 2 - Periféricos y Almacenamiento</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema3/">Tema 3 - Representación de la Información</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema4/">Tema 4 - Sistemas Operativos Generales</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema5/">Tema 5 - Administración de Windows</a>
+                  </li>
+                  <li class="toctree-l1 current"><a class="reference internal current" href="#">Tema 6 - Administración de Linux</a>
+    <ul class="current">
+    <li class="toctree-l2"><a class="reference internal" href="#1-sistema-operativo-windows-11-introduccion-e-instalacion">1. SISTEMA OPERATIVO WINDOWS 11: INTRODUCCIÓN E INSTALACIÓN</a>
+        <ul>
+    <li class="toctree-l3"><a class="reference internal" href="#11-requisitos-minimos-de-hardware-muy-importante">1.1. Requisitos Mínimos de Hardware (Muy importante)</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#12-metodos-de-instalacion">1.2. Métodos de Instalación</a>
+    </li>
+        </ul>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#2-interfaz-y-aplicaciones">2. INTERFAZ Y APLICACIONES</a>
+        <ul>
+    <li class="toctree-l3"><a class="reference internal" href="#21-novedades-de-la-interfaz-fluent-design">2.1. Novedades de la Interfaz (Fluent Design)</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#22-aplicaciones-integradas">2.2. Aplicaciones Integradas</a>
+    </li>
+        </ul>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#3-gestion-de-discos-y-controladores">3. GESTIÓN DE DISCOS Y CONTROLADORES</a>
+        <ul>
+    <li class="toctree-l3"><a class="reference internal" href="#31-gestion-de-discos-diskmgmtmsc">3.1. Gestión de Discos (diskmgmt.msc)</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#32-administrador-de-dispositivos-devmgmtmsc">3.2. Administrador de Dispositivos (devmgmt.msc)</a>
+    </li>
+        </ul>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#4-configuracion-de-la-seguridad-basica-en-windows">4. CONFIGURACIÓN DE LA SEGURIDAD BÁSICA EN WINDOWS</a>
+        <ul>
+    <li class="toctree-l3"><a class="reference internal" href="#41-proteccion-contra-virus-y-amenazas">4.1. Protección contra virus y amenazas</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#42-aislamiento-del-nucleo-core-isolation-vbs">4.2. Aislamiento del Núcleo (Core Isolation) / VBS</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#43-control-de-cuentas-de-usuario-uac-user-account-control">4.3. Control de Cuentas de Usuario (UAC - User Account Control)</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#44-bitlocker">4.4. BitLocker</a>
+    </li>
+        </ul>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#5-conectividad-de-red">5. CONECTIVIDAD DE RED</a>
+        <ul>
+    <li class="toctree-l3"><a class="reference internal" href="#51-perfiles-de-red-en-windows">5.1. Perfiles de Red en Windows</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#52-herramientas-de-diagnostico-de-red">5.2. Herramientas de diagnóstico de red</a>
+    </li>
+        </ul>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#6-proteccion-y-recuperacion-del-sistema">6. PROTECCIÓN Y RECUPERACIÓN DEL SISTEMA</a>
+        <ul>
+    <li class="toctree-l3"><a class="reference internal" href="#61-restaurar-sistema-system-restore">6.1. Restaurar Sistema (System Restore)</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#62-opciones-de-recuperacion-avanzadas-winre">6.2. Opciones de Recuperación Avanzadas (WinRE)</a>
+    </li>
+        </ul>
+    </li>
+    </ul>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema7/">Tema 7 - Conceptos de Bases de Datos</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema8/">Tema 8 - Sistemas Gestores de Bases de Datos</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema9/">Tema 9 - Ingeniería del Software</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema10/">Tema 10 - Lenguajes de Programación</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema11/">Tema 11 - Accesibilidad y Usabilidad Web</a>
+                  </li>
+              </ul>
+              <p class="caption"><span class="caption-text">Bloque Específico - Ofimática, Redes y Seguridad</span></p>
+              <ul>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema12/">Tema 12 - Herramientas Colaborativas M365</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema13/">Tema 13 - Ofimática y Configuración Outlook</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema14/">Tema 14 - Lenguaje SQL y SGBDR</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema15/">Tema 15 - Normativas Hardware y Compra Verde</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema16/">Tema 16 - Seguridad Endpoint y Malware</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema17/">Tema 17 - Seguridad Perimetral y VPN</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema18/">Tema 18 - Arquitectura Web y Protocolos HTTP</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema19/">Tema 19 - Direccionamiento IPv4 e IPv6</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema20/">Tema 20 - Redes LAN y Estándares IEEE 802</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema21/">Tema 21 - Redes WLAN y Seguridad 802.11</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema22/">Tema 22 - Criptografía y Certificados Digitales</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema23/">Tema 23 - Interoperabilidad y Red SARA</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema24/">Tema 24 - Esquema Nacional de Seguridad (ENS)</a>
+                  </li>
+              </ul>
+              <p class="caption"><span class="caption-text">Bloque Común - Legislación</span></p>
+              <ul>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema25/">Tema 25 - Estatuto Autonomía y Junta de Extremadura</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema26/">Tema 26 - Ley de Función Pública</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema27/">Tema 27 - Ley 39/2015 (Procedimiento Administrativo)</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema28/">Tema 28 - Ley 40/2015 (Régimen del Sector Público)</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema29/">Tema 29 - Protección de Datos (RGPD y LOPDGDD)</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema30/">Tema 30 - Políticas de Igualdad y PRL</a>
+                  </li>
+              </ul>
+      </div>
+    </div>
+    </nav>
+
+    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap">
+      <nav class="wy-nav-top" role="navigation" aria-label="Mobile navigation menu">
+          <i data-toggle="wy-nav-top" class="fa fa-bars"></i>
+          <a href="..">Temario Operador de Informática C1</a>
+        
+      </nav>
+      <div class="wy-nav-content">
+        <div class="rst-content"><div role="navigation" aria-label="breadcrumbs navigation">
+  <ul class="wy-breadcrumbs">
+    <li><a href=".." class="icon icon-home" aria-label="Docs"></a></li>
+          <li class="breadcrumb-item">Bloque Específico - Arquitectura, Sistemas y BBDD</li>
+      <li class="breadcrumb-item active">Tema 6 - Administración de Linux</li>
+    <li class="wy-breadcrumbs-aside">
+    </li>
+  </ul>
+  <hr/>
+</div>
+          <div role="main" class="document" itemscope="itemscope" itemtype="http://schema.org/Article">
+            <div class="section" itemprop="articleBody">
+              
+                <h1 id="tema-6-sistema-operativo-windows-11-instalacion-del-cliente-windows-interfaz-y-aplicaciones-gestion-de-discos-y-controladores-configuracion-de-la-seguridad-en-windows-conectividad-de-red-proteccion-y-recuperacion-del-sistema">TEMA 6: SISTEMA OPERATIVO WINDOWS 11: INSTALACIÓN DEL CLIENTE WINDOWS. INTERFAZ Y APLICACIONES. GESTIÓN DE DISCOS Y CONTROLADORES. CONFIGURACIÓN DE LA SEGURIDAD EN WINDOWS. CONECTIVIDAD DE RED. PROTECCIÓN Y RECUPERACIÓN DEL SISTEMA</h1>
+<hr />
+<h2 id="1-sistema-operativo-windows-11-introduccion-e-instalacion">1. SISTEMA OPERATIVO WINDOWS 11: INTRODUCCIÓN E INSTALACIÓN</h2>
+<p>Windows 11 es el sistema operativo cliente actual de Microsoft, construido sobre el núcleo (kernel) NT de Windows 10, pero con una profunda revisión estética (Fluent Design) y exigentes cambios en los requisitos de hardware enfocados en la seguridad.</p>
+<h3 id="11-requisitos-minimos-de-hardware-muy-importante">1.1. Requisitos Mínimos de Hardware (Muy importante)</h3>
+<p>Microsoft impuso restricciones estrictas para instalar Windows 11, lo que impide su instalación oficial en equipos antiguos de la Administración:</p>
+<ul>
+<li><strong>Procesador:</strong> 1 GHz o más rápido con 2 o más núcleos en un procesador de 64 bits compatible (Intel Gen 8 en adelante, AMD Ryzen serie 2000 en adelante). <strong>Ya no existe versión de 32 bits</strong>.</li>
+<li><strong>Memoria RAM:</strong> 4 GB mínimo.</li>
+<li><strong>Almacenamiento:</strong> Dispositivo de 64 GB o más.</li>
+<li><strong>Firmware del sistema:</strong> <strong>UEFI</strong> compatible con Arranque seguro (Secure Boot). Las BIOS "Legacy" ya no son compatibles.</li>
+<li><strong>Seguridad:</strong> Módulo de plataforma segura (<strong>TPM</strong>) versión <strong>2.0</strong>. (Suele ser una pregunta de examen clásica).</li>
+<li><strong>Tarjeta gráfica:</strong> Compatible con DirectX 12 o posterior con controlador WDDM 2.0.</li>
+</ul>
+<h3 id="12-metodos-de-instalacion">1.2. Métodos de Instalación</h3>
+<ul>
+<li><strong>Clean Install (Instalación limpia):</strong> Borra el disco duro completamente. Se realiza arrancando desde un medio de instalación (USB creado con la herramienta <em>Media Creation Tool</em> o mediante un archivo ISO).</li>
+<li><strong>In-place Upgrade (Actualización):</strong> Se instala sobre Windows 10 conservando archivos, configuraciones y aplicaciones. Se inicia desde dentro del propio Windows 10.</li>
+<li><strong>Despliegue Masivo (Enterprise):</strong> En las AAPP, no se instala equipo por equipo con un USB. Se utilizan herramientas como <strong>MDT</strong> (Microsoft Deployment Toolkit) o <strong>SCCM/MECM</strong> (Microsoft Endpoint Configuration Manager) para desplegar imágenes del sistema (archivos <code>.wim</code>) a través de la red (arranque PXE - Preboot eXecution Environment).</li>
+</ul>
+<hr />
+<h2 id="2-interfaz-y-aplicaciones">2. INTERFAZ Y APLICACIONES</h2>
+<p>Windows 11 introduce cambios visuales significativos para modernizar la experiencia de usuario.</p>
+<h3 id="21-novedades-de-la-interfaz-fluent-design">2.1. Novedades de la Interfaz (Fluent Design)</h3>
+<ul>
+<li><strong>Menú Inicio centrado:</strong> La barra de tareas y el botón de inicio se sitúan en el centro de la pantalla por defecto (aunque puede alinearse a la izquierda). Han desaparecido los "Live Tiles" (baldosas animadas) de Windows 10, sustituyéndose por iconos fijos (Aplicaciones ancladas) y una sección de "Recomendaciones" (archivos recientes).</li>
+<li><strong>Snap Layouts (Diseños de acoplamiento):</strong> Al pasar el ratón sobre el botón de maximizar de una ventana, aparece un menú emergente que permite organizar rápidamente múltiples ventanas en la pantalla (en mitades, tercios, cuartos).</li>
+<li><strong>Widgets:</strong> Un panel lateral dedicado (que reemplaza a "Noticias e intereses") que muestra información dinámica (clima, tráfico, noticias).</li>
+</ul>
+<h3 id="22-aplicaciones-integradas">2.2. Aplicaciones Integradas</h3>
+<ul>
+<li><strong>Microsoft Edge:</strong> El navegador web predeterminado, basado en el motor Chromium (el mismo que Google Chrome), sustituyendo definitivamente a Internet Explorer.</li>
+<li><strong>Teams:</strong> Integrado nativamente en la barra de tareas de Windows 11 para chats y videoconferencias.</li>
+<li><strong>Explorador de Archivos:</strong> Rediseñado con <strong>pestañas</strong> (tabs) al estilo navegador web y un menú contextual (clic derecho) simplificado.</li>
+</ul>
+<hr />
+<h2 id="3-gestion-de-discos-y-controladores">3. GESTIÓN DE DISCOS Y CONTROLADORES</h2>
+<p>Como operador, la gestión del hardware es una tarea de soporte básica.</p>
+<h3 id="31-gestion-de-discos-diskmgmtmsc">3.1. Gestión de Discos (<code>diskmgmt.msc</code>)</h3>
+<p>Es la herramienta gráfica principal para administrar el almacenamiento no volátil. Permite:</p>
+<ul>
+<li><strong>Inicializar discos nuevos:</strong> Asignar un estilo de partición.</li>
+<li><em>MBR (Master Boot Record):</em> El estándar antiguo. Limitado a discos de hasta 2 TB y a un máximo de 4 particiones primarias.</li>
+<li><em>GPT (GUID Partition Table):</em> El estándar moderno, obligatorio para arrancar Windows 11 (requerido por UEFI). Soporta discos de enormes capacidades y hasta 128 particiones primarias en Windows.</li>
+<li><strong>Formatear particiones:</strong> Asignar un sistema de archivos. En Windows, el estándar es <strong>NTFS</strong> (New Technology File System), que soporta cifrado, cuotas, permisos a nivel de archivo y compresión. FAT32 y exFAT se reservan para pendrives.</li>
+<li><strong>Redimensionar:</strong> Reducir o extender volúmenes (particiones) en caliente sin perder datos.</li>
+<li><strong>Asignar letras de unidad:</strong> Cambiar la letra (D:, E:, etc.) a una unidad o montar un disco en una carpeta vacía de NTFS.</li>
+</ul>
+<h3 id="32-administrador-de-dispositivos-devmgmtmsc">3.2. Administrador de Dispositivos (<code>devmgmt.msc</code>)</h3>
+<p>Es la consola centralizada para gestionar el hardware y sus <strong>controladores (drivers)</strong>. Un controlador es un pequeño programa que permite al núcleo del SO comunicarse con un componente físico específico.</p>
+<ul>
+<li><strong>Iconos de advertencia:</strong> Un triángulo amarillo con signo de exclamación indica que el dispositivo tiene un problema o falta su driver. Una flecha hacia abajo indica que el dispositivo está deshabilitado.</li>
+<li><strong>Acciones:</strong> Permite actualizar, deshabilitar, desinstalar o "Revertir al controlador anterior" (Rollback) si una nueva actualización causa pantallazos azules.</li>
+</ul>
+<hr />
+<h2 id="4-configuracion-de-la-seguridad-basica-en-windows">4. CONFIGURACIÓN DE LA SEGURIDAD BÁSICA EN WINDOWS</h2>
+<p>Windows 11 centraliza sus defensas en la aplicación <strong>Seguridad de Windows</strong> (anteriormente Windows Defender).</p>
+<h3 id="41-proteccion-contra-virus-y-amenazas">4.1. Protección contra virus y amenazas</h3>
+<p>Es el motor antivirus/antimalware nativo. Ofrece protección en tiempo real contra software malicioso, escaneo periódico y protección contra ransomware (mediante la función "Acceso controlado a carpetas", que impide que aplicaciones no autorizadas modifiquen archivos de las carpetas de usuario).</p>
+<h3 id="42-aislamiento-del-nucleo-core-isolation-vbs">4.2. Aislamiento del Núcleo (Core Isolation) / VBS</h3>
+<p>Es una de las características de seguridad más potentes (y exigentes a nivel de CPU) de Windows 11. Utiliza la virtualización basada en hardware (<strong>VBS</strong>) para crear un área de memoria segura, completamente aislada del sistema operativo normal. Dentro de este enclave se protege el código de seguridad crítico, impidiendo que el malware lo modifique, incluso si el malware ha conseguido privilegios de administrador.</p>
+<h3 id="43-control-de-cuentas-de-usuario-uac-user-account-control">4.3. Control de Cuentas de Usuario (UAC - User Account Control)</h3>
+<p>Mecanismo de seguridad que mitiga el impacto del malware. Evita que los usuarios estándar realicen cambios que afecten a todo el sistema (instalar programas, cambiar el registro). Cuando se requiere, la pantalla se oscurece (Escritorio Seguro) y aparece una ventana de diálogo pidiendo la contraseña de un Administrador para elevar privilegios temporalmente.</p>
+<h3 id="44-bitlocker">4.4. BitLocker</h3>
+<p>Es la herramienta de <strong>cifrado de volumen completo</strong> de Microsoft (disponible en las versiones Pro y Enterprise, que son las usadas en la Junta). Cifra todo el disco duro utilizando el chip <strong>TPM</strong> de la placa base para guardar las claves criptográficas. Protege los datos confidenciales de la Administración si un portátil es robado o perdido; sin la contraseña o el chip original, los datos son ilegibles.</p>
+<hr />
+<h2 id="5-conectividad-de-red">5. CONECTIVIDAD DE RED</h2>
+<p>La configuración de red permite al equipo comunicarse en la LAN del organismo y acceder a Internet.</p>
+<h3 id="51-perfiles-de-red-en-windows">5.1. Perfiles de Red en Windows</h3>
+<p>El Firewall de Windows Defender aplica reglas de seguridad diferentes (bloquear puertos, permitir descubrimiento de equipos) dependiendo del perfil asignado a la conexión:</p>
+<ul>
+<li><strong>Red Pública:</strong> (Aeropuertos, cafeterías). Oculta el PC a otros equipos de la red y desactiva la compartición de archivos y carpetas. <strong>Máxima seguridad.</strong></li>
+<li><strong>Red Privada:</strong> (Casa, entorno de trabajo). Permite que el PC sea "descubierto" por otros dispositivos (impresoras de red, carpetas compartidas). Se asume que los equipos conectados son de confianza.</li>
+<li><strong>Red de Dominio:</strong> Perfil automático y administrado centralizadamente que se aplica cuando el equipo está unido a un dominio corporativo (Active Directory).</li>
+</ul>
+<h3 id="52-herramientas-de-diagnostico-de-red">5.2. Herramientas de diagnóstico de red</h3>
+<p>En consola (CMD o PowerShell):</p>
+<ul>
+<li><code>ipconfig /all</code>: Muestra toda la configuración TCP/IP de las tarjetas de red.</li>
+<li><code>ping</code>: Comprueba la conectividad básica con otro equipo usando paquetes ICMP.</li>
+<li><code>tracert</code>: Traza la ruta (los routers por los que pasa) que sigue un paquete hasta su destino.</li>
+<li><code>nslookup</code>: Consulta al servidor DNS para traducir un nombre de dominio en su dirección IP.</li>
+</ul>
+<hr />
+<h2 id="6-proteccion-y-recuperacion-del-sistema">6. PROTECCIÓN Y RECUPERACIÓN DEL SISTEMA</h2>
+<p>Los mecanismos para devolver un equipo inestable a un estado operativo sin necesidad de formatearlo por completo.</p>
+<h3 id="61-restaurar-sistema-system-restore">6.1. Restaurar Sistema (System Restore)</h3>
+<p>Crea periódicamente "instantáneas" del sistema operativo llamadas <strong>Puntos de Restauración</strong>. Estos puntos se crean automáticamente antes de eventos importantes (instalar un driver, una gran actualización de Windows Update o un programa nuevo). Si el equipo se vuelve inestable, el operador puede volver a un punto de restauración anterior. <strong>Importante:</strong> Restaura el registro, los drivers y programas, pero <em>no</em> afecta ni borra los archivos personales del usuario (documentos, fotos).</p>
+<h3 id="62-opciones-de-recuperacion-avanzadas-winre">6.2. Opciones de Recuperación Avanzadas (WinRE)</h3>
+<p>El Entorno de Recuperación de Windows (Windows RE) es un SO mínimo que reside en una partición oculta del disco duro. Se activa automáticamente si Windows falla al arrancar dos veces seguidas, o se puede forzar manteniendo presionada la tecla <em>Shift</em> al hacer clic en "Reiniciar".</p>
+<ul>
+<li>Permite acceder a herramientas de solución de problemas (Símbolo del sistema, Reparación de inicio, Restaurar sistema) antes de que cargue el entorno gráfico de Windows.</li>
+<li><strong>Restablecer este PC:</strong> Reinstala Windows 11 devolviéndolo a sus valores de fábrica. Permite elegir entre "Conservar mis archivos" o "Quitar todo" (borrado seguro para dar de baja el equipo).</li>
+</ul>
+              
+            </div>
+          </div><footer>
+    <div class="rst-footer-buttons" role="navigation" aria-label="Footer Navigation">
+        <a href="../Tema5/" class="btn btn-neutral float-left" title="Tema 5 - Administración de Windows"><span class="icon icon-circle-arrow-left"></span> Previous</a>
+        <a href="../Tema7/" class="btn btn-neutral float-right" title="Tema 7 - Conceptos de Bases de Datos">Next <span class="icon icon-circle-arrow-right"></span></a>
+    </div>
+
+  <hr/>
+
+  <div role="contentinfo">
+    <!-- Copyright etc -->
+  </div>
+
+  Built with <a href="https://www.mkdocs.org/">MkDocs</a> using a <a href="https://github.com/readthedocs/sphinx_rtd_theme">theme</a> provided by <a href="https://readthedocs.org">Read the Docs</a>.
+</footer>
+          
+        </div>
+      </div>
+
+    </section>
+
+  </div>
+
+  <div class="rst-versions" role="note" aria-label="Versions">
+  <span class="rst-current-version" data-toggle="rst-current-version">
+    
+    
+      <span><a href="../Tema5/" style="color: #fcfcfc">&laquo; Previous</a></span>
+    
+    
+      <span><a href="../Tema7/" style="color: #fcfcfc">Next &raquo;</a></span>
+    
+  </span>
+</div>
+    <script src="../js/jquery-3.6.0.min.js"></script>
+    <script>var base_url = "..";</script>
+    <script src="../js/theme_extra.js"></script>
+    <script src="../js/theme.js"></script>
+      <script src="../search/main.js"></script>
+    <script>
+        jQuery(function () {
+            SphinxRtdTheme.Navigation.enable(true);
+        });
+    </script>
+
+</body>
+</html>

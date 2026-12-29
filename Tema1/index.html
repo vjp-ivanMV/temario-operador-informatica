@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html class="writer-html5" lang="en" >
+<head>
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+      <link rel="shortcut icon" href="../img/favicon.ico" />
+    <title>Tema 1 - Arquitectura de Ordenadores - Temario Operador de Informática C1</title>
+    <link rel="stylesheet" href="../css/theme.css" />
+    <link rel="stylesheet" href="../css/theme_extra.css" />
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/styles/github.min.css" />
+    
+      <script>
+        // Current page data
+        var mkdocs_page_name = "Tema 1 - Arquitectura de Ordenadores";
+        var mkdocs_page_input_path = "Tema1.md";
+        var mkdocs_page_url = null;
+      </script>
+    
+    <!--[if lt IE 9]>
+      <script src="../js/html5shiv.min.js"></script>
+    <![endif]-->
+      <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/highlight.min.js"></script>
+      <script>hljs.highlightAll();</script> 
+</head>
+
+<body class="wy-body-for-nav" role="document">
+
+  <div class="wy-grid-for-nav">
+    <nav data-toggle="wy-nav-shift" class="wy-nav-side stickynav">
+    <div class="wy-side-scroll">
+      <div class="wy-side-nav-search">
+          <a href=".." class="icon icon-home"> Temario Operador de Informática C1
+        </a><div role="search">
+  <form id ="rtd-search-form" class="wy-form" action="../search.html" method="get">
+      <input type="text" name="q" placeholder="Search docs" aria-label="Search docs" title="Type search term here" />
+  </form>
+</div>
+      </div>
+
+      <div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="Navigation menu">
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="..">Inicio</a>
+                </li>
+              </ul>
+              <p class="caption"><span class="caption-text">Bloque Específico - Arquitectura, Sistemas y BBDD</span></p>
+              <ul class="current">
+                  <li class="toctree-l1 current"><a class="reference internal current" href="#">Tema 1 - Arquitectura de Ordenadores</a>
+    <ul class="current">
+    <li class="toctree-l2"><a class="reference internal" href="#1-el-sistema-de-informacion-si">1. EL SISTEMA DE INFORMACIÓN (SI)</a>
+        <ul>
+    <li class="toctree-l3"><a class="reference internal" href="#11-elementos-constitutivos-de-un-si">1.1. Elementos Constitutivos de un SI</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#12-caracteristicas-y-funciones-de-un-si">1.2. Características y Funciones de un SI</a>
+    </li>
+        </ul>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#2-arquitectura-de-ordenadores">2. ARQUITECTURA DE ORDENADORES</a>
+        <ul>
+    <li class="toctree-l3"><a class="reference internal" href="#21-el-modelo-de-von-neumann">2.1. El Modelo de Von Neumann</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#22-arquitectura-harvard">2.2. Arquitectura Harvard</a>
+    </li>
+        </ul>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#3-componentes-internos-de-los-equipos-microinformaticos">3. COMPONENTES INTERNOS DE LOS EQUIPOS MICROINFORMÁTICOS</a>
+        <ul>
+    <li class="toctree-l3"><a class="reference internal" href="#31-la-placa-base-motherboard-mainboard">3.1. La Placa Base (Motherboard / Mainboard)</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#32-el-microprocesador-cpu">3.2. El Microprocesador (CPU)</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#33-la-memoria-ram-random-access-memory">3.3. La Memoria RAM (Random Access Memory)</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#34-sistemas-de-almacenamiento-interno">3.4. Sistemas de Almacenamiento Interno</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#35-la-fuente-de-alimentacion-psu-power-supply-unit">3.5. La Fuente de Alimentación (PSU - Power Supply Unit)</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#36-sistema-de-refrigeracion">3.6. Sistema de Refrigeración</a>
+    </li>
+        </ul>
+    </li>
+    </ul>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema2/">Tema 2 - Periféricos y Almacenamiento</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema3/">Tema 3 - Representación de la Información</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema4/">Tema 4 - Sistemas Operativos Generales</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema5/">Tema 5 - Administración de Windows</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema6/">Tema 6 - Administración de Linux</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema7/">Tema 7 - Conceptos de Bases de Datos</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema8/">Tema 8 - Sistemas Gestores de Bases de Datos</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema9/">Tema 9 - Ingeniería del Software</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema10/">Tema 10 - Lenguajes de Programación</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema11/">Tema 11 - Accesibilidad y Usabilidad Web</a>
+                  </li>
+              </ul>
+              <p class="caption"><span class="caption-text">Bloque Específico - Ofimática, Redes y Seguridad</span></p>
+              <ul>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema12/">Tema 12 - Herramientas Colaborativas M365</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema13/">Tema 13 - Ofimática y Configuración Outlook</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema14/">Tema 14 - Lenguaje SQL y SGBDR</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema15/">Tema 15 - Normativas Hardware y Compra Verde</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema16/">Tema 16 - Seguridad Endpoint y Malware</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema17/">Tema 17 - Seguridad Perimetral y VPN</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema18/">Tema 18 - Arquitectura Web y Protocolos HTTP</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema19/">Tema 19 - Direccionamiento IPv4 e IPv6</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema20/">Tema 20 - Redes LAN y Estándares IEEE 802</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema21/">Tema 21 - Redes WLAN y Seguridad 802.11</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema22/">Tema 22 - Criptografía y Certificados Digitales</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema23/">Tema 23 - Interoperabilidad y Red SARA</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema24/">Tema 24 - Esquema Nacional de Seguridad (ENS)</a>
+                  </li>
+              </ul>
+              <p class="caption"><span class="caption-text">Bloque Común - Legislación</span></p>
+              <ul>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema25/">Tema 25 - Estatuto Autonomía y Junta de Extremadura</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema26/">Tema 26 - Ley de Función Pública</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema27/">Tema 27 - Ley 39/2015 (Procedimiento Administrativo)</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema28/">Tema 28 - Ley 40/2015 (Régimen del Sector Público)</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema29/">Tema 29 - Protección de Datos (RGPD y LOPDGDD)</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema30/">Tema 30 - Políticas de Igualdad y PRL</a>
+                  </li>
+              </ul>
+      </div>
+    </div>
+    </nav>
+
+    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap">
+      <nav class="wy-nav-top" role="navigation" aria-label="Mobile navigation menu">
+          <i data-toggle="wy-nav-top" class="fa fa-bars"></i>
+          <a href="..">Temario Operador de Informática C1</a>
+        
+      </nav>
+      <div class="wy-nav-content">
+        <div class="rst-content"><div role="navigation" aria-label="breadcrumbs navigation">
+  <ul class="wy-breadcrumbs">
+    <li><a href=".." class="icon icon-home" aria-label="Docs"></a></li>
+          <li class="breadcrumb-item">Bloque Específico - Arquitectura, Sistemas y BBDD</li>
+      <li class="breadcrumb-item active">Tema 1 - Arquitectura de Ordenadores</li>
+    <li class="wy-breadcrumbs-aside">
+    </li>
+  </ul>
+  <hr/>
+</div>
+          <div role="main" class="document" itemscope="itemscope" itemtype="http://schema.org/Article">
+            <div class="section" itemprop="articleBody">
+              
+                <h1 id="tema-1-elementos-constitutivos-de-un-sistema-de-informacion-arquitectura-de-ordenadores-y-componentes-internos">TEMA 1: ELEMENTOS CONSTITUTIVOS DE UN SISTEMA DE INFORMACIÓN. ARQUITECTURA DE ORDENADORES Y COMPONENTES INTERNOS</h1>
+<hr />
+<h2 id="1-el-sistema-de-informacion-si">1. EL SISTEMA DE INFORMACIÓN (SI)</h2>
+<p>Un <strong>Sistema de Información (SI)</strong> se define como un conjunto de elementos interrelacionados que recogen (entrada), manipulan (proceso), almacenan y distribuyen (salida) datos e información, y proporcionan un mecanismo de retroalimentación (feedback) para cumplir un objetivo determinado.</p>
+<p>En el contexto de las Administraciones Públicas, el objetivo principal de un SI es dar soporte a los procesos operativos, la toma de decisiones y el control interno, garantizando la disponibilidad, integridad y confidencialidad de la información pública.</p>
+<h3 id="11-elementos-constitutivos-de-un-si">1.1. Elementos Constitutivos de un SI</h3>
+<p>Todo Sistema de Información está compuesto por seis elementos fundamentales que interactúan entre sí:</p>
+<ol>
+<li><strong>Hardware (Recursos físicos):</strong> Los equipos informáticos, servidores, dispositivos de almacenamiento, periféricos y equipos de comunicaciones (routers, switches).</li>
+<li><strong>Software (Recursos lógicos):</strong> Los programas de sistemas (Sistemas Operativos) y los programas de aplicación (bases de datos, ofimática, ERP corporativos).</li>
+<li><strong>Bases de Datos (Recursos de datos):</strong> El conjunto de datos organizados, estructurados y almacenados que dan soporte a las operaciones de la organización.</li>
+<li><strong>Redes (Recursos de comunicaciones):</strong> Los medios de transmisión (cableado, fibra, wifi) y protocolos que permiten compartir recursos e información.</li>
+<li><strong>Personas (Recursos humanos):</strong> Desde los usuarios finales (personal administrativo, ciudadanos) hasta el personal técnico (operadores, administradores de sistemas, desarrolladores).</li>
+<li><strong>Procedimientos (Reglas):</strong> Las políticas, manuales, normativas legales (ej. ENS, LOPDGDD) y rutinas operativas que determinan cómo deben usarse los demás recursos.</li>
+</ol>
+<h3 id="12-caracteristicas-y-funciones-de-un-si">1.2. Características y Funciones de un SI</h3>
+<p>Un SI eficaz en el entorno público debe cumplir las siguientes características:</p>
+<ul>
+<li><strong>Fiabilidad:</strong> La información debe ser exacta y estar libre de errores.</li>
+<li><strong>Relevancia y Oportunidad:</strong> Debe proporcionar la información necesaria en el momento adecuado para la toma de decisiones.</li>
+<li><strong>Integración:</strong> Capacidad de intercambiar datos con otros sistemas (interoperabilidad).</li>
+<li><strong>Seguridad:</strong> Garantizar la confidencialidad y la protección contra accesos no autorizados.</li>
+</ul>
+<p><strong>Las funciones básicas de todo SI son cuatro:</strong></p>
+<ol>
+<li><strong>Captura (Entrada):</strong> Recolección de datos crudos, ya sea de forma manual (teclado, escáner) o automática (sensores, importación de archivos).</li>
+<li><strong>Procesamiento:</strong> Transformación de los datos crudos en información significativa (cálculos, clasificación, ordenación).</li>
+<li><strong>Almacenamiento:</strong> Conservación de la información y los datos en estructuras permanentes (Bases de datos, Data Warehouses) para su uso futuro.</li>
+<li><strong>Distribución (Salida):</strong> Transferencia de la información procesada a las personas o sistemas que la utilizarán (informes, pantallas, interfaces API).</li>
+</ol>
+<hr />
+<h2 id="2-arquitectura-de-ordenadores">2. ARQUITECTURA DE ORDENADORES</h2>
+<p>La arquitectura de ordenadores es el diseño conceptual y la estructura operacional fundamental de un sistema informático. Define cómo interactúan los componentes de hardware para ejecutar el software.</p>
+<h3 id="21-el-modelo-de-von-neumann">2.1. El Modelo de Von Neumann</h3>
+<p>La inmensa mayoría de los ordenadores actuales (desde un PC de escritorio hasta un servidor de la Junta) se basan en la arquitectura de John von Neumann, descrita en 1945.</p>
+<p>Su principio fundamental es el de <strong>"Programa Almacenado"</strong>: tanto los datos como las instrucciones del programa que los manipula se almacenan en la misma memoria de lectura-escritura (RAM).</p>
+<p><strong>Componentes del modelo de Von Neumann:</strong></p>
+<ol>
+<li><strong>Unidad Central de Procesamiento (CPU):</strong> Es el "cerebro". Se encarga de leer, decodificar y ejecutar las instrucciones. A su vez, se divide en:<ul>
+<li><strong>Unidad de Control (UC):</strong> Coordina y dirige el funcionamiento de todos los componentes del sistema. Lee las instrucciones de la memoria, las decodifica y envía señales de control al resto del hardware para ejecutarlas.</li>
+<li><strong>Unidad Aritmético-Lógica (ALU):</strong> Realiza las operaciones matemáticas (suma, resta) y las operaciones lógicas (AND, OR, NOT, comparaciones).</li>
+<li><strong>Registros:</strong> Pequeñas y ultrarrápidas áreas de almacenamiento interno dentro de la CPU (ej. el Contador de Programa - PC, que indica la dirección de la siguiente instrucción).</li>
+</ul>
+</li>
+<li><strong>Memoria Principal (RAM):</strong> Almacena de forma temporal los programas en ejecución y los datos con los que están trabajando. Es volátil.</li>
+<li><strong>Sistema de Entrada/Salida (E/S):</strong> Permite la comunicación del ordenador con el mundo exterior (teclado, monitor, discos duros).</li>
+<li><strong>Buses del Sistema:</strong> Son los canales físicos de comunicación (pistas de cobre en la placa base) por donde viaja la información entre la CPU, la memoria y la E/S. Se dividen en:<ul>
+<li><em>Bus de Datos:</em> Transporta la información en sí.</li>
+<li><em>Bus de Direcciones:</em> Indica la ubicación en memoria donde se debe leer o escribir el dato.</li>
+<li><em>Bus de Control:</em> Transporta las órdenes y señales de sincronización desde la Unidad de Control.</li>
+</ul>
+</li>
+</ol>
+<p><strong>El Cuello de Botella de Von Neumann:</strong>
+Dado que la memoria RAM es mucho más lenta que la CPU, y que comparten un único bus, el procesador pasa gran parte de su tiempo "esperando" a que lleguen los datos. Para mitigar este problema, las arquitecturas modernas implementan la <strong>Memoria Caché</strong>.</p>
+<h3 id="22-arquitectura-harvard">2.2. Arquitectura Harvard</h3>
+<p>A diferencia de Von Neumann, la arquitectura Harvard (usada principalmente en microcontroladores y DSPs) utiliza memorias físicas separadas y buses distintos para los datos y para las instrucciones. Esto permite a la CPU leer una instrucción y leer/escribir un dato simultáneamente, eliminando el cuello de botella, aunque su diseño es más complejo y costoso.</p>
+<hr />
+<h2 id="3-componentes-internos-de-los-equipos-microinformaticos">3. COMPONENTES INTERNOS DE LOS EQUIPOS MICROINFORMÁTICOS</h2>
+<p>Un equipo microinformático (PC, Workstation, Servidor pequeño) está compuesto por una serie de elementos físicos interconectados.</p>
+<h3 id="31-la-placa-base-motherboard-mainboard">3.1. La Placa Base (Motherboard / Mainboard)</h3>
+<p>Es la placa de circuito impreso principal (PCB). Todos los demás componentes se conectan a ella directa o indirectamente. Contiene los buses del sistema que permiten la comunicación.</p>
+<p><strong>Elementos integrados en la Placa Base:</strong></p>
+<ul>
+<li><strong>Zócalo (Socket):</strong> Receptáculo físico donde se inserta el microprocesador. (Ej. LGA 1700 para Intel, AM5 para AMD).</li>
+<li><strong>El Chipset:</strong> Es el conjunto de circuitos integrados diseñados para coordinar la comunicación entre la CPU y el resto de periféricos. Tradicionalmente se dividía en dos:</li>
+<li><em>Northbridge (Puente Norte):</em> Gestionaba el tráfico de altísima velocidad (RAM y tarjeta gráfica PCIe). Hoy en día, sus funciones están integradas dentro del propio procesador.</li>
+<li><em>Southbridge (Puente Sur):</em> Gestiona las conexiones más lentas (USB, SATA, Audio, LAN, BIOS). Es lo que hoy se suele denominar PCH (Platform Controller Hub).</li>
+<li><strong>Ranuras de Memoria (Slots DIMM/SO-DIMM):</strong> Donde se insertan los módulos de memoria RAM.</li>
+<li><strong>Ranuras de Expansión (PCIe):</strong> Para conectar tarjetas adicionales (tarjetas gráficas, controladoras de red, tarjetas de sonido). El estándar actual es PCI Express (PCIe).</li>
+<li><strong>Conectores de Almacenamiento:</strong> Interfaces SATA III (discos mecánicos o SSD SATA) y ranuras M.2 (para unidades SSD NVMe de alta velocidad).</li>
+<li><strong>BIOS / UEFI:</strong> Es el firmware grabado en un chip de memoria Flash de sólo lectura. Es el primer programa que se ejecuta al encender el PC para inicializar y probar el hardware (POST - Power-On Self Test) antes de cargar el Sistema Operativo. UEFI es el estándar moderno que sustituye a la BIOS tradicional, ofreciendo interfaz gráfica, uso del ratón y soporte para discos mayores de 2TB (mediante particionado GPT).</li>
+<li><strong>Pila CMOS (CR2032):</strong> Una pequeña batería de botón que mantiene la energía para que un pequeño chip de memoria volátil (CMOS) conserve la configuración de la BIOS/UEFI y el reloj del sistema (RTC) cuando el PC está desenchufado.</li>
+</ul>
+<h3 id="32-el-microprocesador-cpu">3.2. El Microprocesador (CPU)</h3>
+<p>Es el circuito integrado más complejo del sistema. Su rendimiento se mide por varios factores:</p>
+<ul>
+<li><strong>Frecuencia de Reloj:</strong> Se mide en Gigahercios (GHz) e indica el número de ciclos de instrucciones que puede ejecutar por segundo.</li>
+<li><strong>Número de Núcleos (Cores) e Hilos (Threads):</strong> Los procesadores actuales son multicore, lo que significa que contienen múltiples CPU físicas en un solo chip. Tecnologías como Hyper-Threading (Intel) o SMT (AMD) permiten que cada núcleo físico maneje dos hilos lógicos, mejorando la multitarea.</li>
+<li><strong>Memoria Caché:</strong> Es una memoria estática (SRAM) ultrarrápida integrada en el procesador que almacena los datos de uso frecuente para no tener que pedirlos a la RAM. Se divide en tres niveles (L1 - más rápida y pequeña; L2 - intermedia; L3 - más lenta, grande y compartida entre todos los núcleos).</li>
+</ul>
+<h3 id="33-la-memoria-ram-random-access-memory">3.3. La Memoria RAM (Random Access Memory)</h3>
+<p>Es la memoria principal de trabajo. Es volátil (pierde la información al apagarse). El estándar actual en equipos nuevos es <strong>DDR4</strong> y <strong>DDR5</strong> (Double Data Rate). Se conecta en los módulos DIMM de la placa base. Su función es almacenar los programas y datos que la CPU necesita ejecutar en el momento presente.</p>
+<h3 id="34-sistemas-de-almacenamiento-interno">3.4. Sistemas de Almacenamiento Interno</h3>
+<p>Almacenamiento masivo no volátil donde reside el Sistema Operativo, los programas y los datos del usuario.</p>
+<ul>
+<li><strong>HDD (Hard Disk Drive):</strong> Discos duros mecánicos y magnéticos. Son más lentos, frágiles y ruidosos, pero ofrecen gran capacidad a bajo coste. Se conectan por cable SATA.</li>
+<li><strong>SSD (Solid State Drive):</strong> Unidades de estado sólido basadas en memoria Flash NAND (sin partes móviles). Son muchísimo más rápidos, silenciosos y resistentes a golpes.</li>
+<li><em>SSD SATA:</em> Tienen formato de 2.5 pulgadas y están limitados por la velocidad del bus SATA III (aprox. 600 MB/s).</li>
+<li><em>SSD M.2 NVMe:</em> Tienen formato de tarjeta pequeña (semejante a una memoria RAM pequeña) y utilizan el protocolo NVMe sobre el bus PCI Express, alcanzando velocidades teóricas superiores a los 7.000 MB/s (en PCIe Gen4).</li>
+</ul>
+<h3 id="35-la-fuente-de-alimentacion-psu-power-supply-unit">3.5. La Fuente de Alimentación (PSU - Power Supply Unit)</h3>
+<p>Componente crítico que convierte la corriente alterna (AC) de la red eléctrica en corriente continua (DC) estabilizada y en los diferentes voltajes (12V, 5V, 3.3V) que requieren los componentes internos del equipo. Su eficiencia energética se certifica mediante el estándar "80 PLUS" (Bronze, Silver, Gold, Platinum, Titanium).</p>
+<h3 id="36-sistema-de-refrigeracion">3.6. Sistema de Refrigeración</h3>
+<p>Dada la alta concentración de transistores, la CPU y la GPU generan mucho calor por el Efecto Joule. Es imprescindible el uso de:</p>
+<ul>
+<li><strong>Disipador térmico:</strong> Bloque metálico (aluminio o cobre) con aletas que absorbe el calor del chip (facilitado por la pasta térmica).</li>
+<li><strong>Ventilador:</strong> Fuerza el flujo de aire a través de las aletas del disipador para expulsar el calor (refrigeración activa por aire). En sistemas de alto rendimiento o servidores se puede emplear refrigeración líquida.</li>
+</ul>
+              
+            </div>
+          </div><footer>
+    <div class="rst-footer-buttons" role="navigation" aria-label="Footer Navigation">
+        <a href=".." class="btn btn-neutral float-left" title="Inicio"><span class="icon icon-circle-arrow-left"></span> Previous</a>
+        <a href="../Tema2/" class="btn btn-neutral float-right" title="Tema 2 - Periféricos y Almacenamiento">Next <span class="icon icon-circle-arrow-right"></span></a>
+    </div>
+
+  <hr/>
+
+  <div role="contentinfo">
+    <!-- Copyright etc -->
+  </div>
+
+  Built with <a href="https://www.mkdocs.org/">MkDocs</a> using a <a href="https://github.com/readthedocs/sphinx_rtd_theme">theme</a> provided by <a href="https://readthedocs.org">Read the Docs</a>.
+</footer>
+          
+        </div>
+      </div>
+
+    </section>
+
+  </div>
+
+  <div class="rst-versions" role="note" aria-label="Versions">
+  <span class="rst-current-version" data-toggle="rst-current-version">
+    
+    
+      <span><a href=".." style="color: #fcfcfc">&laquo; Previous</a></span>
+    
+    
+      <span><a href="../Tema2/" style="color: #fcfcfc">Next &raquo;</a></span>
+    
+  </span>
+</div>
+    <script src="../js/jquery-3.6.0.min.js"></script>
+    <script>var base_url = "..";</script>
+    <script src="../js/theme_extra.js"></script>
+    <script src="../js/theme.js"></script>
+      <script src="../search/main.js"></script>
+    <script>
+        jQuery(function () {
+            SphinxRtdTheme.Navigation.enable(true);
+        });
+    </script>
+
+</body>
+</html>

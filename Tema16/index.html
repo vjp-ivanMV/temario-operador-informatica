@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html class="writer-html5" lang="en" >
+<head>
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+      <link rel="shortcut icon" href="../img/favicon.ico" />
+    <title>Tema 16 - Seguridad Endpoint y Malware - Temario Operador de Informática C1</title>
+    <link rel="stylesheet" href="../css/theme.css" />
+    <link rel="stylesheet" href="../css/theme_extra.css" />
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/styles/github.min.css" />
+    
+      <script>
+        // Current page data
+        var mkdocs_page_name = "Tema 16 - Seguridad Endpoint y Malware";
+        var mkdocs_page_input_path = "Tema16.md";
+        var mkdocs_page_url = null;
+      </script>
+    
+    <!--[if lt IE 9]>
+      <script src="../js/html5shiv.min.js"></script>
+    <![endif]-->
+      <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/highlight.min.js"></script>
+      <script>hljs.highlightAll();</script> 
+</head>
+
+<body class="wy-body-for-nav" role="document">
+
+  <div class="wy-grid-for-nav">
+    <nav data-toggle="wy-nav-shift" class="wy-nav-side stickynav">
+    <div class="wy-side-scroll">
+      <div class="wy-side-nav-search">
+          <a href=".." class="icon icon-home"> Temario Operador de Informática C1
+        </a><div role="search">
+  <form id ="rtd-search-form" class="wy-form" action="../search.html" method="get">
+      <input type="text" name="q" placeholder="Search docs" aria-label="Search docs" title="Type search term here" />
+  </form>
+</div>
+      </div>
+
+      <div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="Navigation menu">
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="..">Inicio</a>
+                </li>
+              </ul>
+              <p class="caption"><span class="caption-text">Bloque Específico - Arquitectura, Sistemas y BBDD</span></p>
+              <ul>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema1/">Tema 1 - Arquitectura de Ordenadores</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema2/">Tema 2 - Periféricos y Almacenamiento</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema3/">Tema 3 - Representación de la Información</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema4/">Tema 4 - Sistemas Operativos Generales</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema5/">Tema 5 - Administración de Windows</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema6/">Tema 6 - Administración de Linux</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema7/">Tema 7 - Conceptos de Bases de Datos</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema8/">Tema 8 - Sistemas Gestores de Bases de Datos</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema9/">Tema 9 - Ingeniería del Software</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema10/">Tema 10 - Lenguajes de Programación</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema11/">Tema 11 - Accesibilidad y Usabilidad Web</a>
+                  </li>
+              </ul>
+              <p class="caption"><span class="caption-text">Bloque Específico - Ofimática, Redes y Seguridad</span></p>
+              <ul class="current">
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema12/">Tema 12 - Herramientas Colaborativas M365</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema13/">Tema 13 - Ofimática y Configuración Outlook</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema14/">Tema 14 - Lenguaje SQL y SGBDR</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema15/">Tema 15 - Normativas Hardware y Compra Verde</a>
+                  </li>
+                  <li class="toctree-l1 current"><a class="reference internal current" href="#">Tema 16 - Seguridad Endpoint y Malware</a>
+    <ul class="current">
+    <li class="toctree-l2"><a class="reference internal" href="#1-introduccion-a-la-seguridad-en-el-endpoint">1. INTRODUCCIÓN A LA SEGURIDAD EN EL ENDPOINT</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#2-mecanismos-de-infeccion-vectores-de-ataque">2. MECANISMOS DE INFECCIÓN (VECTORES DE ATAQUE)</a>
+        <ul>
+    <li class="toctree-l3"><a class="reference internal" href="#21-ingenieria-social-y-phishing">2.1. Ingeniería Social y Phishing</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#22-explotacion-de-vulnerabilidades-exploits">2.2. Explotación de Vulnerabilidades (Exploits)</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#23-dispositivos-extraibles-usb">2.3. Dispositivos Extraíbles (USB)</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#24-macros-maliciosas-office">2.4. Macros Maliciosas (Office)</a>
+    </li>
+        </ul>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#3-mecanismos-de-proteccion-en-los-sistemas-operativos">3. MECANISMOS DE PROTECCIÓN EN LOS SISTEMAS OPERATIVOS</a>
+        <ul>
+    <li class="toctree-l3"><a class="reference internal" href="#31-control-de-cuentas-de-usuario-uac-user-account-control">3.1. Control de Cuentas de Usuario (UAC - User Account Control)</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#32-aislamiento-y-virtualizacion-sandboxing">3.2. Aislamiento y Virtualización (Sandboxing)</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#33-politicas-de-ejecucion-gpos-y-applocker">3.3. Políticas de Ejecución (GPOs) y AppLocker</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#34-cortafuegos-firewall-local">3.4. Cortafuegos (Firewall Local)</a>
+    </li>
+        </ul>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#4-antivirus-y-soluciones-edr">4. ANTIVIRUS Y SOLUCIONES EDR</a>
+        <ul>
+    <li class="toctree-l3"><a class="reference internal" href="#41-antivirus-tradicional-basado-en-firmas">4.1. Antivirus Tradicional (Basado en Firmas)</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#42-analisis-heuristico-y-edr-endpoint-detection-and-response">4.2. Análisis Heurístico y EDR (Endpoint Detection and Response)</a>
+    </li>
+        </ul>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#5-taxonomia-del-malware-software-malicioso">5. TAXONOMÍA DEL MALWARE (SOFTWARE MALICIOSO)</a>
+        <ul>
+    <li class="toctree-l3"><a class="reference internal" href="#51-virus">5.1. Virus</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#52-gusanos-worms">5.2. Gusanos (Worms)</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#53-troyanos-trojans">5.3. Troyanos (Trojans)</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#54-adware-advertising-supported-software">5.4. Adware (Advertising-Supported Software)</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#55-spyware-software-espia">5.5. Spyware (Software Espía)</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#56-ransomware-secuestro-de-datos">5.6. Ransomware (Secuestro de Datos)</a>
+    </li>
+        </ul>
+    </li>
+    </ul>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema17/">Tema 17 - Seguridad Perimetral y VPN</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema18/">Tema 18 - Arquitectura Web y Protocolos HTTP</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema19/">Tema 19 - Direccionamiento IPv4 e IPv6</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema20/">Tema 20 - Redes LAN y Estándares IEEE 802</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema21/">Tema 21 - Redes WLAN y Seguridad 802.11</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema22/">Tema 22 - Criptografía y Certificados Digitales</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema23/">Tema 23 - Interoperabilidad y Red SARA</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema24/">Tema 24 - Esquema Nacional de Seguridad (ENS)</a>
+                  </li>
+              </ul>
+              <p class="caption"><span class="caption-text">Bloque Común - Legislación</span></p>
+              <ul>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema25/">Tema 25 - Estatuto Autonomía y Junta de Extremadura</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema26/">Tema 26 - Ley de Función Pública</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema27/">Tema 27 - Ley 39/2015 (Procedimiento Administrativo)</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema28/">Tema 28 - Ley 40/2015 (Régimen del Sector Público)</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema29/">Tema 29 - Protección de Datos (RGPD y LOPDGDD)</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema30/">Tema 30 - Políticas de Igualdad y PRL</a>
+                  </li>
+              </ul>
+      </div>
+    </div>
+    </nav>
+
+    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap">
+      <nav class="wy-nav-top" role="navigation" aria-label="Mobile navigation menu">
+          <i data-toggle="wy-nav-top" class="fa fa-bars"></i>
+          <a href="..">Temario Operador de Informática C1</a>
+        
+      </nav>
+      <div class="wy-nav-content">
+        <div class="rst-content"><div role="navigation" aria-label="breadcrumbs navigation">
+  <ul class="wy-breadcrumbs">
+    <li><a href=".." class="icon icon-home" aria-label="Docs"></a></li>
+          <li class="breadcrumb-item">Bloque Específico - Ofimática, Redes y Seguridad</li>
+      <li class="breadcrumb-item active">Tema 16 - Seguridad Endpoint y Malware</li>
+    <li class="wy-breadcrumbs-aside">
+    </li>
+  </ul>
+  <hr/>
+</div>
+          <div role="main" class="document" itemscope="itemscope" itemtype="http://schema.org/Article">
+            <div class="section" itemprop="articleBody">
+              
+                <h1 id="tema-16-seguridad-informatica-en-el-puesto-de-usuario-mecanismos-de-infeccion-y-proteccion-en-los-sistemas-operativos-de-ordenadores-personales-antivirus-malware-virus-gusanos-troyanos-adware-spyware-y-ransomware">TEMA 16: SEGURIDAD INFORMÁTICA EN EL PUESTO DE USUARIO: MECANISMOS DE INFECCIÓN Y PROTECCIÓN EN LOS SISTEMAS OPERATIVOS DE ORDENADORES PERSONALES. ANTIVIRUS. MALWARE: VIRUS, GUSANOS, TROYANOS, ADWARE, SPYWARE Y RANSOMWARE</h1>
+<hr />
+<h2 id="1-introduccion-a-la-seguridad-en-el-endpoint">1. INTRODUCCIÓN A LA SEGURIDAD EN EL ENDPOINT</h2>
+<p>En el ámbito de la ciberseguridad corporativa, el puesto de trabajo del empleado público (el PC de escritorio o el portátil) se denomina <strong>Endpoint</strong> (Punto final). La seguridad perimetral (cortafuegos de la red general) no es suficiente si el usuario ejecuta un archivo malicioso dentro de la red corporativa. Por ello, la seguridad en el puesto de usuario se basa en el principio de <strong>Defensa en Profundidad</strong> (múltiples capas de seguridad superpuestas).</p>
+<p>El objetivo principal es proteger los tres pilares de la seguridad de la información (la tríada CID): <strong>Confidencialidad, Integridad y Disponibilidad</strong> de los datos públicos.</p>
+<hr />
+<h2 id="2-mecanismos-de-infeccion-vectores-de-ataque">2. MECANISMOS DE INFECCIÓN (VECTORES DE ATAQUE)</h2>
+<p>Un vector de ataque es la ruta o método utilizado por el software malicioso (malware) o un atacante (hacker) para comprometer un equipo.</p>
+<h3 id="21-ingenieria-social-y-phishing">2.1. Ingeniería Social y Phishing</h3>
+<p>Es el vector de infección número uno en las Administraciones Públicas. No ataca a los sistemas, sino a la psicología del usuario.</p>
+<ul>
+<li><strong>Phishing:</strong> Correos electrónicos fraudulentos enviados de forma masiva que suplantan la identidad de una entidad de confianza (un banco, Correos, la Seguridad Social) para engañar al usuario y que haga clic en un enlace malicioso o descargue un adjunto infectado.</li>
+<li><strong>Spear Phishing:</strong> Un ataque altamente dirigido y personalizado. El atacante investiga previamente a un empleado público concreto (por ejemplo, a un jefe de servicio) y le envía un correo que parece provenir de su superior o de un proveedor habitual.</li>
+</ul>
+<h3 id="22-explotacion-de-vulnerabilidades-exploits">2.2. Explotación de Vulnerabilidades (Exploits)</h3>
+<p>Los sistemas operativos y las aplicaciones (navegadores, lectores PDF, Office) tienen fallos de programación (vulnerabilidades).</p>
+<ul>
+<li><strong>Vulnerabilidades Zero-Day (Día Cero):</strong> Son fallos críticos que acaban de ser descubiertos por los atacantes y para los cuales el fabricante aún no ha publicado un parche de seguridad.</li>
+<li><strong>Drive-by Download:</strong> Descargas automáticas "al pasar". El simple hecho de que un usuario visite una página web comprometida (sin ni siquiera hacer clic en descargar nada) permite que un script oculto detecte una vulnerabilidad en su navegador web y descargue el malware de forma invisible en su equipo.</li>
+</ul>
+<h3 id="23-dispositivos-extraibles-usb">2.3. Dispositivos Extraíbles (USB)</h3>
+<p>Históricamente, los "pendrives" han sido grandes vectores de infección.</p>
+<ul>
+<li><strong>Abuso de Autorun/AutoPlay:</strong> Antiguamente, Windows ejecutaba automáticamente el archivo <code>autorun.inf</code> al conectar un USB. Aunque Microsoft deshabilitó esta función por defecto, los usuarios suelen hacer doble clic en archivos disfrazados de carpetas.</li>
+<li><strong>BadUSB / Rubber Ducky:</strong> Un ataque físico. Un dispositivo que parece un pendrive normal pero, al conectarlo, el sistema operativo lo reconoce como si fuera un teclado y comienza a escribir comandos maliciosos a una velocidad sobrehumana (abriendo consolas PowerShell y descargando malware).</li>
+</ul>
+<h3 id="24-macros-maliciosas-office">2.4. Macros Maliciosas (Office)</h3>
+<p>Documentos de Word o Excel que contienen código de programación (VBA - Visual Basic for Applications). Al abrir el documento, se pide al usuario que "Habilite el contenido". Si lo hace, la macro se ejecuta y descarga el malware real de Internet (técnica conocida como <em>Dropper</em>).</p>
+<hr />
+<h2 id="3-mecanismos-de-proteccion-en-los-sistemas-operativos">3. MECANISMOS DE PROTECCIÓN EN LOS SISTEMAS OPERATIVOS</h2>
+<p>Para mitigar los vectores de infección, los sistemas operativos modernos (como Windows 11) integran múltiples barreras arquitectónicas.</p>
+<h3 id="31-control-de-cuentas-de-usuario-uac-user-account-control">3.1. Control de Cuentas de Usuario (UAC - User Account Control)</h3>
+<p>Mecanismo fundamental de Windows introducido desde Windows Vista.</p>
+<ul>
+<li><strong>Principio de Menor Privilegio:</strong> Incluso si el usuario tiene una cuenta del grupo Administradores, Windows ejecuta todos los programas con privilegios estándar.</li>
+<li><strong>Elevación segura:</strong> Cuando un programa intenta hacer un cambio a nivel de sistema (modificar el registro, instalar software, alterar carpetas de Windows), la pantalla se oscurece (Escritorio Seguro) y aparece un cuadro de diálogo del UAC solicitando permiso expreso o credenciales. Esto impide que el malware se instale silenciosamente en segundo plano.</li>
+</ul>
+<h3 id="32-aislamiento-y-virtualizacion-sandboxing">3.2. Aislamiento y Virtualización (Sandboxing)</h3>
+<ul>
+<li><strong>ASLR (Address Space Layout Randomization):</strong> Carga los componentes del sistema operativo y los programas en ubicaciones de memoria RAM aleatorias cada vez que se reinicia el PC. Así, el malware no puede predecir dónde inyectar el código malicioso.</li>
+<li><strong>DEP (Data Execution Prevention):</strong> Marca ciertas zonas de la memoria RAM como "Solo datos". Si el malware intenta ejecutar código desde esas zonas, DEP cierra el programa para evitar la infección.</li>
+<li><strong>Windows Sandbox:</strong> Entorno de escritorio temporal y aislado basado en hipervisor (virtualización). Permite a un administrador ejecutar un archivo sospechoso de forma segura. Al cerrar el Sandbox, todo su contenido se borra irreversiblemente.</li>
+</ul>
+<h3 id="33-politicas-de-ejecucion-gpos-y-applocker">3.3. Políticas de Ejecución (GPOs) y AppLocker</h3>
+<p>En un dominio corporativo (Active Directory), los administradores aplican políticas para restringir qué puede hacer el usuario.</p>
+<ul>
+<li><strong>AppLocker / Windows Defender Application Control (WDAC):</strong> Permite crear reglas de "Lista Blanca" (Whitelisting). En lugar de intentar bloquear el malware conocido, el sistema operativo bloquea la ejecución de <em>absolutamente todo</em>, excepto de aquellos programas que estén firmados digitalmente por la Administración o instalados en carpetas seguras como <code>C:\Program Files</code>. Si un usuario descarga un archivo <code>.exe</code> malicioso en "Descargas" y hace doble clic, AppLocker bloquea la ejecución.</li>
+</ul>
+<h3 id="34-cortafuegos-firewall-local">3.4. Cortafuegos (Firewall Local)</h3>
+<p>Software integrado (como Windows Defender Firewall) que monitoriza y filtra el tráfico de red entrante y saliente del puesto de usuario basándose en reglas predefinidas, bloqueando conexiones no autorizadas (vital para frenar la expansión de Gusanos).</p>
+<hr />
+<h2 id="4-antivirus-y-soluciones-edr">4. ANTIVIRUS Y SOLUCIONES EDR</h2>
+<p>El concepto de Antivirus (AV) tradicional ha evolucionado enormemente.</p>
+<h3 id="41-antivirus-tradicional-basado-en-firmas">4.1. Antivirus Tradicional (Basado en Firmas)</h3>
+<p>Funciona como una base de datos de delincuentes. El fabricante del AV analiza un nuevo virus, extrae su "huella digital" (un hash o firma) y actualiza la base de datos de los clientes.</p>
+<ul>
+<li><em>Problema:</em> Solo puede detectar malware que ya conoce. Si se crea un virus nuevo hoy (Zero-day) o un malware polimórfico (que cambia su propio código en cada infección para alterar su firma), el AV tradicional no lo detectará.</li>
+</ul>
+<h3 id="42-analisis-heuristico-y-edr-endpoint-detection-and-response">4.2. Análisis Heurístico y EDR (Endpoint Detection and Response)</h3>
+<p>Para solventar las carencias de las firmas, se utiliza la <strong>Heurística</strong> (análisis de comportamiento). En lugar de buscar una firma conocida, el software observa qué <em>intenta hacer</em> el archivo. Si un programa intenta cifrar cientos de archivos de Excel rápidamente o inyectar código en un proceso del sistema, el motor heurístico lo detendrá, aunque no tenga su firma.</p>
+<ul>
+<li><strong>EDR:</strong> Es la evolución corporativa del antivirus. No solo bloquea, sino que recopila y registra todas las acciones del equipo (procesos, conexiones de red, cambios en el registro) enviándolas a una consola central. Esto permite a los analistas de seguridad (SOC) investigar cómo entró el malware (Análisis Forense) y aislar el equipo de la red con un clic.</li>
+</ul>
+<hr />
+<h2 id="5-taxonomia-del-malware-software-malicioso">5. TAXONOMÍA DEL MALWARE (SOFTWARE MALICIOSO)</h2>
+<p>El término <strong>Malware</strong> (Malicious Software) engloba cualquier programa diseñado para causar daños o acceder de forma no autorizada a un sistema. Es vital para el examen conocer las diferencias exactas entre los distintos tipos.</p>
+<h3 id="51-virus">5.1. Virus</h3>
+<p>Programa malicioso diseñado para alterar el funcionamiento del equipo.</p>
+<ul>
+<li><strong>Característica principal:</strong> Necesita "infectar" o <strong>adherirse a un archivo anfitrión legítimo</strong> (un <code>.exe</code> o documento) para poder existir, al igual que un virus biológico necesita una célula.</li>
+<li><strong>Propagación:</strong> No se propaga por sí solo. Requiere la intervención humana (que el usuario copie el archivo infectado a otro PC en un pendrive o lo envíe por correo) y que lo ejecute voluntaria o involuntariamente.</li>
+</ul>
+<h3 id="52-gusanos-worms">5.2. Gusanos (Worms)</h3>
+<p>Programa malicioso diseñado para replicarse y expandirse agresivamente por redes informáticas.</p>
+<ul>
+<li><strong>Característica principal:</strong> A diferencia del virus, el gusano <strong>no necesita un archivo anfitrión ni la intervención del usuario</strong>. Se ejecuta a sí mismo como un proceso independiente y busca activamente vulnerabilidades en la red para copiarse a otros ordenadores vulnerables (ej. Conficker, o el módulo de expansión de WannaCry explotando el protocolo SMB).</li>
+<li><strong>Impacto:</strong> Suelen causar colapsos en las redes corporativas debido al consumo extremo de ancho de banda generado por su propagación masiva.</li>
+</ul>
+<h3 id="53-troyanos-trojans">5.3. Troyanos (Trojans)</h3>
+<p>Recibe su nombre del Caballo de Troya.</p>
+<ul>
+<li><strong>Característica principal:</strong> Se presenta al usuario como un <strong>software legítimo, inofensivo e incluso útil</strong> (un juego gratis, un parche para un programa, una utilidad para limpiar el PC). Una vez que el usuario lo instala, el programa realiza su función aparente, pero en segundo plano abre una "puerta trasera" (Backdoor).</li>
+<li><strong>Diferencia clave:</strong> Los troyanos <strong>no se autorreplican</strong> ni infectan otros archivos.</li>
+<li><strong>RAT (Remote Access Trojan):</strong> Variante común que permite al atacante tomar control total remoto del PC de la víctima (ver la cámara, controlar el ratón, leer archivos).</li>
+</ul>
+<h3 id="54-adware-advertising-supported-software">5.4. Adware (Advertising-Supported Software)</h3>
+<p>Software cuyo objetivo es mostrar publicidad intrusiva y no deseada en el equipo del usuario (ventanas emergentes constantes, redirección a sitios de compras).</p>
+<ul>
+<li><strong>Impacto:</strong> Aunque suele considerarse de bajo riesgo en comparación con otros, consume enormes recursos del equipo (lentitud extrema) y a menudo se instala oculto dentro de software "gratuito".</li>
+</ul>
+<h3 id="55-spyware-software-espia">5.5. Spyware (Software Espía)</h3>
+<p>Software diseñado para recopilar información sobre el usuario o la organización sin su conocimiento ni consentimiento.</p>
+<ul>
+<li><strong>Tipos comunes:</strong></li>
+<li><em>Keyloggers:</em> Registran cada pulsación del teclado para robar contraseñas, números de tarjeta o mensajes confidenciales.</li>
+<li><em>Monitores de actividad:</em> Capturan la pantalla periódicamente o registran el historial de navegación.</li>
+<li><strong>Ejemplo famoso:</strong> Pegasus (software espía avanzado a nivel estatal).</li>
+</ul>
+<h3 id="56-ransomware-secuestro-de-datos">5.6. Ransomware (Secuestro de Datos)</h3>
+<p>Es actualmente la amenaza más devastadora y rentable para las organizaciones públicas y privadas.</p>
+<ul>
+<li><strong>Funcionamiento:</strong> Una vez infecta el equipo, utiliza algoritmos de cifrado de grado militar (ej. AES-256 o RSA) para <strong>encriptar todos los documentos, bases de datos y fotos</strong> del disco duro y de las unidades de red compartidas a las que el usuario tenga acceso.</li>
+<li><strong>Extorsión:</strong> Tras el cifrado, bloquea la pantalla o deja un archivo de texto exigiendo el pago de un "rescate" (ransom), generalmente en criptomonedas (Bitcoin), a cambio de la clave de descifrado.</li>
+<li><strong>Doble extorsión:</strong> Hoy en día, antes de cifrar, los atacantes exfiltran (roban) una copia de los datos confidenciales y amenazan con publicarlos en la "Deep Web" si la Administración no paga, exponiéndose a enormes multas de la Agencia de Protección de Datos y daños reputacionales.</li>
+<li><strong>Defensa:</strong> La única defensa 100% efectiva contra un ataque de ransomware consumado es disponer de copias de seguridad desconectadas de la red (Backups Offline o inmutables).</li>
+</ul>
+              
+            </div>
+          </div><footer>
+    <div class="rst-footer-buttons" role="navigation" aria-label="Footer Navigation">
+        <a href="../Tema15/" class="btn btn-neutral float-left" title="Tema 15 - Normativas Hardware y Compra Verde"><span class="icon icon-circle-arrow-left"></span> Previous</a>
+        <a href="../Tema17/" class="btn btn-neutral float-right" title="Tema 17 - Seguridad Perimetral y VPN">Next <span class="icon icon-circle-arrow-right"></span></a>
+    </div>
+
+  <hr/>
+
+  <div role="contentinfo">
+    <!-- Copyright etc -->
+  </div>
+
+  Built with <a href="https://www.mkdocs.org/">MkDocs</a> using a <a href="https://github.com/readthedocs/sphinx_rtd_theme">theme</a> provided by <a href="https://readthedocs.org">Read the Docs</a>.
+</footer>
+          
+        </div>
+      </div>
+
+    </section>
+
+  </div>
+
+  <div class="rst-versions" role="note" aria-label="Versions">
+  <span class="rst-current-version" data-toggle="rst-current-version">
+    
+    
+      <span><a href="../Tema15/" style="color: #fcfcfc">&laquo; Previous</a></span>
+    
+    
+      <span><a href="../Tema17/" style="color: #fcfcfc">Next &raquo;</a></span>
+    
+  </span>
+</div>
+    <script src="../js/jquery-3.6.0.min.js"></script>
+    <script>var base_url = "..";</script>
+    <script src="../js/theme_extra.js"></script>
+    <script src="../js/theme.js"></script>
+      <script src="../search/main.js"></script>
+    <script>
+        jQuery(function () {
+            SphinxRtdTheme.Navigation.enable(true);
+        });
+    </script>
+
+</body>
+</html>

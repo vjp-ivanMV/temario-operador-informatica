@@ -1,0 +1,458 @@
+<!DOCTYPE html>
+<html class="writer-html5" lang="en" >
+<head>
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+      <link rel="shortcut icon" href="../img/favicon.ico" />
+    <title>Tema 7 - Conceptos de Bases de Datos - Temario Operador de Informática C1</title>
+    <link rel="stylesheet" href="../css/theme.css" />
+    <link rel="stylesheet" href="../css/theme_extra.css" />
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/styles/github.min.css" />
+    
+      <script>
+        // Current page data
+        var mkdocs_page_name = "Tema 7 - Conceptos de Bases de Datos";
+        var mkdocs_page_input_path = "Tema7.md";
+        var mkdocs_page_url = null;
+      </script>
+    
+    <!--[if lt IE 9]>
+      <script src="../js/html5shiv.min.js"></script>
+    <![endif]-->
+      <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/highlight.min.js"></script>
+      <script>hljs.highlightAll();</script> 
+</head>
+
+<body class="wy-body-for-nav" role="document">
+
+  <div class="wy-grid-for-nav">
+    <nav data-toggle="wy-nav-shift" class="wy-nav-side stickynav">
+    <div class="wy-side-scroll">
+      <div class="wy-side-nav-search">
+          <a href=".." class="icon icon-home"> Temario Operador de Informática C1
+        </a><div role="search">
+  <form id ="rtd-search-form" class="wy-form" action="../search.html" method="get">
+      <input type="text" name="q" placeholder="Search docs" aria-label="Search docs" title="Type search term here" />
+  </form>
+</div>
+      </div>
+
+      <div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="Navigation menu">
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="..">Inicio</a>
+                </li>
+              </ul>
+              <p class="caption"><span class="caption-text">Bloque Específico - Arquitectura, Sistemas y BBDD</span></p>
+              <ul class="current">
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema1/">Tema 1 - Arquitectura de Ordenadores</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema2/">Tema 2 - Periféricos y Almacenamiento</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema3/">Tema 3 - Representación de la Información</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema4/">Tema 4 - Sistemas Operativos Generales</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema5/">Tema 5 - Administración de Windows</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema6/">Tema 6 - Administración de Linux</a>
+                  </li>
+                  <li class="toctree-l1 current"><a class="reference internal current" href="#">Tema 7 - Conceptos de Bases de Datos</a>
+    <ul class="current">
+    <li class="toctree-l2"><a class="reference internal" href="#1-centro-de-notificaciones-y-configuracion-rapida">1. Centro de Notificaciones y Configuración Rápida</a>
+        <ul>
+    <li class="toctree-l3"><a class="reference internal" href="#11-gestion-de-notificaciones-y-no-molestar">1.1. Gestión de notificaciones y "No molestar"</a>
+    </li>
+        </ul>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#2-personalizacion-del-sistema">2. Personalización del Sistema</a>
+        <ul>
+    <li class="toctree-l3"><a class="reference internal" href="#21-elementos-personalizables-clave">2.1. Elementos personalizables clave</a>
+    </li>
+        </ul>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#3-configuracion-basica-particion-de-recuperacion-y-panel-de-configuracion">3. Configuración Básica: Partición de Recuperación y Panel de Configuración</a>
+        <ul>
+    <li class="toctree-l3"><a class="reference internal" href="#31-particion-de-recuperacion-winre">3.1. Partición de Recuperación (WinRE)</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#32-panel-de-configuracion-vs-panel-de-control">3.2. Panel de Configuración vs. Panel de Control</a>
+    </li>
+        </ul>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#4-configuracion-avanzada">4. Configuración Avanzada</a>
+        <ul>
+    <li class="toctree-l3"><a class="reference internal" href="#41-modo-desarrollador-para-programadores">4.1. Modo Desarrollador (Para programadores)</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#42-politicas-de-grupo-gpo-group-policy-objects">4.2. Políticas de Grupo (GPO — Group Policy Objects)</a>
+        <ul>
+    <li class="toctree-l4"><a class="reference internal" href="#orden-de-aplicacion-y-resolucion-de-conflictos-en-active-directory-regla-lsdou">Orden de aplicación y resolución de conflictos en Active Directory (Regla LSDOU)</a>
+    </li>
+        </ul>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#43-puntos-de-restauracion-restaurar-sistema">4.3. Puntos de Restauración (Restaurar sistema)</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#44-opciones-de-reinicio-para-instalar-actualizaciones-windows-update">4.4. Opciones de Reinicio para Instalar Actualizaciones (Windows Update)</a>
+    </li>
+        </ul>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#5-puntos-trampa-de-examen">5. Puntos Trampa de Examen</a>
+    </li>
+    </ul>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema8/">Tema 8 - Sistemas Gestores de Bases de Datos</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema9/">Tema 9 - Ingeniería del Software</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema10/">Tema 10 - Lenguajes de Programación</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema11/">Tema 11 - Accesibilidad y Usabilidad Web</a>
+                  </li>
+              </ul>
+              <p class="caption"><span class="caption-text">Bloque Específico - Ofimática, Redes y Seguridad</span></p>
+              <ul>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema12/">Tema 12 - Herramientas Colaborativas M365</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema13/">Tema 13 - Ofimática y Configuración Outlook</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema14/">Tema 14 - Lenguaje SQL y SGBDR</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema15/">Tema 15 - Normativas Hardware y Compra Verde</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema16/">Tema 16 - Seguridad Endpoint y Malware</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema17/">Tema 17 - Seguridad Perimetral y VPN</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema18/">Tema 18 - Arquitectura Web y Protocolos HTTP</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema19/">Tema 19 - Direccionamiento IPv4 e IPv6</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema20/">Tema 20 - Redes LAN y Estándares IEEE 802</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema21/">Tema 21 - Redes WLAN y Seguridad 802.11</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema22/">Tema 22 - Criptografía y Certificados Digitales</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema23/">Tema 23 - Interoperabilidad y Red SARA</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema24/">Tema 24 - Esquema Nacional de Seguridad (ENS)</a>
+                  </li>
+              </ul>
+              <p class="caption"><span class="caption-text">Bloque Común - Legislación</span></p>
+              <ul>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema25/">Tema 25 - Estatuto Autonomía y Junta de Extremadura</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema26/">Tema 26 - Ley de Función Pública</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema27/">Tema 27 - Ley 39/2015 (Procedimiento Administrativo)</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema28/">Tema 28 - Ley 40/2015 (Régimen del Sector Público)</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema29/">Tema 29 - Protección de Datos (RGPD y LOPDGDD)</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema30/">Tema 30 - Políticas de Igualdad y PRL</a>
+                  </li>
+              </ul>
+      </div>
+    </div>
+    </nav>
+
+    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap">
+      <nav class="wy-nav-top" role="navigation" aria-label="Mobile navigation menu">
+          <i data-toggle="wy-nav-top" class="fa fa-bars"></i>
+          <a href="..">Temario Operador de Informática C1</a>
+        
+      </nav>
+      <div class="wy-nav-content">
+        <div class="rst-content"><div role="navigation" aria-label="breadcrumbs navigation">
+  <ul class="wy-breadcrumbs">
+    <li><a href=".." class="icon icon-home" aria-label="Docs"></a></li>
+          <li class="breadcrumb-item">Bloque Específico - Arquitectura, Sistemas y BBDD</li>
+      <li class="breadcrumb-item active">Tema 7 - Conceptos de Bases de Datos</li>
+    <li class="wy-breadcrumbs-aside">
+    </li>
+  </ul>
+  <hr/>
+</div>
+          <div role="main" class="document" itemscope="itemscope" itemtype="http://schema.org/Article">
+            <div class="section" itemprop="articleBody">
+              
+                <h1 id="tema-7-administracion-de-windows-11-centro-de-notificaciones-personalizacion-del-sistema-configuracion-basica-y-avanzada">Tema 7. Administración de Windows 11: Centro de notificaciones. Personalización del sistema. Configuración básica y avanzada</h1>
+<hr />
+<h2 id="1-centro-de-notificaciones-y-configuracion-rapida">1. Centro de Notificaciones y Configuración Rápida</h2>
+<p>En Windows 11, el antiguo <em>Centro de actividades</em> de Windows 10 se divide en <strong>dos paneles independientes</strong> situados en el extremo derecho de la barra de tareas:</p>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Panel</th>
+<th style="text-align: left;">Atajo de teclado</th>
+<th style="text-align: left;">Contenido y función</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><strong>Centro de notificaciones</strong></td>
+<td style="text-align: left;"><code>Win + N</code></td>
+<td style="text-align: left;">Muestra las notificaciones recibidas (sistema, correo, seguridad, apps) junto con el <strong>calendario</strong> y el acceso a las <strong>sesiones de concentración</strong>.</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Configuración rápida</strong></td>
+<td style="text-align: left;"><code>Win + A</code></td>
+<td style="text-align: left;">Controles inmediatos de hardware y conectividad: Wi-Fi, Bluetooth, Modo avión, Ahorro de batería, Luz nocturna, Accesibilidad, Proyectar, volumen y brillo.</td>
+</tr>
+</tbody>
+</table>
+<h3 id="11-gestion-de-notificaciones-y-no-molestar">1.1. Gestión de notificaciones y "No molestar"</h3>
+<ul>
+<li><strong>Ruta:</strong> <code>Configuración &gt; Sistema &gt; Notificaciones</code>.</li>
+<li><strong>Prioridad de notificaciones:</strong> Cada aplicación puede configurarse individualmente (mostrar banners, mostrar en el centro de notificaciones, reproducir sonido, ocultar contenido en pantalla de bloqueo) y asignarle prioridad (<em>Normal</em>, <em>Alta</em> o <em>Superior</em>).</li>
+<li><strong>No molestar (antiguo Asistente de concentración):</strong> Silencia los banners emergentes y envía las notificaciones directamente al centro de notificaciones. Permite definir <strong>reglas automáticas</strong> (por horario, al duplicar pantalla, al jugar o al usar una app a pantalla completa) y establecer <strong>notificaciones prioritarias</strong> (contactos o apps permitidas que sí rompen el silencio).</li>
+<li><strong>Concentración (<em>Focus</em>):</strong> Integrada en la app <em>Reloj</em> y en el calendario del centro de notificaciones; inicia temporizadores tipo Pomodoro activando automáticamente <em>No molestar</em> y ocultando distintivos en la barra de tareas.</li>
+</ul>
+<hr />
+<h2 id="2-personalizacion-del-sistema">2. Personalización del Sistema</h2>
+<ul>
+<li><strong>Ruta principal:</strong> <code>Configuración &gt; Personalización</code> (o clic derecho en el escritorio &gt; <em>Personalizar</em>).</li>
+</ul>
+<h3 id="21-elementos-personalizables-clave">2.1. Elementos personalizables clave</h3>
+<ul>
+<li><strong>Fondo:</strong> Imagen, color sólido, presentación de diapositivas o <strong>Contenido destacado de Windows</strong> (<em>Windows Spotlight</em>).</li>
+<li><strong>Colores:</strong> Selección de modo (<strong>Claro</strong>, <strong>Oscuro</strong> o <strong>Personalizado</strong> para separar Windows y aplicaciones), efectos de transparencia (material <em>Mica</em> / <em>Acrylic</em>) y color de énfasis.</li>
+<li><strong>Temas:</strong> Paquetes (<code>.themepack</code> / <code>.deskthemepack</code>) que agrupan fondo, esquema de colores, sonidos del sistema y cursor del ratón.</li>
+<li><strong>Pantalla de bloqueo:</strong> Fondo personalizado, estado rápido de apps (tiempo, calendario, correo) y configuración del protector de pantalla.</li>
+<li><strong>Menú Inicio:</strong></li>
+<li>Diseño de distribución: <em>Más anclajes</em>, <em>Predeterminado</em> o <em>Más recomendaciones</em>.</li>
+<li>Carpetas junto al botón de inicio/apagado (Configuración, Explorador, Documentos, Descargas, etc.).</li>
+<li><strong>Barra de tareas:</strong></li>
+<li>Alineación de iconos (<strong>Centro</strong> por defecto en Windows 11, o <strong>Izquierda</strong>).</li>
+<li>Elementos visibles: Búsqueda, Vista de tareas, Widgets y botón de mostrar escritorio.</li>
+<li>Bandeja del sistema (<em>System Tray</em>) y comportamiento en múltiples monitores.</li>
+<li><strong>Fuentes:</strong> Instalación de tipografías (TrueType <code>.ttf</code>, OpenType <code>.otf</code>) arrastrándolas directamente a la sección <em>Fuentes</em> (o desde Microsoft Store).</li>
+<li><strong>Multitarea y productividad visual:</strong></li>
+<li><strong>Diseños de acoplamiento (<em>Snap Layouts</em>):</strong> Al pasar el ratón sobre el botón de maximizar o pulsar <code>Win + Z</code>, permite organizar ventanas en cuadrículas predefinidas.</li>
+<li><strong>Escritorios virtuales:</strong> Accesibles con <code>Win + Tab</code> (crear nuevo con <code>Win + Ctrl + D</code>, cambiar con <code>Win + Ctrl + Flechas</code>, cerrar con <code>Win + Ctrl + F4</code>). Permiten fondos independientes por escritorio.</li>
+</ul>
+<hr />
+<h2 id="3-configuracion-basica-particion-de-recuperacion-y-panel-de-configuracion">3. Configuración Básica: Partición de Recuperación y Panel de Configuración</h2>
+<h3 id="31-particion-de-recuperacion-winre">3.1. Partición de Recuperación (WinRE)</h3>
+<p>La <strong>partición de recuperación</strong> es una partición oculta (sin letra de unidad asignada) creada durante la instalación de Windows 11 que aloja el <strong>Entorno de Recuperación de Windows (WinRE — <em>Windows Recovery Environment</em>)</strong>, basado en la imagen <code>winre.wim</code>.</p>
+<ul>
+<li><strong>Ubicación en disco GPT (UEFI):</strong> Se sitúa habitualmente al final del disco (después de la partición principal <code>C:</code>), separada de la partición EFI (ESP) y la partición MSR. Su tamaño mínimo recomendado en Windows 11 moderno ronda los <strong>750 MB – 1 GB</strong> (ampliado respecto a los 500 MB antiguos para evitar errores en actualizaciones de seguridad de WinRE).</li>
+<li><strong>Herramientas disponibles dentro de WinRE:</strong></li>
+<li><strong>Restablecer este PC:</strong> Reinstala Windows manteniendo archivos personales o quitándolo todo (descarga en la nube o reinstalación local).</li>
+<li><strong>Reparación de inicio:</strong> Corrige archivos de arranque dañados (BCD, cargador UEFI).</li>
+<li><strong>Desinstalar actualizaciones:</strong> Permite revertir la última actualización de calidad o de características si impide arrancar.</li>
+<li><strong>Configuración de inicio:</strong> Permite arrancar en <strong>Modo seguro</strong> (con o sin funciones de red), deshabilitar el uso obligatorio de controladores firmados, habilitar registro de arranque, etc.</li>
+<li><strong>Símbolo del sistema (CMD)</strong>, <strong>Restaurar sistema</strong> y <strong>Recuperación de imagen del sistema</strong>.</li>
+<li><strong>Formas de acceso a WinRE:</strong></li>
+<li>Desde Windows: <code>Configuración &gt; Sistema &gt; Recuperación &gt; Inicio avanzado &gt; Reiniciar ahora</code>.</li>
+<li>Manteniendo pulsada la tecla <code>Shift</code> mientras se hace clic en <strong>Reiniciar</strong>.</li>
+<li>Comando: <code>shutdown /r /o /t 0</code>.</li>
+<li>Automáticamente tras varios intentos fallidos consecutivos de arranque.</li>
+<li><strong>Administración por consola (<code>reagentc.exe</code>, requiere privilegios de administrador):</strong></li>
+<li><code>reagentc /info</code> → Muestra si WinRE está habilitado y la ruta de la partición de recuperación.</li>
+<li><code>reagentc /enable</code> → Habilita WinRE.</li>
+<li><code>reagentc /disable</code> → Deshabilita WinRE (mueve <code>winre.wim</code> a <code>C:\Windows\System32\Recovery</code>).</li>
+</ul>
+<h3 id="32-panel-de-configuracion-vs-panel-de-control">3.2. Panel de Configuración vs. Panel de Control</h3>
+<p>Windows 11 consolida la administración en la aplicación moderna <strong>Configuración</strong> (<code>Win + I</code>), manteniendo el <strong>Panel de control</strong> clásico (<code>control.exe</code>) para herramientas heredadas y administrativas avanzadas (ODBC, credenciales, opciones avanzadas de red o energía, administración de color).</p>
+<p><strong>Estructura de las 11 categorías principales de Configuración en Windows 11:</strong></p>
+<ol>
+<li><strong>Sistema:</strong> Pantalla, sonido, notificaciones, energía, almacenamiento, recuperación, acerca de, <strong>Para programadores</strong>.</li>
+<li><strong>Bluetooth y dispositivos:</strong> Impresoras, ratón, teclado, USB, cámaras.</li>
+<li><strong>Red e Internet:</strong> Wi-Fi, Ethernet, VPN, Proxy, configuración avanzada de red.</li>
+<li><strong>Personalización:</strong> Temas, colores, barra de tareas, inicio, fuentes.</li>
+<li><strong>Aplicaciones:</strong> Aplicaciones instaladas, predeterminadas, inicio automático, características opcionales.</li>
+<li><strong>Cuentas:</strong> Información de cuenta Microsoft/local, opciones de inicio de sesión (Windows Hello), acceso a trabajo o escuela (Active Directory / Entra ID).</li>
+<li><strong>Hora e idioma:</strong> Fecha/hora (NTP), idioma y región, escritura.</li>
+<li><strong>Juegos:</strong> Barra de juegos, Modo de juego.</li>
+<li><strong>Accesibilidad:</strong> Narrador, Lupa, subtítulos, temas de contraste.</li>
+<li><strong>Privacidad y seguridad:</strong> Seguridad de Windows (Defender, Firewall), permisos de apps, cifrado de dispositivo/BitLocker.</li>
+<li><strong>Windows Update:</strong> Búsqueda, historial y opciones avanzadas de actualización.</li>
+</ol>
+<p><strong>Atajos URI útiles desde Ejecutar (<code>Win + R</code>):</strong></p>
+<ul>
+<li><code>ms-settings:</code> → Abre Configuración.</li>
+<li><code>ms-settings:windowsupdate</code> → Windows Update.</li>
+<li><code>ms-settings:developers</code> → Para programadores.</li>
+<li><code>ms-settings:recovery</code> → Recuperación.</li>
+<li><code>control</code> → Panel de control clásico.</li>
+</ul>
+<hr />
+<h2 id="4-configuracion-avanzada">4. Configuración Avanzada</h2>
+<h3 id="41-modo-desarrollador-para-programadores">4.1. Modo Desarrollador (<em>Para programadores</em>)</h3>
+<ul>
+<li><strong>Ruta:</strong> <code>Configuración &gt; Sistema &gt; Para programadores</code> (o <code>ms-settings:developers</code>).</li>
+<li><strong>Qué habilita activar el Modo de programador:</strong></li>
+<li><strong>Instalación de aplicaciones desde cualquier origen (<em>Sideloading</em>):</strong> Permite instalar y depurar paquetes MSIX/APPX sin pasar por la Microsoft Store (incluidos paquetes sin firmar o en desarrollo).</li>
+<li><strong>Creación de enlaces simbólicos (<code>mklink</code>)</strong> sin necesidad de elevar privilegios de administrador.</li>
+<li><strong>Acceso rápido a utilidades de desarrollo:</strong><ul>
+<li><strong>Terminal:</strong> Elegir la aplicación de terminal predeterminada (<em>Windows Terminal</em> o <em>Host de consola de Windows</em>).</li>
+<li><strong>PowerShell:</strong> Cambiar la directiva de ejecución para permitir scripts locales sin firmar (<code>RemoteSigned</code>).</li>
+<li><strong>Explorador de archivos:</strong> Mostrar extensiones de archivo, archivos ocultos/del sistema, ruta completa en la barra de título y opción <em>Finalizar tarea</em> en la barra de tareas.</li>
+<li><strong>Escritorio remoto (RDP)</strong> y <strong>Sudo para Windows</strong> (en compilaciones recientes de Windows 11 24H2+).</li>
+<li><strong>Portal de dispositivos</strong> y detección de dispositivos en red local para depuración remota.</li>
+</ul>
+</li>
+</ul>
+<blockquote>
+<p><strong>Advertencia de seguridad:</strong> En entornos corporativos de la Administración, el Modo de programador suele estar <strong>deshabilitado por GPO</strong> para impedir la instalación de software no autorizado.</p>
+</blockquote>
+<hr />
+<h3 id="42-politicas-de-grupo-gpo-group-policy-objects">4.2. Políticas de Grupo (GPO — <em>Group Policy Objects</em>)</h3>
+<p>Las <strong>Directivas de Grupo (GPO)</strong> permiten administrar y aplicar configuraciones centralizadas o locales sobre usuarios y equipos en Windows.</p>
+<ul>
+<li><strong>Disponibilidad por edición:</strong> El Editor de directivas de grupo local (<code>gpedit.msc</code>) solo está disponible en <strong>Windows 11 Pro, Enterprise y Education</strong>. <strong>NO existe de forma nativa en Windows 11 Home</strong>.</li>
+<li><strong>Estructura de una GPO:</strong> Se divide siempre en dos nodos raíz:</li>
+<li><strong>Configuración del equipo (<em>Computer Configuration</em>):</strong> Se aplica al iniciar el equipo, independientemente del usuario que inicie sesión.</li>
+<li><strong>Configuración de usuario (<em>User Configuration</em>):</strong> Se aplica cuando el usuario inicia sesión en el sistema.</li>
+<li><em>Dentro de cada nodo existen tres subramas:</em> <strong>Configuración de software</strong>, <strong>Configuración de Windows</strong> (scripts, seguridad, registro) y <strong>Plantillas administrativas</strong> (basadas en archivos XML <code>.admx</code> y archivos de idioma <code>.adml</code>, almacenados en <code>C:\Windows\PolicyDefinitions</code>).</li>
+<li><strong>Estados de una directiva administrativa:</strong></li>
+<li><em>No configurada</em> (no modifica el registro).</li>
+<li><em>Habilitada</em> (aplica el valor configurado).</li>
+<li><em>Deshabilitada</em> (niega expresamente la característica).</li>
+</ul>
+<h4 id="orden-de-aplicacion-y-resolucion-de-conflictos-en-active-directory-regla-lsdou">Orden de aplicación y resolución de conflictos en Active Directory (Regla LSDOU)</h4>
+<p>Las GPO se procesan de lo más general a lo más específico; <strong>la última que se aplica prevalece</strong> en caso de conflicto:</p>
+<ol>
+<li><strong>L</strong>ocal (GPO local del equipo).</li>
+<li><strong>S</strong>itio (<em>Site</em>).</li>
+<li><strong>D</strong>ominio (<em>Domain</em>).</li>
+<li>
+<p><strong>OU</strong> (Unidad Organizativa, de padre a hija).</p>
+</li>
+<li>
+<p><strong>Excepciones a la regla LSDOU:</strong></p>
+</li>
+<li><strong>Bloquear herencia (<em>Block Inheritance</em>):</strong> Se aplica sobre una OU para impedir que herede GPOs de niveles superiores.</li>
+<li><strong>Exigido (<em>Enforced</em> / <em>No Override</em>):</strong> Se aplica sobre un vínculo de GPO superior. <strong>Prevalece siempre sobre el Bloqueo de herencia</strong> y no puede ser sobrescrita por GPOs de niveles inferiores.</li>
+<li>
+<p><strong>Procesamiento en bucle invertido (<em>Loopback Processing</em>):</strong> Permite aplicar directivas de <em>Configuración de usuario</em> en función del equipo en el que se inicia sesión (muy usado en aulas o escritorios remotos).</p>
+</li>
+<li>
+<p><strong>Comandos esenciales de GPO:</strong></p>
+</li>
+<li><code>gpedit.msc</code> → Editor de directivas de grupo local.</li>
+<li><code>gpupdate /force</code> → Fuerza la reaplicación inmediata de todas las GPO (sin esperar al ciclo automático de <strong>90 minutos</strong> ± 30 min aleatorio en equipos cliente).</li>
+<li><code>gpresult /r</code> → Muestra el conjunto resultante de directivas (<strong>RSoP</strong>) aplicadas al equipo y usuario actuales.</li>
+<li><code>gpresult /h informe.html</code> → Genera un informe detallado en HTML.</li>
+<li><code>rsop.msc</code> → Consola gráfica del Conjunto resultante de directivas.</li>
+</ol>
+<hr />
+<h3 id="43-puntos-de-restauracion-restaurar-sistema">4.3. Puntos de Restauración (<em>Restaurar sistema</em>)</h3>
+<p>Permiten devolver el estado del sistema operativo a un momento anterior estable sin perder los documentos personales del usuario.</p>
+<ul>
+<li><strong>Tecnología subyacente:</strong> Utiliza el servicio <strong>Instantáneas de volumen (VSS — <em>Volume Shadow Copy Service</em>)</strong>.</li>
+<li><strong>Acceso:</strong> <code>sysdm.cpl</code> (Propiedades del sistema &gt; pestaña <strong>Protección del sistema</strong>) o directamente <code>rstrui.exe</code> para lanzar el asistente de restauración.</li>
+<li><strong>Qué SÍ restaura:</strong> Archivos críticos del sistema Windows, el <strong>Registro de Windows</strong>, controladores (<em>drivers</em>), programas instalados y actualizaciones recientes.</li>
+<li><strong>Qué NO afecta:</strong> <strong>No elimina ni modifica archivos personales</strong> del usuario (documentos, fotos, correos, descargas).</li>
+<li><strong>Cuándo se crean:</strong></li>
+<li><strong>Automáticamente:</strong> Antes de instalar controladores nuevos, actualizaciones críticas de Windows o instalaciones MSI compatibles (si la Protección del sistema está activada en la unidad <code>C:</code>).</li>
+<li><strong>Manualmente:</strong> Desde <em>Protección del sistema &gt; Crear</em>.</li>
+<li><strong>Configuración del espacio:</strong> Se asigna un porcentaje máximo del disco (habitualmente 3%–10%). Al llenarse, Windows elimina automáticamente los puntos de restauración más antiguos (FIFO).</li>
+</ul>
+<hr />
+<h3 id="44-opciones-de-reinicio-para-instalar-actualizaciones-windows-update">4.4. Opciones de Reinicio para Instalar Actualizaciones (Windows Update)</h3>
+<ul>
+<li><strong>Ruta:</strong> <code>Configuración &gt; Windows Update &gt; Opciones avanzadas</code>.</li>
+</ul>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Opción / Configuración</th>
+<th style="text-align: left;">Función</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><strong>Horas activas (<em>Active Hours</em>)</strong></td>
+<td style="text-align: left;">Define la franja horaria en la que el usuario trabaja habitualmente (hasta un máximo de <strong>18 horas</strong> diarias, manual o ajustada automáticamente por Windows). El sistema <strong>no reiniciará automáticamente</strong> dentro de esa franja.</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Programar el reinicio</strong></td>
+<td style="text-align: left;">Permite elegir una fecha y hora concretas para reiniciar e instalar una actualización ya descargada.</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Ponme al día lo antes posible</strong></td>
+<td style="text-align: left;">Si está activado, Windows puede reiniciar el dispositivo fuera de horas activas e incluso mostrar notificaciones urgentes cuando una actualización requiera reinicio.</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Notificarme cuando se requiera un reinicio</strong></td>
+<td style="text-align: left;">Muestra un aviso interactivo antes de proceder al reinicio automático.</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Pausar actualizaciones</strong></td>
+<td style="text-align: left;">Permite aplazar temporalmente la instalación de actualizaciones en incrementos de 1 semana (hasta <strong>5 semanas</strong> desde la interfaz estándar).</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Reiniciar aplicaciones</strong></td>
+<td style="text-align: left;">En <code>Cuentas &gt; Opciones de inicio de sesión</code>, guarda y vuelve a abrir automáticamente las aplicaciones compatibles tras un reinicio por actualización.</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Opciones en el menú de apagado</strong></td>
+<td style="text-align: left;">Cuando hay actualizaciones pendientes, el menú Inicio añade <strong>Actualizar y apagar</strong> y <strong>Actualizar y reiniciar</strong>.</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li><strong>Control en entornos corporativos:</strong> En redes de la Administración, el comportamiento de reinicio y los plazos límite (<em>deadlines</em>) se controlan mediante <strong>Directivas de Grupo (GPO)</strong> o <strong>WSUS / Windows Update for Business</strong>, pudiendo impedir reinicios automáticos mientras haya usuarios con sesión iniciada.</li>
+</ul>
+<hr />
+<h2 id="5-puntos-trampa-de-examen">5. Puntos Trampa de Examen</h2>
+<ul>
+<li><strong>Atajos de Windows 11:</strong> Centro de notificaciones = <code>Win + N</code>; Configuración rápida = <code>Win + A</code>; Configuración = <code>Win + I</code>; Diseños de acoplamiento (<em>Snap Layouts</em>) = <code>Win + Z</code>.</li>
+<li><strong>Edición para <code>gpedit.msc</code>:</strong> Windows 11 <strong>Home NO incluye</strong> el Editor de directivas de grupo local (<code>gpedit.msc</code>); solo está en <strong>Pro, Enterprise y Education</strong>.</li>
+<li><strong>Conflicto de GPOs:</strong> Una GPO vinculada en un nivel superior marcada como <strong>Exigida (<em>Enforced</em>)</strong> siempre <strong>gana</strong> frente a una OU inferior que tenga activado <strong>Bloquear herencia</strong>.</li>
+<li><strong>Refresco automático de GPO:</strong> En estaciones de trabajo Windows se actualiza cada <strong>90 minutos</strong> (con un desplazamiento aleatorio de hasta 30 minutos). En controladores de dominio es cada 5 minutos.</li>
+<li><strong>Extensiones de plantillas GPO:</strong> <code>.admx</code> (definición independiente del idioma) y <code>.adml</code> (textos traducidos por idioma), ambas en formato <strong>XML</strong>.</li>
+<li><strong>Puntos de restauración y archivos personales:</strong> Restaurar sistema <strong>NUNCA</strong> recupera documentos personales borrados ni borra documentos personales creados después del punto de restauración; solo revierte sistema, registro, controladores y software.</li>
+<li><strong>Comando de gestión de la partición de recuperación (WinRE):</strong> <code>reagentc</code> (<code>/info</code>, <code>/enable</code>, <code>/disable</code>).</li>
+<li><strong>Límite de Horas activas en Windows Update:</strong> Máximo <strong>18 horas</strong> al día (no 24).</li>
+</ul>
+              
+            </div>
+          </div><footer>
+    <div class="rst-footer-buttons" role="navigation" aria-label="Footer Navigation">
+        <a href="../Tema6/" class="btn btn-neutral float-left" title="Tema 6 - Administración de Linux"><span class="icon icon-circle-arrow-left"></span> Previous</a>
+        <a href="../Tema8/" class="btn btn-neutral float-right" title="Tema 8 - Sistemas Gestores de Bases de Datos">Next <span class="icon icon-circle-arrow-right"></span></a>
+    </div>
+
+  <hr/>
+
+  <div role="contentinfo">
+    <!-- Copyright etc -->
+  </div>
+
+  Built with <a href="https://www.mkdocs.org/">MkDocs</a> using a <a href="https://github.com/readthedocs/sphinx_rtd_theme">theme</a> provided by <a href="https://readthedocs.org">Read the Docs</a>.
+</footer>
+          
+        </div>
+      </div>
+
+    </section>
+
+  </div>
+
+  <div class="rst-versions" role="note" aria-label="Versions">
+  <span class="rst-current-version" data-toggle="rst-current-version">
+    
+    
+      <span><a href="../Tema6/" style="color: #fcfcfc">&laquo; Previous</a></span>
+    
+    
+      <span><a href="../Tema8/" style="color: #fcfcfc">Next &raquo;</a></span>
+    
+  </span>
+</div>
+    <script src="../js/jquery-3.6.0.min.js"></script>
+    <script>var base_url = "..";</script>
+    <script src="../js/theme_extra.js"></script>
+    <script src="../js/theme.js"></script>
+      <script src="../search/main.js"></script>
+    <script>
+        jQuery(function () {
+            SphinxRtdTheme.Navigation.enable(true);
+        });
+    </script>
+
+</body>
+</html>

@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html class="writer-html5" lang="en" >
+<head>
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+      <link rel="shortcut icon" href="../img/favicon.ico" />
+    <title>Tema 17 - Seguridad Perimetral y VPN - Temario Operador de Informática C1</title>
+    <link rel="stylesheet" href="../css/theme.css" />
+    <link rel="stylesheet" href="../css/theme_extra.css" />
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/styles/github.min.css" />
+    
+      <script>
+        // Current page data
+        var mkdocs_page_name = "Tema 17 - Seguridad Perimetral y VPN";
+        var mkdocs_page_input_path = "Tema17.md";
+        var mkdocs_page_url = null;
+      </script>
+    
+    <!--[if lt IE 9]>
+      <script src="../js/html5shiv.min.js"></script>
+    <![endif]-->
+      <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/highlight.min.js"></script>
+      <script>hljs.highlightAll();</script> 
+</head>
+
+<body class="wy-body-for-nav" role="document">
+
+  <div class="wy-grid-for-nav">
+    <nav data-toggle="wy-nav-shift" class="wy-nav-side stickynav">
+    <div class="wy-side-scroll">
+      <div class="wy-side-nav-search">
+          <a href=".." class="icon icon-home"> Temario Operador de Informática C1
+        </a><div role="search">
+  <form id ="rtd-search-form" class="wy-form" action="../search.html" method="get">
+      <input type="text" name="q" placeholder="Search docs" aria-label="Search docs" title="Type search term here" />
+  </form>
+</div>
+      </div>
+
+      <div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="Navigation menu">
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="..">Inicio</a>
+                </li>
+              </ul>
+              <p class="caption"><span class="caption-text">Bloque Específico - Arquitectura, Sistemas y BBDD</span></p>
+              <ul>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema1/">Tema 1 - Arquitectura de Ordenadores</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema2/">Tema 2 - Periféricos y Almacenamiento</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema3/">Tema 3 - Representación de la Información</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema4/">Tema 4 - Sistemas Operativos Generales</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema5/">Tema 5 - Administración de Windows</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema6/">Tema 6 - Administración de Linux</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema7/">Tema 7 - Conceptos de Bases de Datos</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema8/">Tema 8 - Sistemas Gestores de Bases de Datos</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema9/">Tema 9 - Ingeniería del Software</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema10/">Tema 10 - Lenguajes de Programación</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema11/">Tema 11 - Accesibilidad y Usabilidad Web</a>
+                  </li>
+              </ul>
+              <p class="caption"><span class="caption-text">Bloque Específico - Ofimática, Redes y Seguridad</span></p>
+              <ul class="current">
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema12/">Tema 12 - Herramientas Colaborativas M365</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema13/">Tema 13 - Ofimática y Configuración Outlook</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema14/">Tema 14 - Lenguaje SQL y SGBDR</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema15/">Tema 15 - Normativas Hardware y Compra Verde</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema16/">Tema 16 - Seguridad Endpoint y Malware</a>
+                  </li>
+                  <li class="toctree-l1 current"><a class="reference internal current" href="#">Tema 17 - Seguridad Perimetral y VPN</a>
+    <ul class="current">
+    <li class="toctree-l2"><a class="reference internal" href="#1-seguridad-y-proteccion-en-redes-de-comunicaciones">1. SEGURIDAD Y PROTECCIÓN EN REDES DE COMUNICACIONES</a>
+        <ul>
+    <li class="toctree-l3"><a class="reference internal" href="#11-principales-amenazas-en-transito">1.1. Principales Amenazas en Tránsito</a>
+    </li>
+        </ul>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#2-seguridad-perimetral">2. SEGURIDAD PERIMETRAL</a>
+        <ul>
+    <li class="toctree-l3"><a class="reference internal" href="#21-cortafuegos-firewalls">2.1. Cortafuegos (Firewalls)</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#22-sistemas-ids-e-ips">2.2. Sistemas IDS e IPS</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#23-arquitectura-dmz-zona-desmilitarizada">2.3. Arquitectura DMZ (Zona Desmilitarizada)</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#24-servidores-proxy-y-waf">2.4. Servidores Proxy y WAF</a>
+    </li>
+        </ul>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#3-seguridad-en-correo-y-servicios-de-internet">3. SEGURIDAD EN CORREO Y SERVICIOS DE INTERNET</a>
+        <ul>
+    <li class="toctree-l3"><a class="reference internal" href="#31-proteccion-del-correo-electronico">3.1. Protección del Correo Electrónico</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#32-seguridad-en-la-navegacion-internet">3.2. Seguridad en la Navegación (Internet)</a>
+    </li>
+        </ul>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#4-acceso-remoto-seguro-y-redes-privadas-virtuales-vpn">4. ACCESO REMOTO SEGURO Y REDES PRIVADAS VIRTUALES (VPN)</a>
+        <ul>
+    <li class="toctree-l3"><a class="reference internal" href="#41-concepto-de-vpn">4.1. Concepto de VPN</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#42-vpn-ipsec-internet-protocol-security">4.2. VPN IPsec (Internet Protocol Security)</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#43-vpn-ssl-tls">4.3. VPN SSL / TLS</a>
+    </li>
+        </ul>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#5-tecnicas-y-mecanismos-de-seguridad-control-de-acceso">5. TÉCNICAS Y MECANISMOS DE SEGURIDAD (CONTROL DE ACCESO)</a>
+        <ul>
+    <li class="toctree-l3"><a class="reference internal" href="#51-el-modelo-aaa">5.1. El Modelo AAA</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#52-protocolos-radius-y-tacacs">5.2. Protocolos RADIUS y TACACS+</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#53-control-de-acceso-a-la-red-nac-8021x">5.3. Control de Acceso a la Red (NAC / 802.1X)</a>
+    </li>
+        </ul>
+    </li>
+    </ul>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema18/">Tema 18 - Arquitectura Web y Protocolos HTTP</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema19/">Tema 19 - Direccionamiento IPv4 e IPv6</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema20/">Tema 20 - Redes LAN y Estándares IEEE 802</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema21/">Tema 21 - Redes WLAN y Seguridad 802.11</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema22/">Tema 22 - Criptografía y Certificados Digitales</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema23/">Tema 23 - Interoperabilidad y Red SARA</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema24/">Tema 24 - Esquema Nacional de Seguridad (ENS)</a>
+                  </li>
+              </ul>
+              <p class="caption"><span class="caption-text">Bloque Común - Legislación</span></p>
+              <ul>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema25/">Tema 25 - Estatuto Autonomía y Junta de Extremadura</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema26/">Tema 26 - Ley de Función Pública</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema27/">Tema 27 - Ley 39/2015 (Procedimiento Administrativo)</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema28/">Tema 28 - Ley 40/2015 (Régimen del Sector Público)</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema29/">Tema 29 - Protección de Datos (RGPD y LOPDGDD)</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema30/">Tema 30 - Políticas de Igualdad y PRL</a>
+                  </li>
+              </ul>
+      </div>
+    </div>
+    </nav>
+
+    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap">
+      <nav class="wy-nav-top" role="navigation" aria-label="Mobile navigation menu">
+          <i data-toggle="wy-nav-top" class="fa fa-bars"></i>
+          <a href="..">Temario Operador de Informática C1</a>
+        
+      </nav>
+      <div class="wy-nav-content">
+        <div class="rst-content"><div role="navigation" aria-label="breadcrumbs navigation">
+  <ul class="wy-breadcrumbs">
+    <li><a href=".." class="icon icon-home" aria-label="Docs"></a></li>
+          <li class="breadcrumb-item">Bloque Específico - Ofimática, Redes y Seguridad</li>
+      <li class="breadcrumb-item active">Tema 17 - Seguridad Perimetral y VPN</li>
+    <li class="wy-breadcrumbs-aside">
+    </li>
+  </ul>
+  <hr/>
+</div>
+          <div role="main" class="document" itemscope="itemscope" itemtype="http://schema.org/Article">
+            <div class="section" itemprop="articleBody">
+              
+                <h1 id="tema-17-seguridad-y-proteccion-en-redes-de-comunicaciones-correo-y-servicios-de-internet-seguridad-perimetral-acceso-remoto-seguro-a-redes-redes-privadas-virtuales-vpn-tecnicas-y-mecanismos-de-seguridad">TEMA 17: SEGURIDAD Y PROTECCIÓN EN REDES DE COMUNICACIONES, CORREO Y SERVICIOS DE INTERNET. SEGURIDAD PERIMETRAL. ACCESO REMOTO SEGURO A REDES. REDES PRIVADAS VIRTUALES (VPN). TÉCNICAS Y MECANISMOS DE SEGURIDAD</h1>
+<hr />
+<h2 id="1-seguridad-y-proteccion-en-redes-de-comunicaciones">1. SEGURIDAD Y PROTECCIÓN EN REDES DE COMUNICACIONES</h2>
+<p>La seguridad en redes tiene como objetivo proteger la infraestructura subyacente y los datos que transitan por ella frente a interceptaciones, modificaciones o interrupciones.</p>
+<h3 id="11-principales-amenazas-en-transito">1.1. Principales Amenazas en Tránsito</h3>
+<ul>
+<li><strong>Sniffing (Husmeo):</strong> Captura pasiva del tráfico de red utilizando analizadores de protocolos (como Wireshark). Si el tráfico viaja en texto plano (HTTP, Telnet, FTP), el atacante puede leer contraseñas y datos confidenciales.</li>
+<li><strong>Spoofing (Suplantación):</strong> Falsificación de la identidad en la red.</li>
+<li><em>IP Spoofing:</em> Falsificar la dirección IP de origen en la cabecera del paquete para hacerse pasar por una máquina de confianza.</li>
+<li><em>ARP Spoofing/Poisoning:</em> Envenenar la caché ARP de los equipos de la red local para asociar la dirección MAC del atacante con la IP de la puerta de enlace (Router), logrando interceptar todo el tráfico.</li>
+<li><strong>Man-in-the-Middle (MitM):</strong> El atacante se sitúa lógicamente entre dos partes que creen estar comunicándose directamente, interceptando y pudiendo alterar la información al vuelo.</li>
+<li><strong>Ataques de Denegación de Servicio (DoS / DDoS):</strong> Saturar los recursos de un servidor o el ancho de banda de un enlace de red con tráfico basura para dejarlo indisponible para los usuarios legítimos.</li>
+</ul>
+<hr />
+<h2 id="2-seguridad-perimetral">2. SEGURIDAD PERIMETRAL</h2>
+<p>La seguridad perimetral es la primera línea de defensa. Separa la red interna (confiable) de las redes externas (no confiables, como Internet), controlando rigurosamente el tráfico que cruza esa frontera.</p>
+<h3 id="21-cortafuegos-firewalls">2.1. Cortafuegos (Firewalls)</h3>
+<p>Dispositivos hardware o software que filtran el tráfico basándose en un conjunto de reglas.</p>
+<ul>
+<li><strong>Filtrado de Paquetes (Stateless):</strong> Operan en la Capa 3 (Red) y 4 (Transporte). Analizan cada paquete de forma individual basándose en IP de origen/destino y puerto de origen/destino. Son rápidos pero ciegos al contexto.</li>
+<li><strong>Inspección de Estado (Stateful):</strong> Mantienen una "tabla de estado" de todas las conexiones activas. Si un usuario interno inicia una petición web (saliente), el firewall permite dinámicamente el tráfico de respuesta (entrante) correspondiente a esa conexión específica.</li>
+<li><strong>Cortafuegos de Nueva Generación (NGFW):</strong> Operan hasta la Capa 7 (Aplicación). No solo miran los puertos, sino que entienden qué aplicación genera el tráfico. Pueden bloquear Facebook, pero permitir el correo electrónico, aunque ambos usen el puerto 443 (HTTPS). Integran antivirus de red e inspección profunda de paquetes (DPI).</li>
+</ul>
+<h3 id="22-sistemas-ids-e-ips">2.2. Sistemas IDS e IPS</h3>
+<ul>
+<li><strong>IDS (Intrusion Detection System):</strong> Sistema pasivo. Escucha una copia del tráfico de red y genera alertas si detecta firmas de ataques conocidos o anomalías en el comportamiento. <em>No bloquea el tráfico</em>.</li>
+<li><strong>IPS (Intrusion Prevention System):</strong> Sistema activo. Se coloca "en línea" (in-line) con el tráfico. Si detecta un paquete malicioso, tiene la capacidad de descartarlo y bloquear la conexión en tiempo real.</li>
+</ul>
+<h3 id="23-arquitectura-dmz-zona-desmilitarizada">2.3. Arquitectura DMZ (Zona Desmilitarizada)</h3>
+<p>Una DMZ es una subred aislada lógicamente que se sitúa entre la red interna (LAN) e Internet.</p>
+<ul>
+<li><strong>Propósito:</strong> Alojar los servidores que deben ser accesibles desde el exterior (Servidor Web de la Junta, Servidor de Correo Front-End, Servidor DNS externo).</li>
+<li><strong>Funcionamiento:</strong> Si un atacante compromete el Servidor Web situado en la DMZ, no tendrá acceso directo a la red interna (donde están las bases de datos y los PCs de los empleados), ya que un cortafuegos interno bloquea el tráfico originado desde la DMZ hacia la LAN.</li>
+</ul>
+<h3 id="24-servidores-proxy-y-waf">2.4. Servidores Proxy y WAF</h3>
+<ul>
+<li><strong>Proxy de Salida (Forward Proxy):</strong> Intermediario para las conexiones de los empleados hacia Internet. Oculta las IPs internas, cachea páginas web para ahorrar ancho de banda y filtra contenidos (bloqueando acceso a páginas de apuestas o malware).</li>
+<li><strong>WAF (Web Application Firewall):</strong> Un cortafuegos especializado que se sitúa delante de los servidores web públicos. Inspecciona el tráfico HTTP/HTTPS buscando ataques específicos contra aplicaciones web, como Inyección SQL (SQLi) o Cross-Site Scripting (XSS), que un firewall tradicional de red no detectaría.</li>
+</ul>
+<hr />
+<h2 id="3-seguridad-en-correo-y-servicios-de-internet">3. SEGURIDAD EN CORREO Y SERVICIOS DE INTERNET</h2>
+<h3 id="31-proteccion-del-correo-electronico">3.1. Protección del Correo Electrónico</h3>
+<p>El correo es el principal vector de entrada de malware y phishing. La seguridad se gestiona mediante pasarelas de correo seguras (Secure Email Gateways - SEG) que realizan filtrado antispam, escaneo antivirus de adjuntos y análisis de URLs en tiempo real (Sandboxing).</p>
+<p>Para evitar que los ciberdelincuentes suplanten el dominio de la Administración (ej. enviando un correo falso desde <code>director@juntaex.es</code>), se utilizan tres registros DNS críticos:</p>
+<ol>
+<li><strong>SPF (Sender Policy Framework):</strong> Es un registro de texto en el DNS que publica una lista de las direcciones IP (servidores) que están autorizadas a enviar correos en nombre de ese dominio.</li>
+<li><strong>DKIM (DomainKeys Identified Mail):</strong> Añade una firma criptográfica invisible a la cabecera de cada correo saliente. El servidor receptor usa la clave pública publicada en el DNS para verificar que el correo no ha sido modificado en tránsito.</li>
+<li><strong>DMARC:</strong> Es la política suprema que le dice al servidor receptor qué debe hacer si un correo falla las comprobaciones de SPF o DKIM (ej. "Rechazar el correo" o "Enviarlo a la carpeta de Spam").</li>
+</ol>
+<h3 id="32-seguridad-en-la-navegacion-internet">3.2. Seguridad en la Navegación (Internet)</h3>
+<ul>
+<li><strong>HTTPS y TLS:</strong> El protocolo HTTP transmite datos en texto plano. HTTPS utiliza el protocolo <strong>TLS (Transport Layer Security)</strong>, el sucesor seguro de SSL, para establecer un canal cifrado entre el navegador del usuario y el servidor web, garantizando la confidencialidad y la integridad mediante certificados digitales.</li>
+</ul>
+<hr />
+<h2 id="4-acceso-remoto-seguro-y-redes-privadas-virtuales-vpn">4. ACCESO REMOTO SEGURO Y REDES PRIVADAS VIRTUALES (VPN)</h2>
+<p>Con la generalización del teletrabajo, el acceso desde redes públicas (hogar, wifi de cafeterías) a la red corporativa requiere de tecnologías de tunelización cifrada.</p>
+<h3 id="41-concepto-de-vpn">4.1. Concepto de VPN</h3>
+<p>Una VPN (Virtual Private Network) crea una conexión punto a punto lógica, cifrada y segura a través de una red pública e insegura como Internet. El tráfico viaja encapsulado (un paquete de red dentro de otro paquete de red) formando un "túnel".</p>
+<h3 id="42-vpn-ipsec-internet-protocol-security">4.2. VPN IPsec (Internet Protocol Security)</h3>
+<p>Es el estándar de facto para VPNs corporativas. Opera en la <strong>Capa 3 (Red)</strong> del modelo OSI.</p>
+<ul>
+<li><strong>Componentes principales:</strong></li>
+<li><strong>IKE (Internet Key Exchange):</strong> Protocolo que negocia los parámetros de seguridad y establece el intercambio inicial de claves criptográficas entre las dos partes.</li>
+<li><strong>AH (Authentication Header):</strong> Proporciona integridad y autenticación del origen de los datos, pero <em>no cifra</em> el contenido (payload). Prácticamente en desuso por sí solo.</li>
+<li><strong>ESP (Encapsulating Security Payload):</strong> Proporciona cifrado del contenido (confidencialidad), además de autenticación e integridad.</li>
+<li><strong>Modos de funcionamiento:</strong></li>
+<li><strong>Modo Transporte:</strong> Solo se cifra la carga útil (payload) del paquete IP original. La cabecera IP original (con las IP origen y destino reales) se mantiene en texto plano. Se usa generalmente para conexiones cliente-servidor de extremo a extremo.</li>
+<li><strong>Modo Túnel:</strong> El paquete IP original al completo (cabecera + payload) se cifra y se encapsula dentro de un <strong>nuevo paquete IP</strong> con una nueva cabecera. Es el modo estándar para conectar dos sedes a través de Internet (VPN Site-to-Site), ya que oculta por completo las direcciones IP de las redes internas.</li>
+</ul>
+<h3 id="43-vpn-ssl-tls">4.3. VPN SSL / TLS</h3>
+<p>A diferencia de IPsec, operan en las <strong>Capas 4 a 7</strong> (Transporte/Aplicación).</p>
+<ul>
+<li><strong>Características:</strong> Utilizan el mismo protocolo criptográfico que las páginas web seguras (TLS) utilizando el puerto TCP 443.</li>
+<li><strong>Ventajas en el teletrabajo:</strong> Como el puerto 443 casi nunca está bloqueado por los routers y firewalls de los operadores domésticos (a diferencia de los puertos especiales que requiere IPsec), las VPNs SSL son mucho más fáciles de desplegar para usuarios móviles (Client-to-Site).</li>
+<li><em>Ejemplos comunes:</em> OpenVPN, Microsoft SSTP.</li>
+</ul>
+<hr />
+<h2 id="5-tecnicas-y-mecanismos-de-seguridad-control-de-acceso">5. TÉCNICAS Y MECANISMOS DE SEGURIDAD (CONTROL DE ACCESO)</h2>
+<p>Para controlar quién se conecta a la red y qué puede hacer, se implementan marcos arquitectónicos de control de acceso.</p>
+<h3 id="51-el-modelo-aaa">5.1. El Modelo AAA</h3>
+<p>Es un marco conceptual fundamental en seguridad de redes:</p>
+<ol>
+<li><strong>Autenticación (Authentication):</strong> Identificar inequívocamente al usuario o dispositivo (¿Quién eres?). Se basa en algo que sabes (contraseña), algo que tienes (tarjeta inteligente) o algo que eres (biometría).</li>
+<li><strong>Autorización (Authorization):</strong> Determinar a qué recursos tiene acceso el usuario una vez autenticado (¿Qué puedes hacer?).</li>
+<li><strong>Contabilidad / Auditoría (Accounting):</strong> Registrar y monitorizar las acciones que realizó el usuario, cuánto tiempo estuvo conectado y qué datos transfirió (¿Qué hiciste?).</li>
+</ol>
+<h3 id="52-protocolos-radius-y-tacacs">5.2. Protocolos RADIUS y TACACS+</h3>
+<p>Son servidores centralizados que implementan el modelo AAA. Si un usuario intenta conectarse a la VPN o al Wi-Fi corporativo, el Router/Switch no verifica la contraseña localmente, sino que reenvía la petición al servidor AAA central.</p>
+<ul>
+<li><strong>RADIUS (Remote Authentication Dial-In User Service):</strong> Protocolo estándar abierto. Combina Autenticación y Autorización en el mismo proceso. Utiliza protocolo de transporte UDP. Solo cifra la contraseña en el paquete de red.</li>
+<li><strong>TACACS+ (Terminal Access Controller Access-Control System Plus):</strong> Protocolo propietario de Cisco (aunque muy estandarizado). Separa la Autenticación de la Autorización, permitiendo un control de comandos muy granular (ej. permitir a un técnico júnior usar el comando <code>show</code> pero no <code>configure</code> en un switch). Utiliza TCP y cifra el paquete de red completo.</li>
+</ul>
+<h3 id="53-control-de-acceso-a-la-red-nac-8021x">5.3. Control de Acceso a la Red (NAC / 802.1X)</h3>
+<p>El estándar <strong>IEEE 802.1X</strong> es un mecanismo de autenticación a nivel de puerto físico.</p>
+<ul>
+<li><strong>Funcionamiento:</strong> Si un intruso entra en una oficina pública y conecta su portátil a una toma de red de la pared (RJ45), el switch bloquea el tráfico de datos inmediatamente. El switch (Autenticador) pide credenciales al portátil (Suplicante) y las envía al servidor RADIUS. Solo si el dispositivo es corporativo y el usuario es válido, el puerto del switch se "abre" y se le asigna una VLAN de trabajo.</li>
+<li>En soluciones NAC (Network Access Control) modernas, además de la contraseña, se verifica la "Postura" del equipo: ¿Tiene el antivirus actualizado?, ¿Tiene los parches de Windows instalados? Si no cumple, se le asigna una VLAN de cuarentena aislada.</li>
+</ul>
+              
+            </div>
+          </div><footer>
+    <div class="rst-footer-buttons" role="navigation" aria-label="Footer Navigation">
+        <a href="../Tema16/" class="btn btn-neutral float-left" title="Tema 16 - Seguridad Endpoint y Malware"><span class="icon icon-circle-arrow-left"></span> Previous</a>
+        <a href="../Tema18/" class="btn btn-neutral float-right" title="Tema 18 - Arquitectura Web y Protocolos HTTP">Next <span class="icon icon-circle-arrow-right"></span></a>
+    </div>
+
+  <hr/>
+
+  <div role="contentinfo">
+    <!-- Copyright etc -->
+  </div>
+
+  Built with <a href="https://www.mkdocs.org/">MkDocs</a> using a <a href="https://github.com/readthedocs/sphinx_rtd_theme">theme</a> provided by <a href="https://readthedocs.org">Read the Docs</a>.
+</footer>
+          
+        </div>
+      </div>
+
+    </section>
+
+  </div>
+
+  <div class="rst-versions" role="note" aria-label="Versions">
+  <span class="rst-current-version" data-toggle="rst-current-version">
+    
+    
+      <span><a href="../Tema16/" style="color: #fcfcfc">&laquo; Previous</a></span>
+    
+    
+      <span><a href="../Tema18/" style="color: #fcfcfc">Next &raquo;</a></span>
+    
+  </span>
+</div>
+    <script src="../js/jquery-3.6.0.min.js"></script>
+    <script>var base_url = "..";</script>
+    <script src="../js/theme_extra.js"></script>
+    <script src="../js/theme.js"></script>
+      <script src="../search/main.js"></script>
+    <script>
+        jQuery(function () {
+            SphinxRtdTheme.Navigation.enable(true);
+        });
+    </script>
+
+</body>
+</html>

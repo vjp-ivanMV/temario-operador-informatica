@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html class="writer-html5" lang="en" >
+<head>
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+      <link rel="shortcut icon" href="../img/favicon.ico" />
+    <title>Tema 19 - Direccionamiento IPv4 e IPv6 - Temario Operador de Informática C1</title>
+    <link rel="stylesheet" href="../css/theme.css" />
+    <link rel="stylesheet" href="../css/theme_extra.css" />
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/styles/github.min.css" />
+    
+      <script>
+        // Current page data
+        var mkdocs_page_name = "Tema 19 - Direccionamiento IPv4 e IPv6";
+        var mkdocs_page_input_path = "Tema19.md";
+        var mkdocs_page_url = null;
+      </script>
+    
+    <!--[if lt IE 9]>
+      <script src="../js/html5shiv.min.js"></script>
+    <![endif]-->
+      <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/highlight.min.js"></script>
+      <script>hljs.highlightAll();</script> 
+</head>
+
+<body class="wy-body-for-nav" role="document">
+
+  <div class="wy-grid-for-nav">
+    <nav data-toggle="wy-nav-shift" class="wy-nav-side stickynav">
+    <div class="wy-side-scroll">
+      <div class="wy-side-nav-search">
+          <a href=".." class="icon icon-home"> Temario Operador de Informática C1
+        </a><div role="search">
+  <form id ="rtd-search-form" class="wy-form" action="../search.html" method="get">
+      <input type="text" name="q" placeholder="Search docs" aria-label="Search docs" title="Type search term here" />
+  </form>
+</div>
+      </div>
+
+      <div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="Navigation menu">
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="..">Inicio</a>
+                </li>
+              </ul>
+              <p class="caption"><span class="caption-text">Bloque Específico - Arquitectura, Sistemas y BBDD</span></p>
+              <ul>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema1/">Tema 1 - Arquitectura de Ordenadores</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema2/">Tema 2 - Periféricos y Almacenamiento</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema3/">Tema 3 - Representación de la Información</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema4/">Tema 4 - Sistemas Operativos Generales</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema5/">Tema 5 - Administración de Windows</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema6/">Tema 6 - Administración de Linux</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema7/">Tema 7 - Conceptos de Bases de Datos</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema8/">Tema 8 - Sistemas Gestores de Bases de Datos</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema9/">Tema 9 - Ingeniería del Software</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema10/">Tema 10 - Lenguajes de Programación</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema11/">Tema 11 - Accesibilidad y Usabilidad Web</a>
+                  </li>
+              </ul>
+              <p class="caption"><span class="caption-text">Bloque Específico - Ofimática, Redes y Seguridad</span></p>
+              <ul class="current">
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema12/">Tema 12 - Herramientas Colaborativas M365</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema13/">Tema 13 - Ofimática y Configuración Outlook</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema14/">Tema 14 - Lenguaje SQL y SGBDR</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema15/">Tema 15 - Normativas Hardware y Compra Verde</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema16/">Tema 16 - Seguridad Endpoint y Malware</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema17/">Tema 17 - Seguridad Perimetral y VPN</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema18/">Tema 18 - Arquitectura Web y Protocolos HTTP</a>
+                  </li>
+                  <li class="toctree-l1 current"><a class="reference internal current" href="#">Tema 19 - Direccionamiento IPv4 e IPv6</a>
+    <ul class="current">
+    <li class="toctree-l2"><a class="reference internal" href="#1-introduccion-al-protocolo-ip-internet-protocol">1. INTRODUCCIÓN AL PROTOCOLO IP (INTERNET PROTOCOL)</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#2-protocolo-ipv4">2. PROTOCOLO IPv4</a>
+        <ul>
+    <li class="toctree-l3"><a class="reference internal" href="#21-direccionamiento-ipv4">2.1. Direccionamiento IPv4</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#22-cabecera-ipv4-header">2.2. Cabecera IPv4 (Header)</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#23-subredes-y-cidr">2.3. Subredes y CIDR</a>
+    </li>
+        </ul>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#3-protocolo-ipv6">3. PROTOCOLO IPv6</a>
+        <ul>
+    <li class="toctree-l3"><a class="reference internal" href="#31-direccionamiento-ipv6-y-reglas-de-compresion">3.1. Direccionamiento IPv6 y Reglas de Compresión</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#32-tipos-de-direcciones-ipv6">3.2. Tipos de Direcciones IPv6</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#33-cabecera-ipv6-header">3.3. Cabecera IPv6 (Header)</a>
+    </li>
+        </ul>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#4-mecanismos-de-convivencia-y-transicion">4. MECANISMOS DE CONVIVENCIA Y TRANSICIÓN</a>
+        <ul>
+    <li class="toctree-l3"><a class="reference internal" href="#41-doble-pila-dual-stack">4.1. Doble Pila (Dual Stack)</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#42-tuneles-tunneling">4.2. Túneles (Tunneling)</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#43-traduccion-de-direcciones-translation">4.3. Traducción de Direcciones (Translation)</a>
+    </li>
+        </ul>
+    </li>
+    </ul>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema20/">Tema 20 - Redes LAN y Estándares IEEE 802</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema21/">Tema 21 - Redes WLAN y Seguridad 802.11</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema22/">Tema 22 - Criptografía y Certificados Digitales</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema23/">Tema 23 - Interoperabilidad y Red SARA</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema24/">Tema 24 - Esquema Nacional de Seguridad (ENS)</a>
+                  </li>
+              </ul>
+              <p class="caption"><span class="caption-text">Bloque Común - Legislación</span></p>
+              <ul>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema25/">Tema 25 - Estatuto Autonomía y Junta de Extremadura</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema26/">Tema 26 - Ley de Función Pública</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema27/">Tema 27 - Ley 39/2015 (Procedimiento Administrativo)</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema28/">Tema 28 - Ley 40/2015 (Régimen del Sector Público)</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema29/">Tema 29 - Protección de Datos (RGPD y LOPDGDD)</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema30/">Tema 30 - Políticas de Igualdad y PRL</a>
+                  </li>
+              </ul>
+      </div>
+    </div>
+    </nav>
+
+    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap">
+      <nav class="wy-nav-top" role="navigation" aria-label="Mobile navigation menu">
+          <i data-toggle="wy-nav-top" class="fa fa-bars"></i>
+          <a href="..">Temario Operador de Informática C1</a>
+        
+      </nav>
+      <div class="wy-nav-content">
+        <div class="rst-content"><div role="navigation" aria-label="breadcrumbs navigation">
+  <ul class="wy-breadcrumbs">
+    <li><a href=".." class="icon icon-home" aria-label="Docs"></a></li>
+          <li class="breadcrumb-item">Bloque Específico - Ofimática, Redes y Seguridad</li>
+      <li class="breadcrumb-item active">Tema 19 - Direccionamiento IPv4 e IPv6</li>
+    <li class="wy-breadcrumbs-aside">
+    </li>
+  </ul>
+  <hr/>
+</div>
+          <div role="main" class="document" itemscope="itemscope" itemtype="http://schema.org/Article">
+            <div class="section" itemprop="articleBody">
+              
+                <h1 id="tema-19-protocolos-ipv4-e-ipv6-cabeceras-direccionamiento-subredes-mecanismos-de-convivencia-y-transicion">TEMA 19: PROTOCOLOS IPv4 E IPv6. CABECERAS. DIRECCIONAMIENTO. SUBREDES. MECANISMOS DE CONVIVENCIA Y TRANSICIÓN</h1>
+<hr />
+<h2 id="1-introduccion-al-protocolo-ip-internet-protocol">1. INTRODUCCIÓN AL PROTOCOLO IP (INTERNET PROTOCOL)</h2>
+<p>El Protocolo de Internet (IP) es el núcleo de la arquitectura TCP/IP. Opera en la <strong>Capa 3 (Capa de Red)</strong> del modelo OSI y en la capa de Internet del modelo TCP/IP.</p>
+<ul>
+<li><strong>Características principales:</strong> Es un protocolo <strong>sin conexión</strong> (no establece una sesión previa antes de enviar datos), de "mejor esfuerzo" (best-effort, no garantiza la entrega ni el orden de los paquetes) y <strong>no fiable</strong> (deja la fiabilidad y el control de errores en manos de capas superiores como TCP).</li>
+</ul>
+<hr />
+<h2 id="2-protocolo-ipv4">2. PROTOCOLO IPv4</h2>
+<p>La versión 4 del protocolo IP ha sido el estándar mundial durante décadas, aunque su límite matemático de direcciones provocó el desarrollo de IPv6.</p>
+<h3 id="21-direccionamiento-ipv4">2.1. Direccionamiento IPv4</h3>
+<p>Una dirección IPv4 es un identificador lógico de <strong>32 bits</strong>, expresado habitualmente en formato decimal punteado dividiendo los bits en 4 octetos (ej. <code>192.168.1.50</code>).</p>
+<p><strong>A. Clasificación Original (Classful):</strong>
+Históricamente, el espacio se dividió en clases rígidas según el valor del primer octeto:</p>
+<ul>
+<li><strong>Clase A:</strong> 1 a 126. Máscara <code>/8</code> (255.0.0.0). Para redes gigantes (16 millones de hosts).</li>
+<li><strong>Clase B:</strong> 128 a 191. Máscara <code>/16</code> (255.255.0.0). Para redes medianas (65.534 hosts).</li>
+<li><strong>Clase C:</strong> 192 a 223. Máscara <code>/24</code> (255.255.255.0). Para redes pequeñas (254 hosts).</li>
+<li><strong>Clase D:</strong> 224 a 239. Reservada para tráfico Multicast.</li>
+<li><strong>Clase E:</strong> 240 a 255. Reservada para investigación.</li>
+</ul>
+<p><strong>B. Direcciones Especiales (Importante para examen):</strong></p>
+<ul>
+<li><strong>Privadas (RFC 1918):</strong> Direcciones no enrutables en Internet, usadas para LANs (10.0.0.0/8, 172.16.0.0/12, 192.168.0.0/16).</li>
+<li><strong>Loopback:</strong> <code>127.0.0.0/8</code> (típicamente <code>127.0.0.1</code>). Utilizada para probar la pila TCP/IP local de la propia máquina.</li>
+<li><strong>APIPA (Automatic Private IP Addressing):</strong> <code>169.254.x.x</code>. El SO se autoasigna esta IP si está configurado por DHCP y no encuentra ningún servidor que le asigne una.</li>
+</ul>
+<h3 id="22-cabecera-ipv4-header">2.2. Cabecera IPv4 (Header)</h3>
+<p>El tamaño mínimo de la cabecera IPv4 es de <strong>20 bytes</strong> (sin opciones). Sus campos más preguntados son:</p>
+<ul>
+<li><strong>Version:</strong> 4 bits (valor binario <code>0100</code> indicando IPv4).</li>
+<li><strong>TTL (Time to Live):</strong> 8 bits. Un contador que disminuye en 1 cada vez que el paquete pasa por un router. Si llega a 0, el router descarta el paquete y envía un error ICMP. Evita bucles infinitos en la red.</li>
+<li><strong>Protocol:</strong> 8 bits. Indica qué protocolo de la capa de transporte va encapsulado en la carga útil (Ej. 1 = ICMP, 6 = TCP, 17 = UDP).</li>
+<li><strong>Fragmentación (Identificación, Flags, Fragment Offset):</strong> Campos utilizados por los routers intermedios para dividir (fragmentar) un paquete si es más grande que la MTU del enlace siguiente, y para que el destino pueda reensamblarlo.</li>
+<li><strong>Header Checksum:</strong> Suma de comprobación para detectar errores <em>solo</em> en la cabecera.</li>
+</ul>
+<h3 id="23-subredes-y-cidr">2.3. Subredes y CIDR</h3>
+<p>Para evitar el desperdicio de IPs de las clases rígidas, se introdujo <strong>CIDR (Classless Inter-Domain Routing)</strong>, permitiendo máscaras de subred de longitud variable.</p>
+<ul>
+<li><strong>Concepto:</strong> Consiste en tomar prestados bits de la porción de host para dárselos a la porción de red.</li>
+<li><strong>Cálculos de Subnetting:</strong> Si nos dan una red <code>/24</code> (ej. 192.168.1.0) y necesitamos 4 subredes, tomamos 2 bits prestados ($2^2 = 4$). La nueva máscara será <code>/26</code> (255.255.255.192).</li>
+<li><strong>Fórmula de hosts válidos:</strong> $2^h - 2$ (donde <em>h</em> es el número de bits de host restantes). Se restan 2 porque la primera IP de la subred es la Dirección de Red, y la última es la Dirección de Broadcast.</li>
+</ul>
+<hr />
+<h2 id="3-protocolo-ipv6">3. PROTOCOLO IPv6</h2>
+<p>Diseñado para solucionar el agotamiento de direcciones IPv4, incorpora seguridad (IPsec nativo), autoconfiguración y elimina el Broadcast.</p>
+<h3 id="31-direccionamiento-ipv6-y-reglas-de-compresion">3.1. Direccionamiento IPv6 y Reglas de Compresión</h3>
+<p>Una dirección IPv6 tiene <strong>128 bits</strong>, representada en formato <strong>Hexadecimal</strong> dividida en 8 bloques de 16 bits separados por dos puntos (<code>:</code>).
+<em>Ejemplo completo:</em> <code>2001:0db8:0000:0000:0008:0800:200c:417a</code></p>
+<p><strong>Reglas de compresión:</strong></p>
+<ol>
+<li>Se pueden <strong>omitir los ceros a la izquierda</strong> dentro de cualquier bloque (ej. <code>0db8</code> pasa a <code>db8</code>; <code>0008</code> pasa a <code>8</code>). Si un bloque es <code>0000</code>, pasa a <code>0</code>.</li>
+<li>Una secuencia de dos o más bloques consecutivos formados íntegramente por ceros se puede comprimir con <strong>dos puntos dobles (<code>::</code>)</strong>. Esta regla <strong>solo se puede usar una vez</strong> por dirección (para evitar ambigüedades en la descompresión).
+<em>Ejemplo comprimido:</em> <code>2001:db8::8:800:200c:417a</code></li>
+</ol>
+<h3 id="32-tipos-de-direcciones-ipv6">3.2. Tipos de Direcciones IPv6</h3>
+<p>En IPv6 desaparece el Broadcast. Solo existen 3 tipos principales:</p>
+<ol>
+<li><strong>Unicast (Uno a Uno):</strong><ul>
+<li><em>Global Unicast:</em> Equivalentes a las IPs públicas de IPv4. Suelen empezar por <code>2000::/3</code>.</li>
+<li><em>Link-Local:</em> Equivalente a APIPA, pero siempre presentes e indispensables. Sirven para comunicarse únicamente en el mismo segmento de red local (los routers no las enrutan). Empiezan por <strong><code>fe80::/10</code></strong>.</li>
+<li><em>Unique Local (ULA):</em> Equivalentes a las IPs privadas de IPv4 (las típicas 192.168.x.x). Empiezan por <strong><code>fc00::/7</code></strong> o <code>fd00::/8</code>.</li>
+<li><em>Loopback:</em> <code>::1</code> (equivalente a 127.0.0.1).</li>
+</ul>
+</li>
+<li><strong>Multicast (Uno a Varios):</strong><ul>
+<li>Sustituye al Broadcast. Sirve para enviar tráfico a un grupo de equipos. Empiezan siempre por <strong><code>ff00::/8</code></strong>.</li>
+</ul>
+</li>
+<li><strong>Anycast (Uno al más Cercano):</strong><ul>
+<li>Una misma dirección IP se asigna a múltiples equipos (generalmente servidores DNS o routers). El protocolo de enrutamiento entregará el paquete solo a la máquina que esté físicamente más cerca.</li>
+</ul>
+</li>
+</ol>
+<h3 id="33-cabecera-ipv6-header">3.3. Cabecera IPv6 (Header)</h3>
+<p>La cabecera de IPv6 es de <strong>tamaño fijo (40 bytes)</strong> y mucho más simple y rápida de procesar por los routers que la de IPv4.
+<strong>Cambios clave respecto a IPv4:</strong></p>
+<ul>
+<li>El campo <em>TTL</em> se renombra a <strong>Hop Limit</strong> (Límite de saltos).</li>
+<li>El campo <em>Protocol</em> se renombra a <strong>Next Header</strong> (Siguiente Cabecera).</li>
+<li><strong>Desaparece el Header Checksum.</strong> Se confía en que las capas superiores (TCP/UDP) y las inferiores (Ethernet) ya realizan control de errores.</li>
+<li><strong>Desaparece la Fragmentación en ruta.</strong> Los routers intermedios IPv6 ya no fragmentan paquetes pesados (lo cual consumía mucha CPU). Ahora, la fragmentación solo la pueden realizar el origen y el destino mediante "Cabeceras de Extensión".</li>
+<li><strong>Traffic Class y Flow Label:</strong> Nuevos campos orientados a mejorar la calidad de servicio (QoS) para tráfico de voz y vídeo.</li>
+</ul>
+<hr />
+<h2 id="4-mecanismos-de-convivencia-y-transicion">4. MECANISMOS DE CONVIVENCIA Y TRANSICIÓN</h2>
+<p>Dado que IPv4 e IPv6 no son directamente compatibles (un nodo que solo habla IPv4 no entiende a uno que solo habla IPv6), existen tres familias de técnicas para asegurar que Internet siga funcionando durante la transición (que lleva años y aún continúa).</p>
+<h3 id="41-doble-pila-dual-stack">4.1. Doble Pila (Dual Stack)</h3>
+<p>Es la solución ideal y más utilizada a nivel de infraestructura.</p>
+<ul>
+<li><strong>Concepto:</strong> Todos los routers, servidores y sistemas operativos cliente de la red tienen <strong>activados simultáneamente</strong> los dos protocolos TCP/IP.</li>
+<li><strong>Funcionamiento:</strong> Tienen una IP v4 y una IP v6 configuradas en la misma tarjeta de red. Si el destino soporta IPv6, usan IPv6; si es un servidor antiguo (legacy), usan IPv4.</li>
+</ul>
+<h3 id="42-tuneles-tunneling">4.2. Túneles (Tunneling)</h3>
+<p>Se utilizan cuando dos islas que hablan IPv6 necesitan comunicarse atravesando un océano (la red pública de Internet) que aún solo habla IPv4.</p>
+<ul>
+<li><strong>Concepto:</strong> El router de borde encapsula el paquete IPv6 completo dentro del <em>payload</em> de un paquete IPv4 tradicional. El paquete viaja por Internet como IPv4 y, al llegar al router de destino, se desencapsula, liberando el paquete IPv6 original.</li>
+<li><strong>Protocolos de Túnel más conocidos:</strong></li>
+<li><strong>6to4:</strong> Túnel automático que encapsula IPv6 sobre IPv4. Requiere IPs públicas.</li>
+<li><strong>Teredo:</strong> Protocolo desarrollado por Microsoft para equipos cliente detrás de NAT. Encapsula paquetes IPv6 dentro de datagramas UDP (puerto 3544) para lograr atravesar los routers domésticos.</li>
+<li><strong>ISATAP:</strong> Usado principalmente para conectar nodos IPv6 dentro de una intranet IPv4 corporativa.</li>
+</ul>
+<h3 id="43-traduccion-de-direcciones-translation">4.3. Traducción de Direcciones (Translation)</h3>
+<p>Se utiliza cuando un equipo que <em>solo</em> tiene IPv6 necesita conectarse a un servidor que <em>solo</em> tiene IPv4.</p>
+<ul>
+<li><strong>NAT64 / DNS64:</strong> Es la evolución del NAT tradicional.</li>
+<li><em>DNS64:</em> Engaña al cliente IPv6 respondiéndole con una IP v6 "sintética" cuando este intenta acceder a un dominio que solo tiene registros IPv4 (A).</li>
+<li><em>NAT64:</em> El router intermedio recibe el paquete IPv6 sintético del cliente y traduce (reescribe) las cabeceras en tiempo real al formato IPv4 para enviarlo al servidor destino.</li>
+</ul>
+              
+            </div>
+          </div><footer>
+    <div class="rst-footer-buttons" role="navigation" aria-label="Footer Navigation">
+        <a href="../Tema18/" class="btn btn-neutral float-left" title="Tema 18 - Arquitectura Web y Protocolos HTTP"><span class="icon icon-circle-arrow-left"></span> Previous</a>
+        <a href="../Tema20/" class="btn btn-neutral float-right" title="Tema 20 - Redes LAN y Estándares IEEE 802">Next <span class="icon icon-circle-arrow-right"></span></a>
+    </div>
+
+  <hr/>
+
+  <div role="contentinfo">
+    <!-- Copyright etc -->
+  </div>
+
+  Built with <a href="https://www.mkdocs.org/">MkDocs</a> using a <a href="https://github.com/readthedocs/sphinx_rtd_theme">theme</a> provided by <a href="https://readthedocs.org">Read the Docs</a>.
+</footer>
+          
+        </div>
+      </div>
+
+    </section>
+
+  </div>
+
+  <div class="rst-versions" role="note" aria-label="Versions">
+  <span class="rst-current-version" data-toggle="rst-current-version">
+    
+    
+      <span><a href="../Tema18/" style="color: #fcfcfc">&laquo; Previous</a></span>
+    
+    
+      <span><a href="../Tema20/" style="color: #fcfcfc">Next &raquo;</a></span>
+    
+  </span>
+</div>
+    <script src="../js/jquery-3.6.0.min.js"></script>
+    <script>var base_url = "..";</script>
+    <script src="../js/theme_extra.js"></script>
+    <script src="../js/theme.js"></script>
+      <script src="../search/main.js"></script>
+    <script>
+        jQuery(function () {
+            SphinxRtdTheme.Navigation.enable(true);
+        });
+    </script>
+
+</body>
+</html>

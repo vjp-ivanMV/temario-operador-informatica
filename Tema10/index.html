@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html class="writer-html5" lang="en" >
+<head>
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+      <link rel="shortcut icon" href="../img/favicon.ico" />
+    <title>Tema 10 - Lenguajes de Programación - Temario Operador de Informática C1</title>
+    <link rel="stylesheet" href="../css/theme.css" />
+    <link rel="stylesheet" href="../css/theme_extra.css" />
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/styles/github.min.css" />
+    
+      <script>
+        // Current page data
+        var mkdocs_page_name = "Tema 10 - Lenguajes de Programaci\u00f3n";
+        var mkdocs_page_input_path = "Tema10.md";
+        var mkdocs_page_url = null;
+      </script>
+    
+    <!--[if lt IE 9]>
+      <script src="../js/html5shiv.min.js"></script>
+    <![endif]-->
+      <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/highlight.min.js"></script>
+      <script>hljs.highlightAll();</script> 
+</head>
+
+<body class="wy-body-for-nav" role="document">
+
+  <div class="wy-grid-for-nav">
+    <nav data-toggle="wy-nav-shift" class="wy-nav-side stickynav">
+    <div class="wy-side-scroll">
+      <div class="wy-side-nav-search">
+          <a href=".." class="icon icon-home"> Temario Operador de Informática C1
+        </a><div role="search">
+  <form id ="rtd-search-form" class="wy-form" action="../search.html" method="get">
+      <input type="text" name="q" placeholder="Search docs" aria-label="Search docs" title="Type search term here" />
+  </form>
+</div>
+      </div>
+
+      <div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="Navigation menu">
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="..">Inicio</a>
+                </li>
+              </ul>
+              <p class="caption"><span class="caption-text">Bloque Específico - Arquitectura, Sistemas y BBDD</span></p>
+              <ul class="current">
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema1/">Tema 1 - Arquitectura de Ordenadores</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema2/">Tema 2 - Periféricos y Almacenamiento</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema3/">Tema 3 - Representación de la Información</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema4/">Tema 4 - Sistemas Operativos Generales</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema5/">Tema 5 - Administración de Windows</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema6/">Tema 6 - Administración de Linux</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema7/">Tema 7 - Conceptos de Bases de Datos</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema8/">Tema 8 - Sistemas Gestores de Bases de Datos</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema9/">Tema 9 - Ingeniería del Software</a>
+                  </li>
+                  <li class="toctree-l1 current"><a class="reference internal current" href="#">Tema 10 - Lenguajes de Programación</a>
+    <ul class="current">
+    <li class="toctree-l2"><a class="reference internal" href="#1-sistemas-de-ficheros-y-gestion-de-discos">1. SISTEMAS DE FICHEROS Y GESTIÓN DE DISCOS</a>
+        <ul>
+    <li class="toctree-l3"><a class="reference internal" href="#11-identificacion-de-dispositivos">1.1. Identificación de Dispositivos</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#12-particionado-de-discos">1.2. Particionado de Discos</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#13-creacion-de-sistemas-de-archivos-formateo">1.3. Creación de Sistemas de Archivos (Formateo)</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#14-montaje-de-dispositivos-mount-y-etcfstab">1.4. Montaje de Dispositivos (mount y /etc/fstab)</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#15-monitorizacion-de-espacio">1.5. Monitorización de Espacio</a>
+    </li>
+        </ul>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#2-administracion-del-software">2. ADMINISTRACIÓN DEL SOFTWARE</a>
+        <ul>
+    <li class="toctree-l3"><a class="reference internal" href="#21-familia-debian-ubuntu">2.1. Familia Debian / Ubuntu</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#22-familia-red-hat-centos">2.2. Familia Red Hat / CentOS</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#23-compilacion-desde-el-codigo-fuente">2.3. Compilación desde el Código Fuente</a>
+    </li>
+        </ul>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#3-salvaguarda-y-restauracion">3. SALVAGUARDA Y RESTAURACIÓN</a>
+        <ul>
+    <li class="toctree-l3"><a class="reference internal" href="#31-empaquetado-y-compresion-tar">3.1. Empaquetado y Compresión (tar)</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#32-sincronizacion-remota-rsync">3.2. Sincronización Remota (rsync)</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#33-copia-a-nivel-de-bloques-dd">3.3. Copia a Nivel de Bloques (dd)</a>
+    </li>
+        </ul>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#4-filtros-la-familia-grep">4. FILTROS: LA FAMILIA GREP</a>
+        <ul>
+    <li class="toctree-l3"><a class="reference internal" href="#41-variantes">4.1. Variantes</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#42-opciones-de-examen-muy-comunes">4.2. Opciones de examen muy comunes</a>
+    </li>
+        </ul>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#5-el-editor-de-flujo-sed-stream-editor">5. EL EDITOR DE FLUJO SED (Stream Editor)</a>
+        <ul>
+    <li class="toctree-l3"><a class="reference internal" href="#51-funcion-principal-busqueda-y-reemplazo">5.1. Función Principal: Búsqueda y Reemplazo</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#52-edicion-in-line-peligrosa">5.2. Edición In-line (Peligrosa)</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#53-eliminacion-de-lineas">5.3. Eliminación de líneas</a>
+    </li>
+        </ul>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#6-el-lenguaje-de-manejo-y-proceso-de-patrones-awk">6. EL LENGUAJE DE MANEJO Y PROCESO DE PATRONES AWK</a>
+        <ul>
+    <li class="toctree-l3"><a class="reference internal" href="#61-conceptos-basicos">6.1. Conceptos Básicos</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#62-ejemplos-de-uso-tipicos">6.2. Ejemplos de uso típicos</a>
+    </li>
+        </ul>
+    </li>
+    </ul>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema11/">Tema 11 - Accesibilidad y Usabilidad Web</a>
+                  </li>
+              </ul>
+              <p class="caption"><span class="caption-text">Bloque Específico - Ofimática, Redes y Seguridad</span></p>
+              <ul>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema12/">Tema 12 - Herramientas Colaborativas M365</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema13/">Tema 13 - Ofimática y Configuración Outlook</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema14/">Tema 14 - Lenguaje SQL y SGBDR</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema15/">Tema 15 - Normativas Hardware y Compra Verde</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema16/">Tema 16 - Seguridad Endpoint y Malware</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema17/">Tema 17 - Seguridad Perimetral y VPN</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema18/">Tema 18 - Arquitectura Web y Protocolos HTTP</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema19/">Tema 19 - Direccionamiento IPv4 e IPv6</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema20/">Tema 20 - Redes LAN y Estándares IEEE 802</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema21/">Tema 21 - Redes WLAN y Seguridad 802.11</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema22/">Tema 22 - Criptografía y Certificados Digitales</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema23/">Tema 23 - Interoperabilidad y Red SARA</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema24/">Tema 24 - Esquema Nacional de Seguridad (ENS)</a>
+                  </li>
+              </ul>
+              <p class="caption"><span class="caption-text">Bloque Común - Legislación</span></p>
+              <ul>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema25/">Tema 25 - Estatuto Autonomía y Junta de Extremadura</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema26/">Tema 26 - Ley de Función Pública</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema27/">Tema 27 - Ley 39/2015 (Procedimiento Administrativo)</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema28/">Tema 28 - Ley 40/2015 (Régimen del Sector Público)</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema29/">Tema 29 - Protección de Datos (RGPD y LOPDGDD)</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema30/">Tema 30 - Políticas de Igualdad y PRL</a>
+                  </li>
+              </ul>
+      </div>
+    </div>
+    </nav>
+
+    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap">
+      <nav class="wy-nav-top" role="navigation" aria-label="Mobile navigation menu">
+          <i data-toggle="wy-nav-top" class="fa fa-bars"></i>
+          <a href="..">Temario Operador de Informática C1</a>
+        
+      </nav>
+      <div class="wy-nav-content">
+        <div class="rst-content"><div role="navigation" aria-label="breadcrumbs navigation">
+  <ul class="wy-breadcrumbs">
+    <li><a href=".." class="icon icon-home" aria-label="Docs"></a></li>
+          <li class="breadcrumb-item">Bloque Específico - Arquitectura, Sistemas y BBDD</li>
+      <li class="breadcrumb-item active">Tema 10 - Lenguajes de Programación</li>
+    <li class="wy-breadcrumbs-aside">
+    </li>
+  </ul>
+  <hr/>
+</div>
+          <div role="main" class="document" itemscope="itemscope" itemtype="http://schema.org/Article">
+            <div class="section" itemprop="articleBody">
+              
+                <h1 id="tema-10-administracion-avanzada-en-el-sistema-operativo-linux-sistemas-de-ficheros-y-gestion-de-discos-administracion-del-software-salvaguarda-y-restauracion-filtros-la-familia-grep-el-editor-de-flujo-sed-el-lenguaje-de-manejo-y-proceso-de-patrones-awk">TEMA 10: ADMINISTRACIÓN AVANZADA EN EL SISTEMA OPERATIVO LINUX: SISTEMAS DE FICHEROS Y GESTIÓN DE DISCOS. ADMINISTRACIÓN DEL SOFTWARE. SALVAGUARDA Y RESTAURACIÓN. FILTROS: LA FAMILIA GREP. EL EDITOR DE FLUJO SED. EL LENGUAJE DE MANEJO Y PROCESO DE PATRONES AWK</h1>
+<hr />
+<h2 id="1-sistemas-de-ficheros-y-gestion-de-discos">1. SISTEMAS DE FICHEROS Y GESTIÓN DE DISCOS</h2>
+<p>La gestión del almacenamiento físico en Linux requiere entender cómo el kernel interactúa con los dispositivos de bloques y cómo estos se integran en la jerarquía del sistema (montaje).</p>
+<h3 id="11-identificacion-de-dispositivos">1.1. Identificación de Dispositivos</h3>
+<p>En Linux, los discos se representan como archivos en el directorio <code>/dev</code>.</p>
+<ul>
+<li><strong>Discos SATA/SAS/USB:</strong> Se denominan <code>sda</code> (primer disco), <code>sdb</code> (segundo), etc. Las particiones se numeran: <code>sda1</code>, <code>sda2</code>.</li>
+<li><strong>Discos NVMe:</strong> Siguen la nomenclatura <code>nvme0n1</code> (disco 0, nodo 1), y sus particiones son <code>nvme0n1p1</code>, <code>nvme0n1p2</code>.</li>
+</ul>
+<h3 id="12-particionado-de-discos">1.2. Particionado de Discos</h3>
+<p>Antes de albergar datos, un disco debe dividirse en particiones lógicas.</p>
+<ul>
+<li><strong><code>fdisk</code>:</strong> Herramienta interactiva clásica en modo texto para gestionar tablas de particiones MBR (limitadas a 2 TB y 4 particiones primarias).</li>
+<li><strong><code>gdisk</code> / <code>parted</code>:</strong> Herramientas modernas diseñadas para gestionar tablas GPT (necesarias para discos mayores de 2 TB y sistemas UEFI).</li>
+</ul>
+<h3 id="13-creacion-de-sistemas-de-archivos-formateo">1.3. Creación de Sistemas de Archivos (Formateo)</h3>
+<p>Una vez creada la partición, se le debe dar un formato lógico mediante la familia de comandos <code>mkfs</code> (Make FileSystem).</p>
+<ul>
+<li><em>Ejemplo ext4:</em> <code>mkfs.ext4 /dev/sdb1</code></li>
+<li><em>Ejemplo XFS:</em> <code>mkfs.xfs /dev/sdb2</code></li>
+<li><em>Creación de Swap:</em> Se formatea con <code>mkswap /dev/sdc1</code> y se activa con <code>swapon /dev/sdc1</code>.</li>
+</ul>
+<h3 id="14-montaje-de-dispositivos-mount-y-etcfstab">1.4. Montaje de Dispositivos (<code>mount</code> y <code>/etc/fstab</code>)</h3>
+<p>En Linux no existen las letras de unidad (C:, D:). Las particiones se "enganchan" a un directorio vacío existente llamado <strong>punto de montaje</strong>.</p>
+<ul>
+<li><strong>Montaje manual:</strong> <code>mount /dev/sdb1 /mnt/datos</code> (Si se reinicia el sistema, este montaje se pierde).</li>
+<li><strong>Montaje persistente (<code>/etc/fstab</code>):</strong> Archivo de configuración crítico que lee el sistema al arrancar para montar los discos automáticamente. Su estructura tiene 6 columnas obligatorias:</li>
+<li><em>Dispositivo:</em> Ruta (ej. <code>/dev/sdb1</code>) o, preferiblemente, su UUID unívoco.</li>
+<li><em>Punto de montaje:</em> Directorio donde se montará (ej. <code>/mnt/datos</code>).</li>
+<li><em>Tipo de sistema de archivos:</em> <code>ext4</code>, <code>xfs</code>, <code>vfat</code>, <code>swap</code>.</li>
+<li><em>Opciones de montaje:</em> Habitualmente <code>defaults</code> (rw, suid, dev, exec, auto, nouser, async).</li>
+<li><em>Dump:</em> Activa/desactiva la copia de seguridad con la utilidad dump (suele ser 0).</li>
+<li><em>Pass:</em> Orden en el que la herramienta <code>fsck</code> revisará el disco buscando errores al arrancar (1 para el sistema raíz, 2 para el resto, 0 para no revisar).</li>
+</ul>
+<h3 id="15-monitorizacion-de-espacio">1.5. Monitorización de Espacio</h3>
+<ul>
+<li><strong><code>df</code> (Disk Free):</strong> Muestra el espacio libre y ocupado de los sistemas de archivos montados. (Opción útil: <code>-h</code> para formato "Human readable" en MB/GB).</li>
+<li><strong><code>du</code> (Disk Usage):</strong> Calcula el espacio ocupado por un directorio específico y sus subcarpetas. (Opción útil: <code>du -sh /var</code> muestra el resumen total de la carpeta /var).</li>
+</ul>
+<hr />
+<h2 id="2-administracion-del-software">2. ADMINISTRACIÓN DEL SOFTWARE</h2>
+<p>Linux utiliza un sistema centralizado de gestión de software a través de "repositorios" (servidores en internet que alojan los programas).</p>
+<h3 id="21-familia-debian-ubuntu">2.1. Familia Debian / Ubuntu</h3>
+<ul>
+<li><strong>Gestor de bajo nivel (<code>dpkg</code>):</strong> Instala paquetes locales <code>.deb</code> descargados manualmente. <em>No resuelve dependencias</em>. (Ej. <code>dpkg -i paquete.deb</code>).</li>
+<li><strong>Gestor de alto nivel (<code>apt</code> / <code>apt-get</code>):</strong> Herramienta principal. Descarga el paquete del repositorio oficial, busca qué otras librerías necesita (dependencias), las descarga y las instala todas juntas.</li>
+<li><code>apt update</code>: Actualiza la lista local de software disponible en los repositorios definidos en <code>/etc/apt/sources.list</code>.</li>
+<li><code>apt upgrade</code>: Instala las nuevas versiones de los paquetes ya instalados.</li>
+<li><code>apt install [paquete]</code>: Instala un programa nuevo.</li>
+</ul>
+<h3 id="22-familia-red-hat-centos">2.2. Familia Red Hat / CentOS</h3>
+<ul>
+<li><strong>Gestor de bajo nivel (<code>rpm</code>):</strong> Instala paquetes <code>.rpm</code>. (Ej. <code>rpm -ivh paquete.rpm</code>).</li>
+<li><strong>Gestor de alto nivel (<code>yum</code> / <code>dnf</code>):</strong> Herramienta que resuelve dependencias automáticamente. <code>dnf</code> es la versión moderna y optimizada que sustituye progresivamente a <code>yum</code>.</li>
+</ul>
+<h3 id="23-compilacion-desde-el-codigo-fuente">2.3. Compilación desde el Código Fuente</h3>
+<p>Cuando un programa no está en los repositorios, se debe compilar manualmente a partir de su código fuente (normalmente distribuido en un archivo comprimido o <em>tarball</em>). El proceso clásico de tres pasos es:</p>
+<ol>
+<li><code>./configure</code> (Comprueba las dependencias y prepara el entorno).</li>
+<li><code>make</code> (Compila el código fuente y genera los binarios).</li>
+<li><code>make install</code> (Copia los binarios a las carpetas del sistema, ej. <code>/usr/local/bin</code>).</li>
+</ol>
+<hr />
+<h2 id="3-salvaguarda-y-restauracion">3. SALVAGUARDA Y RESTAURACIÓN</h2>
+<h3 id="31-empaquetado-y-compresion-tar">3.1. Empaquetado y Compresión (<code>tar</code>)</h3>
+<p>El comando <code>tar</code> (Tape Archive) agrupa múltiples archivos y directorios en un solo archivo, preservando los permisos y la estructura. Originalmente no comprime, por lo que se combina con herramientas de compresión:</p>
+<ul>
+<li><code>gzip</code> (extensión <code>.gz</code>), <code>bzip2</code> (extensión <code>.bz2</code>), <code>xz</code> (extensión <code>.xz</code>, mayor compresión).</li>
+<li><strong>Crear un backup comprimido:</strong> <code>tar -czvf copia_seguridad.tar.gz /home/usuario</code>
+  <em>(c = create, z = compresión gzip, v = verbose/detallado, f = file/indica el nombre del archivo).</em></li>
+<li><strong>Extraer:</strong> <code>tar -xzvf copia_seguridad.tar.gz</code> <em>(x = extract).</em></li>
+</ul>
+<h3 id="32-sincronizacion-remota-rsync">3.2. Sincronización Remota (<code>rsync</code>)</h3>
+<p>Es la herramienta por excelencia para copias incrementales y clonación de directorios a través de la red. Solo transfiere las partes de los archivos que han cambiado, ahorrando muchísimo ancho de banda y tiempo.</p>
+<ul>
+<li><em>Ejemplo:</em> <code>rsync -avz /datos/local usuario@servidor:/datos/remoto</code> (Sincroniza la carpeta local con el servidor remoto, archivando atributos, con detalle y compresión en tránsito).</li>
+</ul>
+<h3 id="33-copia-a-nivel-de-bloques-dd">3.3. Copia a Nivel de Bloques (<code>dd</code>)</h3>
+<p>Realiza copias "bit a bit" ignorando el sistema de archivos. Peligroso pero extremadamente potente para clonar discos duros completos o crear USBs arrancables.</p>
+<ul>
+<li><em>Ejemplo clonación de disco:</em> <code>dd if=/dev/sda of=/dev/sdb bs=4M</code> (Copia todo el contenido físico del disco sda al disco sdb usando bloques de 4 Megabytes).</li>
+</ul>
+<hr />
+<h2 id="4-filtros-la-familia-grep">4. FILTROS: LA FAMILIA GREP</h2>
+<p><code>grep</code> (Global Regular Expression Print) es un filtro de texto que busca un patrón o expresión regular dentro de uno o varios archivos, e imprime por pantalla únicamente las líneas que coinciden con dicho patrón.</p>
+<h3 id="41-variantes">4.1. Variantes</h3>
+<ul>
+<li><strong><code>grep</code>:</strong> Búsqueda básica utilizando expresiones regulares estándar (BRE).</li>
+<li><strong><code>egrep</code> (o <code>grep -E</code>):</strong> Permite usar expresiones regulares extendidas (ERE), soportando operadores lógicos complejos como <code>|</code> (OR) o <code>+</code>.</li>
+<li><strong><code>fgrep</code> (o <code>grep -F</code>):</strong> Búsqueda de cadenas de texto fijas y literales (ignora el significado especial de los metacaracteres, lo que lo hace más rápido para buscar texto plano).</li>
+</ul>
+<h3 id="42-opciones-de-examen-muy-comunes">4.2. Opciones de examen muy comunes</h3>
+<ul>
+<li><code>-i</code> (ignore case): Ignora la distinción entre mayúsculas y minúsculas.</li>
+<li><code>-v</code> (invert match): Muestra <strong>solo</strong> las líneas que <strong>NO</strong> coinciden con el patrón.</li>
+<li><code>-r</code> (recursive): Busca dentro de todos los archivos de un directorio y sus subdirectorios.</li>
+<li><code>-c</code> (count): No muestra el texto, solo el número total de líneas que coinciden.</li>
+<li><code>-n</code> (number): Muestra el número de la línea donde se encontró la coincidencia.</li>
+</ul>
+<hr />
+<h2 id="5-el-editor-de-flujo-sed-stream-editor">5. EL EDITOR DE FLUJO SED (Stream Editor)</h2>
+<p>A diferencia de editores interactivos como <code>nano</code> o <code>vim</code>, <code>sed</code> procesa el texto sobre la marcha a través de tuberías (pipelines) o scripts, modificando los datos sin intervención manual.</p>
+<h3 id="51-funcion-principal-busqueda-y-reemplazo">5.1. Función Principal: Búsqueda y Reemplazo</h3>
+<p>La sintaxis más utilizada de <code>sed</code> sirve para sustituir un texto por otro.</p>
+<ul>
+<li><strong>Comando:</strong> <code>sed 's/palabra_vieja/palabra_nueva/g' archivo.txt</code>
+  <em>(s = substitute, g = global/reemplaza todas las apariciones en la misma línea, no solo la primera).</em></li>
+</ul>
+<h3 id="52-edicion-in-line-peligrosa">5.2. Edición In-line (Peligrosa)</h3>
+<p>Por defecto, <code>sed</code> no modifica el archivo original, solo muestra el resultado transformado por la salida estándar (pantalla). Para sobreescribir el archivo original directamente con los cambios, se usa la opción <code>-i</code> (in-place).</p>
+<ul>
+<li><em>Ejemplo:</em> <code>sed -i 's/192.168.1.50/10.0.0.5/g' /etc/network/interfaces</code> (Cambia una IP en el archivo de configuración y lo guarda).</li>
+</ul>
+<h3 id="53-eliminacion-de-lineas">5.3. Eliminación de líneas</h3>
+<ul>
+<li><code>sed '3d' archivo.txt</code> (Elimina la línea 3).</li>
+<li><code>sed '/ERROR/d' archivo.log</code> (Elimina todas las líneas que contengan la palabra ERROR).</li>
+</ul>
+<hr />
+<h2 id="6-el-lenguaje-de-manejo-y-proceso-de-patrones-awk">6. EL LENGUAJE DE MANEJO Y PROCESO DE PATRONES AWK</h2>
+<p>Mientras que <code>grep</code> busca líneas y <code>sed</code> las modifica, <strong><code>awk</code></strong> está diseñado específicamente para procesar datos estructurados en columnas o tablas (como archivos CSV o la salida del comando <code>ls -l</code>). <code>awk</code> es en realidad un lenguaje de programación completo.</p>
+<h3 id="61-conceptos-basicos">6.1. Conceptos Básicos</h3>
+<p><code>awk</code> lee el archivo línea por línea (a las que llama <strong>Registros</strong>) y divide automáticamente cada línea en palabras o columnas (a las que llama <strong>Campos</strong>).</p>
+<ul>
+<li><strong>Variables integradas clave:</strong></li>
+<li><code>$0</code> representa la línea completa actual.</li>
+<li><code>$1, $2, $3...</code> representan el primer, segundo, tercer campo (columna), respectivamente.</li>
+<li><code>FS</code> (Field Separator): El separador de campos. Por defecto, <code>awk</code> asume que las columnas están separadas por espacios o tabuladores.</li>
+<li><code>NR</code> (Number of Records): El número de la línea que se está procesando actualmente.</li>
+</ul>
+<h3 id="62-ejemplos-de-uso-tipicos">6.2. Ejemplos de uso típicos</h3>
+<ul>
+<li><strong>Extraer columnas específicas:</strong>
+  <code>awk '{print $1, $5}' archivo.txt</code> (Imprime solo la primera y la quinta columna de cada línea del archivo).</li>
+<li><strong>Cambiar el separador de campos:</strong> El archivo <code>/etc/passwd</code> separa a los usuarios y sus datos por dos puntos (<code>:</code>). Para extraer solo los nombres de usuario (columna 1):
+  <code>awk -F":" '{print $1}' /etc/passwd</code></li>
+<li><strong>Filtrado condicional:</strong> Imprimir solo el nombre de los procesos (columna 1) si su consumo de CPU (columna 3) es mayor a 50:
+  <code>awk '$3 &gt; 50 {print $1}' procesos.txt</code></li>
+</ul>
+              
+            </div>
+          </div><footer>
+    <div class="rst-footer-buttons" role="navigation" aria-label="Footer Navigation">
+        <a href="../Tema9/" class="btn btn-neutral float-left" title="Tema 9 - Ingeniería del Software"><span class="icon icon-circle-arrow-left"></span> Previous</a>
+        <a href="../Tema11/" class="btn btn-neutral float-right" title="Tema 11 - Accesibilidad y Usabilidad Web">Next <span class="icon icon-circle-arrow-right"></span></a>
+    </div>
+
+  <hr/>
+
+  <div role="contentinfo">
+    <!-- Copyright etc -->
+  </div>
+
+  Built with <a href="https://www.mkdocs.org/">MkDocs</a> using a <a href="https://github.com/readthedocs/sphinx_rtd_theme">theme</a> provided by <a href="https://readthedocs.org">Read the Docs</a>.
+</footer>
+          
+        </div>
+      </div>
+
+    </section>
+
+  </div>
+
+  <div class="rst-versions" role="note" aria-label="Versions">
+  <span class="rst-current-version" data-toggle="rst-current-version">
+    
+    
+      <span><a href="../Tema9/" style="color: #fcfcfc">&laquo; Previous</a></span>
+    
+    
+      <span><a href="../Tema11/" style="color: #fcfcfc">Next &raquo;</a></span>
+    
+  </span>
+</div>
+    <script src="../js/jquery-3.6.0.min.js"></script>
+    <script>var base_url = "..";</script>
+    <script src="../js/theme_extra.js"></script>
+    <script src="../js/theme.js"></script>
+      <script src="../search/main.js"></script>
+    <script>
+        jQuery(function () {
+            SphinxRtdTheme.Navigation.enable(true);
+        });
+    </script>
+
+</body>
+</html>

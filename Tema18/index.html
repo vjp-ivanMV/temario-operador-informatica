@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html class="writer-html5" lang="en" >
+<head>
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+      <link rel="shortcut icon" href="../img/favicon.ico" />
+    <title>Tema 18 - Arquitectura Web y Protocolos HTTP - Temario Operador de Informática C1</title>
+    <link rel="stylesheet" href="../css/theme.css" />
+    <link rel="stylesheet" href="../css/theme_extra.css" />
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/styles/github.min.css" />
+    
+      <script>
+        // Current page data
+        var mkdocs_page_name = "Tema 18 - Arquitectura Web y Protocolos HTTP";
+        var mkdocs_page_input_path = "Tema18.md";
+        var mkdocs_page_url = null;
+      </script>
+    
+    <!--[if lt IE 9]>
+      <script src="../js/html5shiv.min.js"></script>
+    <![endif]-->
+      <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/highlight.min.js"></script>
+      <script>hljs.highlightAll();</script> 
+</head>
+
+<body class="wy-body-for-nav" role="document">
+
+  <div class="wy-grid-for-nav">
+    <nav data-toggle="wy-nav-shift" class="wy-nav-side stickynav">
+    <div class="wy-side-scroll">
+      <div class="wy-side-nav-search">
+          <a href=".." class="icon icon-home"> Temario Operador de Informática C1
+        </a><div role="search">
+  <form id ="rtd-search-form" class="wy-form" action="../search.html" method="get">
+      <input type="text" name="q" placeholder="Search docs" aria-label="Search docs" title="Type search term here" />
+  </form>
+</div>
+      </div>
+
+      <div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="Navigation menu">
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="..">Inicio</a>
+                </li>
+              </ul>
+              <p class="caption"><span class="caption-text">Bloque Específico - Arquitectura, Sistemas y BBDD</span></p>
+              <ul>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema1/">Tema 1 - Arquitectura de Ordenadores</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema2/">Tema 2 - Periféricos y Almacenamiento</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema3/">Tema 3 - Representación de la Información</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema4/">Tema 4 - Sistemas Operativos Generales</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema5/">Tema 5 - Administración de Windows</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema6/">Tema 6 - Administración de Linux</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema7/">Tema 7 - Conceptos de Bases de Datos</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema8/">Tema 8 - Sistemas Gestores de Bases de Datos</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema9/">Tema 9 - Ingeniería del Software</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema10/">Tema 10 - Lenguajes de Programación</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema11/">Tema 11 - Accesibilidad y Usabilidad Web</a>
+                  </li>
+              </ul>
+              <p class="caption"><span class="caption-text">Bloque Específico - Ofimática, Redes y Seguridad</span></p>
+              <ul class="current">
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema12/">Tema 12 - Herramientas Colaborativas M365</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema13/">Tema 13 - Ofimática y Configuración Outlook</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema14/">Tema 14 - Lenguaje SQL y SGBDR</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema15/">Tema 15 - Normativas Hardware y Compra Verde</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema16/">Tema 16 - Seguridad Endpoint y Malware</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema17/">Tema 17 - Seguridad Perimetral y VPN</a>
+                  </li>
+                  <li class="toctree-l1 current"><a class="reference internal current" href="#">Tema 18 - Arquitectura Web y Protocolos HTTP</a>
+    <ul class="current">
+    <li class="toctree-l2"><a class="reference internal" href="#1-internet-arquitectura-de-red-origen-evolucion-y-estado-actual">1. INTERNET. ARQUITECTURA DE RED: ORIGEN, EVOLUCIÓN Y ESTADO ACTUAL</a>
+        <ul>
+    <li class="toctree-l3"><a class="reference internal" href="#11-origen-y-evolucion">1.1. Origen y Evolución</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#12-estado-actual-y-arquitectura-de-red-bgp-y-sistemas-autonomos">1.2. Estado Actual y Arquitectura de Red (BGP y Sistemas Autónomos)</a>
+    </li>
+        </ul>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#2-principales-servicios-de-internet">2. PRINCIPALES SERVICIOS DE INTERNET</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#3-protocolos-http-https-y-tls">3. PROTOCOLOS HTTP, HTTPS Y TLS</a>
+        <ul>
+    <li class="toctree-l3"><a class="reference internal" href="#31-http-puerto-80-tcp">3.1. HTTP (Puerto 80 TCP)</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#32-https-y-tls-puerto-443-tcp">3.2. HTTPS y TLS (Puerto 443 TCP)</a>
+    </li>
+        </ul>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#4-configuracion-de-navegadores-web">4. CONFIGURACIÓN DE NAVEGADORES WEB</a>
+        <ul>
+    <li class="toctree-l3"><a class="reference internal" href="#41-configuracion-de-proxy">4.1. Configuración de Proxy</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#42-motores-de-renderizado">4.2. Motores de Renderizado</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#43-gestion-de-la-cache">4.3. Gestión de la Caché</a>
+    </li>
+        </ul>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#5-privacidad-y-seguridad-en-navegadores-web">5. PRIVACIDAD Y SEGURIDAD EN NAVEGADORES WEB</a>
+        <ul>
+    <li class="toctree-l3"><a class="reference internal" href="#51-politicas-del-mismo-origen-sop-same-origin-policy">5.1. Políticas del Mismo Origen (SOP - Same-Origin Policy)</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#52-cookies-de-navegacion">5.2. Cookies de Navegación</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#53-hsts-http-strict-transport-security">5.3. HSTS (HTTP Strict Transport Security)</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#54-sandboxing-aislamiento-de-procesos">5.4. Sandboxing (Aislamiento de Procesos)</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#55-fingerprinting-huella-digital">5.5. Fingerprinting (Huella Digital)</a>
+    </li>
+        </ul>
+    </li>
+    </ul>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema19/">Tema 19 - Direccionamiento IPv4 e IPv6</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema20/">Tema 20 - Redes LAN y Estándares IEEE 802</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema21/">Tema 21 - Redes WLAN y Seguridad 802.11</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema22/">Tema 22 - Criptografía y Certificados Digitales</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema23/">Tema 23 - Interoperabilidad y Red SARA</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema24/">Tema 24 - Esquema Nacional de Seguridad (ENS)</a>
+                  </li>
+              </ul>
+              <p class="caption"><span class="caption-text">Bloque Común - Legislación</span></p>
+              <ul>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema25/">Tema 25 - Estatuto Autonomía y Junta de Extremadura</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema26/">Tema 26 - Ley de Función Pública</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema27/">Tema 27 - Ley 39/2015 (Procedimiento Administrativo)</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema28/">Tema 28 - Ley 40/2015 (Régimen del Sector Público)</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema29/">Tema 29 - Protección de Datos (RGPD y LOPDGDD)</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../Tema30/">Tema 30 - Políticas de Igualdad y PRL</a>
+                  </li>
+              </ul>
+      </div>
+    </div>
+    </nav>
+
+    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap">
+      <nav class="wy-nav-top" role="navigation" aria-label="Mobile navigation menu">
+          <i data-toggle="wy-nav-top" class="fa fa-bars"></i>
+          <a href="..">Temario Operador de Informática C1</a>
+        
+      </nav>
+      <div class="wy-nav-content">
+        <div class="rst-content"><div role="navigation" aria-label="breadcrumbs navigation">
+  <ul class="wy-breadcrumbs">
+    <li><a href=".." class="icon icon-home" aria-label="Docs"></a></li>
+          <li class="breadcrumb-item">Bloque Específico - Ofimática, Redes y Seguridad</li>
+      <li class="breadcrumb-item active">Tema 18 - Arquitectura Web y Protocolos HTTP</li>
+    <li class="wy-breadcrumbs-aside">
+    </li>
+  </ul>
+  <hr/>
+</div>
+          <div role="main" class="document" itemscope="itemscope" itemtype="http://schema.org/Article">
+            <div class="section" itemprop="articleBody">
+              
+                <h1 id="tema-18-internet-arquitectura-de-red-origen-evolucion-y-estado-actual-principales-servicios-protocolos-http-https-y-tls-configuracion-de-navegadores-web-privacidad-y-seguridad-de-navegadores-web">TEMA 18: INTERNET. ARQUITECTURA DE RED: ORIGEN, EVOLUCIÓN Y ESTADO ACTUAL. PRINCIPALES SERVICIOS. PROTOCOLOS HTTP, HTTPS Y TLS. CONFIGURACIÓN DE NAVEGADORES WEB. PRIVACIDAD Y SEGURIDAD DE NAVEGADORES WEB</h1>
+<hr />
+<h2 id="1-internet-arquitectura-de-red-origen-evolucion-y-estado-actual">1. INTERNET. ARQUITECTURA DE RED: ORIGEN, EVOLUCIÓN Y ESTADO ACTUAL</h2>
+<p>Internet es una red global descentralizada de redes de ordenadores interconectadas que utilizan la familia de protocolos TCP/IP.</p>
+<h3 id="11-origen-y-evolucion">1.1. Origen y Evolución</h3>
+<ul>
+<li><strong>Años 60 (ARPANET):</strong> El origen de Internet se sitúa en 1969, cuando el Departamento de Defensa de EE.UU. creó ARPANET. Su diseño introdujo un concepto revolucionario: la <strong>conmutación de paquetes</strong> (dividir la información en pequeños bloques que viajan de forma independiente por diferentes rutas), en lugar de la conmutación de circuitos (líneas telefónicas dedicadas). Si un nodo (ciudad) era destruido, la red buscaba automáticamente otra ruta.</li>
+<li><strong>1983 (El nacimiento de TCP/IP):</strong> ARPANET abandonó el antiguo protocolo NCP y adoptó oficialmente la pila de protocolos TCP/IP (Transmission Control Protocol / Internet Protocol), creando la base técnica del Internet moderno.</li>
+<li><strong>1989-1991 (La World Wide Web):</strong> Tim Berners-Lee, en el CERN, inventó la "www". Creó el protocolo HTTP, el lenguaje HTML y el primer navegador web, permitiendo navegar mediante hipervínculos y democratizando el uso de la red.</li>
+<li><strong>Evolución Web:</strong></li>
+<li><em>Web 1.0 (90s):</em> Web estática, de solo lectura.</li>
+<li><em>Web 2.0 (2000s):</em> Web social y colaborativa. El usuario genera contenido (blogs, redes sociales, foros).</li>
+<li><em>Web 3.0 (Actualidad):</em> Web semántica, descentralizada, inteligencia artificial y Edge Computing.</li>
+</ul>
+<h3 id="12-estado-actual-y-arquitectura-de-red-bgp-y-sistemas-autonomos">1.2. Estado Actual y Arquitectura de Red (BGP y Sistemas Autónomos)</h3>
+<p>La arquitectura de Internet actual no tiene un nodo central. Es una estructura de <strong>Sistemas Autónomos (AS)</strong>.</p>
+<ul>
+<li><strong>Sistemas Autónomos (AS):</strong> Son grandes redes o grupos de redes controladas por una única entidad administrativa (por ejemplo, Telefónica, Google, o la Red SARA de la Administración). A cada AS se le asigna un número único (ASN).</li>
+<li><strong>BGP (Border Gateway Protocol):</strong> Es el "protocolo de enrutamiento de Internet". Los routers de borde de cada Sistema Autónomo se comunican mediante BGP para intercambiar información sobre qué direcciones IP tienen detrás y cuál es la ruta más corta/eficiente para llegar a ellas.</li>
+<li><strong>Niveles de Proveedores (Tiers):</strong></li>
+<li><em>Tier 1:</em> Proveedores de infraestructura troncal global (Backbone). Poseen cables submarinos e intercontinentales. No pagan por conectarse a otros Tier 1.</li>
+<li><em>Tier 2:</em> Proveedores nacionales o regionales que compran tránsito a los Tier 1 y hacen <em>peering</em> (intercambio gratuito) entre ellos.</li>
+<li><em>Tier 3:</em> Proveedores de acceso local (el ISP que da Internet al ciudadano en su casa).</li>
+</ul>
+<hr />
+<h2 id="2-principales-servicios-de-internet">2. PRINCIPALES SERVICIOS DE INTERNET</h2>
+<p>Los servicios operan en la <strong>Capa de Aplicación</strong> (Capa 7 de OSI o Capa 4 de TCP/IP) y utilizan los protocolos de transporte subyacentes (TCP o UDP).</p>
+<ul>
+<li><strong>DNS (Domain Name System - Puerto 53 TCP/UDP):</strong> El "listín telefónico" de Internet. Traduce nombres de dominio legibles por humanos (<code>www.juntaex.es</code>) a direcciones IP legibles por máquinas (<code>82.223.x.x</code>). Funciona de forma jerárquica (Servidores Raíz -&gt; Servidores TLD (.es, .com) -&gt; Servidores Autoritativos).</li>
+<li><strong>DHCP (Dynamic Host Configuration Protocol - Puertos 67/68 UDP):</strong> Asigna dinámicamente direcciones IP, máscara de subred, puerta de enlace y servidores DNS a los clientes que se conectan a una red.</li>
+<li><strong>FTP (File Transfer Protocol - Puertos 20/21 TCP):</strong> Protocolo clásico para transferencia de archivos. Es inseguro por defecto (texto plano). Hoy en día se sustituye por <strong>SFTP</strong> (FTP sobre SSH) o <strong>FTPS</strong> (FTP con capa TLS).</li>
+<li><strong>SSH (Secure Shell - Puerto 22 TCP):</strong> Permite el acceso remoto seguro (consola de comandos cifrada) a servidores, sustituyendo al antiguo e inseguro Telnet (puerto 23).</li>
+<li><strong>NTP (Network Time Protocol - Puerto 123 UDP):</strong> Sincroniza los relojes de los sistemas informáticos. Es crítico en la Administración porque si la hora de un servidor y un cliente difiere, los certificados digitales y los protocolos de seguridad (como TLS o Kerberos) fallarán, impidiendo la conexión.</li>
+</ul>
+<hr />
+<h2 id="3-protocolos-http-https-y-tls">3. PROTOCOLOS HTTP, HTTPS Y TLS</h2>
+<p>El protocolo de transferencia de hipertexto es la base de la WWW.</p>
+<h3 id="31-http-puerto-80-tcp">3.1. HTTP (Puerto 80 TCP)</h3>
+<p>Es un protocolo <strong>sin estado (stateless)</strong> y de texto plano. Cada petición es independiente; el servidor no "recuerda" peticiones anteriores (por eso se inventaron las cookies).
+<strong>Métodos HTTP (Verbos):</strong></p>
+<ul>
+<li><code>GET</code>: Solicita datos al servidor (ej. cargar una página web). Los parámetros viajan visibles en la URL.</li>
+<li><code>POST</code>: Envía datos al servidor para crear un recurso (ej. enviar un formulario con usuario y contraseña). Los datos viajan ocultos en el cuerpo (body) del mensaje.</li>
+<li><code>PUT</code> / <code>PATCH</code>: Actualizan un recurso existente en el servidor.</li>
+<li><code>DELETE</code>: Elimina un recurso.</li>
+</ul>
+<p><strong>Códigos de Estado HTTP (Respuestas del Servidor):</strong></p>
+<ul>
+<li><strong>1xx (Informativos):</strong> Petición recibida, el proceso continúa.</li>
+<li><strong>2xx (Éxito):</strong> <code>200 OK</code> (La petición se procesó correctamente).</li>
+<li><strong>3xx (Redirección):</strong> <code>301 Moved Permanently</code> (La web ha cambiado de dirección).</li>
+<li><strong>4xx (Error del Cliente):</strong> <code>403 Forbidden</code> (Acceso denegado), <code>404 Not Found</code> (El recurso o página no existe).</li>
+<li><strong>5xx (Error del Servidor):</strong> <code>500 Internal Server Error</code> (Fallo interno en el código del servidor web), <code>503 Service Unavailable</code> (Servidor caído o en mantenimiento).</li>
+</ul>
+<h3 id="32-https-y-tls-puerto-443-tcp">3.2. HTTPS y TLS (Puerto 443 TCP)</h3>
+<p>HTTPS no es un protocolo nuevo, es simplemente "HTTP encapsulado dentro de una capa de seguridad TLS" (antiguamente SSL). Proporciona Autenticación (el servidor es quien dice ser), Confidencialidad (cifrado) e Integridad (los datos no se han alterado en tránsito).</p>
+<p><strong>Funcionamiento del Handshake (Apretón de manos) TLS:</strong></p>
+<ol>
+<li><strong>Client Hello:</strong> El navegador dice al servidor qué versiones de TLS soporta y qué algoritmos de cifrado (Cipher Suites) conoce.</li>
+<li><strong>Server Hello &amp; Certificate:</strong> El servidor elige el algoritmo y envía su <strong>Certificado Digital</strong> (que contiene su Clave Pública y está firmado por una Autoridad de Certificación - CA).</li>
+<li><strong>Key Exchange (Intercambio de Claves):</strong> El navegador verifica que el certificado es válido. A continuación, utilizando criptografía <strong>Asimétrica</strong> (RSA o Diffie-Hellman), el navegador y el servidor negocian de forma segura una <strong>Clave de Sesión Simétrica</strong>.</li>
+<li><strong>Tráfico Cifrado:</strong> A partir de ese momento, todos los datos (el GET, el POST, las contraseñas) se cifran rápidamente utilizando la clave Simétrica acordada.</li>
+</ol>
+<p><em>Nota técnica para C1:</em> La versión actual y recomendada en AAPP es <strong>TLS 1.3</strong>, que es mucho más rápida (reduce los pasos del Handshake) y elimina algoritmos de cifrado antiguos y vulnerables presentes en TLS 1.2.</p>
+<hr />
+<h2 id="4-configuracion-de-navegadores-web">4. CONFIGURACIÓN DE NAVEGADORES WEB</h2>
+<p>Los navegadores (Edge, Chrome, Firefox) son las aplicaciones más utilizadas en un puesto de trabajo. Su configuración a nivel corporativo se gestiona centralizadamente (GPO en Windows).</p>
+<h3 id="41-configuracion-de-proxy">4.1. Configuración de Proxy</h3>
+<p>En entornos corporativos, el navegador no sale directamente a Internet, sino a través de un servidor Proxy que filtra el contenido.</p>
+<ul>
+<li>Se configura manualmente especificando la IP y el Puerto del proxy, o de forma automática mediante un archivo <strong>PAC (Proxy Auto-Configuration)</strong> o el protocolo <strong>WPAD</strong>.</li>
+</ul>
+<h3 id="42-motores-de-renderizado">4.2. Motores de Renderizado</h3>
+<ul>
+<li><strong>Blink (Chromium):</strong> Motor utilizado por Google Chrome, Microsoft Edge moderno, Opera y Vivaldi. (Es el estándar de facto actual).</li>
+<li><strong>Gecko:</strong> Motor utilizado por Mozilla Firefox.</li>
+<li><strong>WebKit:</strong> Motor de Safari (Apple).</li>
+</ul>
+<h3 id="43-gestion-de-la-cache">4.3. Gestión de la Caché</h3>
+<p>El navegador guarda copias locales (imágenes, hojas de estilo CSS, scripts JS) de las webs visitadas en el disco duro. Si el usuario vuelve a visitar la web, se carga desde el disco en milisegundos en lugar de descargarla otra vez. El operador debe saber vaciar la caché (<code>Ctrl+Shift+Supr</code>) cuando un usuario dice que "una página de la Junta se ve mal o desactualizada" debido a una caché corrupta o antigua.</p>
+<hr />
+<h2 id="5-privacidad-y-seguridad-en-navegadores-web">5. PRIVACIDAD Y SEGURIDAD EN NAVEGADORES WEB</h2>
+<p>El navegador es un campo de batalla crítico para la seguridad del Endpoint.</p>
+<h3 id="51-politicas-del-mismo-origen-sop-same-origin-policy">5.1. Políticas del Mismo Origen (SOP - Same-Origin Policy)</h3>
+<p>Es el concepto de seguridad más crítico implementado por los navegadores. Impide que un script cargado desde un origen (ej. <code>web-mala.com</code>) pueda leer o interactuar con los datos de una pestaña abierta de otro origen distinto (ej. <code>sede-electronica.juntaex.es</code>). Si no existiera la SOP, una web maliciosa podría robar tu sesión bancaria abierta en otra pestaña.</p>
+<ul>
+<li><em>CORS (Cross-Origin Resource Sharing):</em> Es el mecanismo oficial para "relajar" la SOP y permitir controladamente que una web consuma recursos (APIs) de un dominio diferente.</li>
+</ul>
+<h3 id="52-cookies-de-navegacion">5.2. Cookies de Navegación</h3>
+<p>Pequeños archivos de texto que las webs guardan en el navegador para tener "estado" (recordar el inicio de sesión o los artículos de un carrito de la compra).</p>
+<ul>
+<li><strong>First-Party Cookies (Propias):</strong> Creadas por el dominio que el usuario está visitando. Son esenciales para el funcionamiento web.</li>
+<li><strong>Third-Party Cookies (De Terceros):</strong> Creadas por dominios externos (ej. redes de anuncios, botones de Facebook integrados). Son el principal problema de privacidad, ya que se usan para rastrear al usuario por toda la web. (Los navegadores modernos tienden a bloquearlas por defecto).</li>
+<li><strong>Banderas de Seguridad (Flags):</strong> Las cookies críticas (como el ID de sesión) deben emitirse desde el servidor con dos banderas de seguridad activadas:</li>
+<li><code>Secure</code>: Obliga a que la cookie solo viaje por conexiones HTTPS.</li>
+<li><code>HttpOnly</code>: Impide que la cookie sea leída por scripts locales (JavaScript), mitigando ataques XSS (Cross-Site Scripting).</li>
+</ul>
+<h3 id="53-hsts-http-strict-transport-security">5.3. HSTS (HTTP Strict Transport Security)</h3>
+<p>Es un mecanismo de seguridad (una cabecera que envía el servidor web) que le dice al navegador: "A partir de ahora, comunícate con este dominio única y exclusivamente por HTTPS, aunque el usuario teclee manualmente <em>http://...</em>". Evita ataques MitM (Man in the Middle) de rebajado (downgrade) de protocolo.</p>
+<h3 id="54-sandboxing-aislamiento-de-procesos">5.4. Sandboxing (Aislamiento de Procesos)</h3>
+<p>Los navegadores modernos ejecutan cada pestaña y cada extensión en un "SandBox" (caja de arena) o proceso separado en la memoria RAM. Si una web contiene código malicioso que logra bloquear o comprometer la pestaña, el resto de pestañas y el sistema operativo subyacente (Windows) permanecen aislados y seguros.</p>
+<h3 id="55-fingerprinting-huella-digital">5.5. Fingerprinting (Huella Digital)</h3>
+<p>Técnica avanzada de rastreo sin usar cookies. La web lee los datos del entorno del usuario (resolución de pantalla, versión exacta del navegador, fuentes tipográficas instaladas, tarjeta gráfica) para crear un "hash" o huella única que permite identificar a ese PC específico de entre millones, comprometiendo severamente el anonimato y la privacidad.</p>
+              
+            </div>
+          </div><footer>
+    <div class="rst-footer-buttons" role="navigation" aria-label="Footer Navigation">
+        <a href="../Tema17/" class="btn btn-neutral float-left" title="Tema 17 - Seguridad Perimetral y VPN"><span class="icon icon-circle-arrow-left"></span> Previous</a>
+        <a href="../Tema19/" class="btn btn-neutral float-right" title="Tema 19 - Direccionamiento IPv4 e IPv6">Next <span class="icon icon-circle-arrow-right"></span></a>
+    </div>
+
+  <hr/>
+
+  <div role="contentinfo">
+    <!-- Copyright etc -->
+  </div>
+
+  Built with <a href="https://www.mkdocs.org/">MkDocs</a> using a <a href="https://github.com/readthedocs/sphinx_rtd_theme">theme</a> provided by <a href="https://readthedocs.org">Read the Docs</a>.
+</footer>
+          
+        </div>
+      </div>
+
+    </section>
+
+  </div>
+
+  <div class="rst-versions" role="note" aria-label="Versions">
+  <span class="rst-current-version" data-toggle="rst-current-version">
+    
+    
+      <span><a href="../Tema17/" style="color: #fcfcfc">&laquo; Previous</a></span>
+    
+    
+      <span><a href="../Tema19/" style="color: #fcfcfc">Next &raquo;</a></span>
+    
+  </span>
+</div>
+    <script src="../js/jquery-3.6.0.min.js"></script>
+    <script>var base_url = "..";</script>
+    <script src="../js/theme_extra.js"></script>
+    <script src="../js/theme.js"></script>
+      <script src="../search/main.js"></script>
+    <script>
+        jQuery(function () {
+            SphinxRtdTheme.Navigation.enable(true);
+        });
+    </script>
+
+</body>
+</html>
